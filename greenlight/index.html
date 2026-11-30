@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GreenLight Pharma — GreenLight Bloom, shipped worldwide from the USA</title>
+<meta name="description" content="GreenLight Bloom: unflavored CBD isolate oil, 200 mg of CBD per serving, no THC detected. Independent Certificate of Analysis published for every batch. Ships worldwide from the United States.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ---------- Brand tokens (same greens as greenlightpharma.com.br) ---------- */
+:root{
+  --green:#4C6E31; --green-deep:#1F3D1B; --green-dark:#12260F; --leaf:#7FA650;
+  --mint:#EEF4E8; --paper:#FFFFFF; --ink:#1B2118; --muted:#5C6657; --line:#DDE5D5;
+  --accent:#00A99D; --warn:#B26A00; --warn-bg:#FFF6E0;
+  --wrap:1120px; --r:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Poppins,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.65;font-size:16px}
+h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;line-height:1.15;margin:0 0 .5em;text-wrap:balance}
+h2{font-size:clamp(1.7rem,3.2vw,2.3rem);color:var(--green);font-weight:600}
+h2::after{content:"";display:block;width:64px;height:2px;background:var(--green);margin-top:18px}
+.center h2::after{margin-inline:auto}
+h3{font-size:1.1rem;font-weight:600}
+p{margin:0 0 1em}
+a{color:var(--green)}
+img{max-width:100%;display:block}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+section{padding:88px 0}
+.center{text-align:center}
+.lead{font-size:1.08rem;color:var(--muted);max-width:62ch}
+.center .lead{margin-inline:auto}
+.eyebrow{font:600 .78rem Montserrat,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--leaf);margin-bottom:14px}
+.btn{display:inline-block;padding:13px 26px;border-radius:999px;font:600 .95rem Montserrat,sans-serif;text-decoration:none;border:2px solid transparent;transition:.15s}
+.btn-primary{background:var(--green);color:#fff}
+.btn-primary:hover{background:var(--green-deep)}
+.btn-light{background:#fff;color:var(--green-deep)}
+.btn-light:hover{background:var(--mint)}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.btn-outline{border-color:var(--green);color:var(--green)}
+.btn-outline:hover{background:var(--mint)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+/* ---------- Draft markers: everything still to be provided ---------- */
+.draftbar{background:var(--warn-bg);color:var(--warn);font-size:.85rem;text-align:center;padding:8px 16px;border-bottom:1px solid #F0DCA8}
+.todo{background:var(--warn-bg);outline:1.5px dashed var(--warn);outline-offset:2px;border-radius:4px;color:#6B4200;padding:0 .3em}
+.todo-block{background:var(--warn-bg);border:1.5px dashed var(--warn);border-radius:var(--r);color:#6B4200;padding:18px 20px;font-size:.92rem}
+
+/* ---------- Header ---------- */
+header{position:sticky;top:0;z-index:20;background:rgba(18,38,15,.96);backdrop-filter:blur(8px)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;height:68px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font:600 1.3rem Montserrat,sans-serif;letter-spacing:-.01em}
+.brand small{font:500 .6rem Montserrat,sans-serif;letter-spacing:.3em;opacity:.75;display:block;margin-top:-2px}
+.brand svg{width:34px;height:34px}
+nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+nav a{color:#E4EEDB;text-decoration:none;font-size:.92rem;font-weight:500}
+nav a:hover{color:#fff}
+.nav .btn{padding:9px 20px;font-size:.88rem}
+@media (max-width:860px){nav ul{display:none}}
+
+/* ---------- Hero ---------- */
+.hero{background:radial-gradient(900px 500px at 78% 30%,#3F7A35 0%,transparent 60%),linear-gradient(135deg,var(--green-dark),var(--green-deep) 55%,#2C5A26);color:#fff;padding:96px 0 104px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.3rem,5.2vw,3.9rem);font-weight:700;letter-spacing:-.02em}
+.hero h1 em{font-style:normal;color:#B9DB8E}
+.hero p{font-size:1.12rem;color:#DCE8D2;max-width:52ch}
+.hero .eyebrow{color:#B9DB8E}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.trust{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:36px;padding:0;list-style:none;font-size:.9rem;color:#DCE8D2}
+.trust li::before{content:"✓";color:#B9DB8E;font-weight:700;margin-right:8px}
+.shot{aspect-ratio:1;border-radius:24px;background:#fff;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.shot img{width:100%;height:100%;object-fit:contain}
+@media (max-width:860px){.hero{padding:64px 0}.hero-grid{grid-template-columns:1fr}.shot{max-width:340px;margin:0 auto;width:100%}}
+
+/* ---------- Layout blocks ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+@media (max-width:860px){.split{grid-template-columns:1fr;gap:36px}section{padding:64px 0}}
+.tint{background:var(--mint)}
+.values{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:12px}
+.values li{display:flex;gap:12px;align-items:flex-start}
+.values li::before{content:"";flex:none;width:10px;height:10px;border-radius:50%;background:var(--leaf);margin-top:.5em}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px;text-align:left}
+@media (max-width:860px){.cards{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px}
+.card .num{font:700 .8rem Montserrat,sans-serif;color:var(--leaf);letter-spacing:.14em;margin-bottom:10px}
+.card p{color:var(--muted);margin:0;font-size:.95rem}
+
+/* ---------- Product ---------- */
+.specs{width:100%;border-collapse:collapse;margin:22px 0 28px;font-size:.95rem}
+.specs th,.specs td{text-align:left;padding:11px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.specs th{width:42%;font-weight:500;color:var(--muted)}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px 22px}
+.stat b{display:block;font:700 clamp(1.7rem,3.4vw,2.4rem) Montserrat,sans-serif;color:var(--green-deep);line-height:1.1;font-variant-numeric:tabular-nums}
+.stat span{color:var(--muted);font-size:.9rem}
+
+/* ---------- COA ---------- */
+.coa{background:var(--green-deep);color:#fff}
+.coa h2{color:#fff}.coa h2::after{background:#B9DB8E}
+.coa .lead{color:#DCE8D2}
+.coa-box{background:#fff;color:var(--ink);border-radius:var(--r);padding:30px}
+.coa-box dl{display:grid;grid-template-columns:auto 1fr;gap:10px 20px;margin:0 0 22px;font-size:.95rem}
+.coa-box dt{color:var(--muted)}.coa-box dd{margin:0;font-weight:500}
+.tests{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:1fr;gap:8px 20px;font-size:.95rem;color:#DCE8D2}
+.tests li::before{content:"✓";color:#B9DB8E;font-weight:700;margin-right:8px}
+
+/* ---------- FAQ ---------- */
+.faq{max-width:780px;margin:40px auto 0;text-align:left}
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{cursor:pointer;font:600 1.02rem Montserrat,sans-serif;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--green);font-size:1.3rem;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin:12px 0 0;color:var(--muted)}
+
+/* ---------- Contact / footer ---------- */
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+@media (max-width:860px){.contact-grid{grid-template-columns:1fr}.tests{grid-template-columns:1fr}}
+footer{background:var(--green-dark);color:#C9D6BF;padding:56px 0 32px;font-size:.88rem}
+footer a{color:#E4EEDB}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px;margin-bottom:32px}
+.legal{border-top:1px solid rgba(255,255,255,.14);padding-top:24px;font-size:.8rem;line-height:1.6;color:#A9B8A0}
+.legal p{max-width:none}
+</style>
+</head>
+<body>
+
+<!-- DRAFT BAR: delete this block when every yellow item has been filled in -->
+<div class="draftbar"><strong>Draft.</strong> Items highlighted in yellow are still waiting for information from GreenLight (ingredients, price, contact, delivery times, payment).</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="GreenLight Pharma home">
+      <!-- Placeholder mark. Replace with the official logo file (img/logo.svg). -->
+      <svg viewBox="0 0 40 40" aria-hidden="true"><g fill="#fff" transform="translate(20 20)"><ellipse rx="3.6" ry="9" cy="-9"/><ellipse rx="3.6" ry="9" cy="-9" transform="rotate(60)"/><ellipse rx="3.6" ry="9" cy="-9" transform="rotate(120)"/><ellipse rx="3.6" ry="9" cy="-9" transform="rotate(180)"/><ellipse rx="3.6" ry="9" cy="-9" transform="rotate(240)"/><ellipse rx="3.6" ry="9" cy="-9" transform="rotate(300)"/></g><circle cx="20" cy="20" r="3" fill="#12260F"/></svg>
+      <span>greenlight<small>PHARMA</small></span>
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#bloom">GreenLight Bloom</a></li>
+        <li><a href="#coa">Lab results</a></li>
+        <li><a href="#shipping">Shipping</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-light" href="#contact">Contact us</a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Shipped worldwide from the USA</div>
+      <h1>GreenLight <em>Bloom</em>. Pure CBD isolate oil, lab verified.</h1>
+      <p>GreenLight Pharma works side by side with certified laboratories to bring high-quality cannabinoid products to people around the world. Bloom delivers 200 mg of CBD per serving, with no THC detected, and every batch has its Certificate of Analysis published here.</p>
+      <div class="cta">
+        <a class="btn btn-light" href="#bloom">Meet Bloom</a>
+        <a class="btn btn-ghost" href="#coa">View the COA</a>
+      </div>
+      <ul class="trust">
+        <li>Independent lab tested</li>
+        <li>No THC detected</li>
+        <li>Ships from the United States</li>
+      </ul>
+    </div>
+    <div class="shot">
+      <img src="/greenlight/img/bloom.jpg" alt="GreenLight Bloom isolate CBD oil, 4 fl oz amber dropper bottle" width="1080" height="1080">
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap split">
+    <div>
+      <h2>About us</h2>
+      <p>We are GreenLight Pharma, a representative of cannabinoid-based products built on quality and commitment. We act with ethics, innovation and care at every step.</p>
+      <p>We work alongside certified laboratories and carry only products of the highest quality, so that what reaches you is safe, consistent and accessible.</p>
+      <a class="btn btn-outline" href="#contact">Talk to us</a>
+    </div>
+    <div>
+      <h3>Our mission</h3>
+      <p class="lead">To make access to cannabinoid products safe, simple and human: representing laboratories of excellence and giving every customer a secure, fast and easy purchase, at fair prices and with guaranteed quality.</p>
+      <ul class="values">
+        <li>Commitment to health and well-being</li>
+        <li>Ethics, transparency and responsibility</li>
+        <li>Accessibility and inclusion</li>
+        <li>Excellence in service and logistics</li>
+        <li>Science-based innovation</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="bloom" class="tint">
+  <div class="wrap split">
+    <div class="stats">
+      <div class="stat"><b>200 mg</b><span>CBD per 1 mL serving</span></div>
+      <div class="stat"><b>24,000 mg</b><span>CBD per bottle</span></div>
+      <div class="stat"><b>120 mL</b><span>4 fl oz dropper bottle, 120 servings</span></div>
+      <div class="stat"><b>0</b><span>THC detected in lab testing</span></div>
+    </div>
+    <div>
+      <div class="eyebrow">Our product</div>
+      <h2>GreenLight Bloom</h2>
+      <p><strong>Isolate CBD Oil, Natural.</strong> Bloom is a high-concentration CBD oil made with CBD isolate, the purified form of cannabidiol. It is unflavored and comes in an amber glass bottle with a dropper, so each serving is easy to measure.</p>
+      <p>The independent laboratory report for the current batch found no THC, and measured the CBD content above what the label states.</p>
+      <table class="specs">
+        <tr><th>Form</th><td>Oil (tincture), unflavored</td></tr>
+        <tr><th>CBD per serving</th><td>200 mg per 1 mL</td></tr>
+        <tr><th>Size</th><td>4 fl oz (120 mL), 120 servings</td></tr>
+        <tr><th>THC</th><td>Not detected (Δ9-THC, Δ8-THC, THCa)</td></tr>
+        <tr><th>Ingredients</th><td><span class="todo">full ingredient list from the label</span></td></tr>
+        <tr><th>Price</th><td><span class="todo">US$ —</span></td></tr>
+      </table>
+      <div class="cta">
+        <a class="btn btn-primary" href="#contact">Contact us to order</a>
+        <a class="btn btn-outline" href="#coa">See lab results</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="coa" class="coa">
+  <div class="wrap split">
+    <div>
+      <div class="eyebrow" style="color:#B9DB8E">Certificate of Analysis</div>
+      <h2>Nothing to hide. Read the lab report.</h2>
+      <p class="lead">A Certificate of Analysis (COA) is the report an independent laboratory issues for each production batch. It shows exactly what is in the bottle.</p>
+      <ul class="tests">
+        <li>CBD: 221.3 mg per mL</li>
+        <li>Total CBD: 26,557 mg per bottle</li>
+        <li>Δ9-THC: not detected</li>
+        <li>Δ8-THC: not detected</li>
+      </ul>
+      <p style="margin-top:22px;font-size:.88rem;color:#B8C9AC">This report covers cannabinoid content and potency, measured by HPLC-DAD.</p>
+    </div>
+    <div class="coa-box">
+      <h3>GreenLight Bloom, current batch</h3>
+      <dl>
+        <dt>Batch</dt><dd>GLB241001</dd>
+        <dt>Laboratory</dt><dd>SC Labs, Santa Cruz, California (ISO/IEC 17025 accredited)</dd>
+        <dt>Report date</dt><dd>November 17, 2026</dd>
+        <dt>Sample ID</dt><dd>261111N037</dd>
+      </dl>
+      <a class="btn btn-primary" href="/greenlight/coa/GLB241001.pdf" target="_blank" rel="noopener">Download the COA (PDF)</a>
+    </div>
+  </div>
+</section>
+
+<section id="partner">
+  <div class="wrap center">
+    <div class="eyebrow">From soil to oil</div>
+    <h2>Our main partner</h2>
+    <p class="lead">Sunny Skies CBD is a grower and manufacturer based in Durand, Wisconsin. The company is vertically integrated and controls the whole process, from cultivation on its own farms to manufacturing in its own laboratory, with full traceability and quality control.</p>
+    <div class="cards">
+      <div class="card"><div class="num">THE FARM</div><h3>Grown responsibly</h3><p>The Sunny Skies farm specializes in industrial hemp, grown with responsible agricultural practices and supplying consistent raw material for the whole production chain.</p></div>
+      <div class="card"><div class="num">THE LAB</div><h3>cGMP certified</h3><p>All products are made in a cGMP-certified laboratory in Durand. The facility follows strict protocols, is audited regularly and keeps clean, organized production areas.</p></div>
+      <div class="card"><div class="num">THE STANDARD</div><h3>Traceable by batch</h3><p>Each batch can be traced back to its origin and is released only with its laboratory report.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="shipping" class="tint">
+  <div class="wrap center">
+    <div class="eyebrow">Worldwide delivery</div>
+    <h2>We sell to the whole world</h2>
+    <p class="lead">Every order is prepared and shipped from the United States, with tracking from our door to yours.</p>
+    <div class="cards">
+      <div class="card"><div class="num">01</div><h3>Place your order</h3><p>Tell us what you need and where you are. Our team confirms availability, price and shipping for your country.</p></div>
+      <div class="card"><div class="num">02</div><h3>We ship from the USA</h3><p>Your order leaves Fort Lauderdale, Florida, carefully packed, with a tracking number.</p></div>
+      <div class="card"><div class="num">03</div><h3>Delivered to you</h3><p>We follow the shipment until it arrives and help with any documentation your country's customs may ask for.</p></div>
+    </div>
+    <p style="margin-top:28px;color:var(--muted);font-size:.9rem">Rules for importing cannabinoid products differ from country to country. Before ordering, make sure the product is permitted where you live; some destinations require a prescription or an import authorization.</p>
+  </div>
+</section>
+
+<section id="why">
+  <div class="wrap center">
+    <h2>Why choose us</h2>
+    <div class="cards">
+      <div class="card"><div class="num">DIRECT</div><h3>Straight from the lab</h3><p>We are the link between you and the laboratory, and we follow the whole shipping process.</p></div>
+      <div class="card"><div class="num">TRUSTED</div><h3>Selected products</h3><p>We represent a small number of producers we know well, and we deliver with the safety you deserve.</p></div>
+      <div class="card"><div class="num">SUPPORT</div><h3>People who answer</h3><p>A real team to help before, during and after your order.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="tint">
+  <div class="wrap center">
+    <h2>Frequently asked questions</h2>
+    <div class="faq">
+      <details><summary>What is CBD?</summary><p>CBD (cannabidiol) is one of the compounds found in the Cannabis sativa plant. Unlike THC, CBD is not intoxicating.</p></details>
+      <details><summary>What is a Certificate of Analysis?</summary><p>It is the report issued by an independent laboratory for a specific production batch, showing the cannabinoid content of the product. You can download the COA for the current batch of Bloom on this page.</p></details>
+      <details><summary>Where do you ship from, and to which countries?</summary><p>All orders ship from the United States. We sell worldwide, as long as the product can be legally imported at the destination.</p></details>
+      <details><summary>How long does delivery take?</summary><p><span class="todo">Delivery times by region to be provided.</span></p></details>
+      <details><summary>Do I need a prescription?</summary><p>That depends on the law in your country. Some countries require a prescription or an import authorization for cannabinoid products. If you are unsure, contact us before ordering.</p></details>
+      <details><summary>How do I order?</summary><p>Orders are placed directly with our team. Contact us and we will confirm availability, price and shipping for your country.</p></details>
+      <details><summary>How do I pay?</summary><p><span class="todo">Accepted payment methods to be provided.</span></p></details>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap center">
+    <h2>Contact us to order</h2>
+    <p class="lead">Write to us and a member of our team will reply with availability, price and shipping for your country.</p>
+    <div class="contact-grid">
+      <div class="card"><div class="num">EMAIL</div><h3><span class="todo">email address</span></h3><p>For orders and general questions.</p></div>
+      <div class="card"><div class="num">WHATSAPP</div><h3><span class="todo">number with country code</span></h3><p>Fastest way to reach us.</p></div>
+      <div class="card"><div class="num">INSTAGRAM</div><h3><a href="https://www.instagram.com/greenlightpharma/" target="_blank" rel="noopener">@greenlightpharma</a></h3><p>News and updates.</p></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div><strong style="color:#fff;font:600 1.1rem Montserrat,sans-serif">greenlight pharma</strong><br>Green Light Bloom<br>16 SW 9th St, Suite 103<br>Fort Lauderdale, FL 33315, USA</div>
+      <div><a href="#about">About</a> · <a href="#bloom">Bloom</a> · <a href="#coa">Lab results</a> · <a href="#shipping">Shipping</a> · <a href="#faq">FAQ</a> · <a href="#contact">Contact</a></div>
+    </div>
+    <div class="legal">
+      <p>These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure or prevent any disease. For adults only. Keep out of reach of children. Consult your physician before use if you are pregnant, nursing, taking medication or have a medical condition.</p>
+      <p>The customer is responsible for knowing and complying with the laws of the destination country regarding the purchase and import of cannabinoid products.</p>
+      <p>© 2026 GreenLight Pharma. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
