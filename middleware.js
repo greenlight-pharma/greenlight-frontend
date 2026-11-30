@@ -8,4 +8,10 @@ export default function middleware(request) {
       headers: { 'x-middleware-rewrite': new URL('/academico/', url).toString() },
     });
   }
+  // greenlightbloom.com: mostra o site americano da GreenLight na raiz sem trocar o endereço.
+  if (url.hostname === 'greenlightbloom.com' || url.hostname === 'www.greenlightbloom.com') {
+    return new Response(null, {
+      headers: { 'x-middleware-rewrite': new URL('/greenlight/', url).toString() },
+    });
+  }
 }

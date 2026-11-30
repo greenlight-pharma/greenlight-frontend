@@ -86,6 +86,10 @@ nav a:hover{color:#fff}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px;text-align:left}
 @media (max-width:860px){.cards{grid-template-columns:1fr}}
 .card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px}
+.license{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 32px;margin-top:22px;text-align:left;background:var(--mint);border:1px solid var(--line);border-radius:var(--r);padding:26px 28px}
+.license>div{flex:1 1 380px}
+.license p{margin:0;color:var(--muted);font-size:.95rem}
+.license .num{font:700 .8rem Montserrat,sans-serif;color:var(--leaf);letter-spacing:.14em;margin-bottom:10px}
 .card .num{font:700 .8rem Montserrat,sans-serif;color:var(--leaf);letter-spacing:.14em;margin-bottom:10px}
 .card p{color:var(--muted);margin:0;font-size:.95rem}
 
@@ -167,6 +171,7 @@ footer a{color:#E4EEDB}
       <ul class="trust">
         <li>Independent lab tested</li>
         <li>No THC detected</li>
+        <li>Made by Sunny Skies CBD, Wisconsin</li>
         <li>Ships from the United States</li>
       </ul>
     </div>
@@ -209,13 +214,14 @@ footer a{color:#E4EEDB}
     <div>
       <div class="eyebrow">Our product</div>
       <h2>GreenLight Bloom</h2>
-      <p><strong>Isolate CBD Oil, Natural.</strong> Bloom is a high-concentration CBD oil made with CBD isolate, the purified form of cannabidiol. It is unflavored and comes in an amber glass bottle with a dropper, so each serving is easy to measure.</p>
+      <p><strong>Isolate CBD Oil, Natural.</strong> Bloom is a high-concentration CBD oil made with CBD isolate, the purified form of cannabidiol. It is unflavored and comes in an amber glass bottle with a dropper, so each serving is easy to measure. It is produced in the United States by Sunny Skies CBD, in Durand, Wisconsin.</p>
       <p>The independent laboratory report for the current batch found no THC, and measured the CBD content above what the label states.</p>
       <table class="specs">
         <tr><th>Form</th><td>Oil (tincture), unflavored</td></tr>
         <tr><th>CBD per serving</th><td>200 mg per 1 mL</td></tr>
         <tr><th>Size</th><td>4 fl oz (120 mL), 120 servings</td></tr>
         <tr><th>THC</th><td>Not detected (Δ9-THC, Δ8-THC, THCa)</td></tr>
+        <tr><th>Made by</th><td>Sunny Skies CBD LLC, Durand, Wisconsin, USA (<a href="#partner">licensed facility</a>)</td></tr>
         <tr><th>Ingredients</th><td><span class="todo">full ingredient list from the label</span></td></tr>
         <tr><th>Price</th><td><span class="todo">US$ —</span></td></tr>
       </table>
@@ -257,12 +263,20 @@ footer a{color:#E4EEDB}
 <section id="partner">
   <div class="wrap center">
     <div class="eyebrow">From soil to oil</div>
-    <h2>Our main partner</h2>
-    <p class="lead">Sunny Skies CBD is a grower and manufacturer based in Durand, Wisconsin. The company is vertically integrated and controls the whole process, from cultivation on its own farms to manufacturing in its own laboratory, with full traceability and quality control.</p>
+    <h2>Made by Sunny Skies CBD</h2>
+    <p class="lead">GreenLight Bloom is produced by Sunny Skies CBD, our main partner. Sunny Skies is a grower and manufacturer based in Durand, Wisconsin. The company is vertically integrated and controls the whole process, from cultivation on its own farms to manufacturing in its own laboratory, with full traceability and quality control.</p>
     <div class="cards">
       <div class="card"><div class="num">THE FARM</div><h3>Grown responsibly</h3><p>The Sunny Skies farm specializes in industrial hemp, grown with responsible agricultural practices and supplying consistent raw material for the whole production chain.</p></div>
       <div class="card"><div class="num">THE LAB</div><h3>cGMP certified</h3><p>All products are made in a cGMP-certified laboratory in Durand. The facility follows strict protocols, is audited regularly and keeps clean, organized production areas.</p></div>
       <div class="card"><div class="num">THE STANDARD</div><h3>Traceable by batch</h3><p>Each batch can be traced back to its origin and is released only with its laboratory report.</p></div>
+    </div>
+    <div class="license">
+      <div>
+        <div class="num">PRODUCTION LICENSE</div>
+        <h3>Licensed Food Processing Plant</h3>
+        <p>Sunny Skies CBD LLC, 100 W Main St, Durand, WI. License no. 485094, issued by the Wisconsin Department of Agriculture, Trade and Consumer Protection. Valid through March 31, 2027.</p>
+      </div>
+      <a class="btn btn-outline" href="/greenlight/docs/sunny-skies-cbd-food-processing-license-2027.pdf" target="_blank" rel="noopener">View the license (PDF)</a>
     </div>
   </div>
 </section>
@@ -297,6 +311,7 @@ footer a{color:#E4EEDB}
     <h2>Frequently asked questions</h2>
     <div class="faq">
       <details><summary>What is CBD?</summary><p>CBD (cannabidiol) is one of the compounds found in the Cannabis sativa plant. Unlike THC, CBD is not intoxicating.</p></details>
+      <details><summary>Who makes GreenLight Bloom?</summary><p>Bloom is produced by Sunny Skies CBD LLC in Durand, Wisconsin, USA, a facility licensed by the Wisconsin Department of Agriculture, Trade and Consumer Protection. The production license is available on this page.</p></details>
       <details><summary>What is a Certificate of Analysis?</summary><p>It is the report issued by an independent laboratory for a specific production batch, showing the cannabinoid content of the product. You can download the COA for the current batch of Bloom on this page.</p></details>
       <details><summary>Where do you ship from, and to which countries?</summary><p>All orders ship from the United States. We sell worldwide, as long as the product can be legally imported at the destination.</p></details>
       <details><summary>How long does delivery take?</summary><p><span class="todo">Delivery times by region to be provided.</span></p></details>
