@@ -1,6 +1,6 @@
 {
  "meta": {
-  "gerado_em": "2026-12-04T18:59+00:00",
+  "gerado_em": "2026-12-05T18:48+00:00",
   "gerado_por": "scripts/governo/agentes/agente_dou.py",
   "janela_dias": 120,
   "fonte": {
@@ -13,9 +13,56 @@
    "alta": 27,
    "outra": 204
   },
-  "refinados_por_claude": 0
+  "refinados_por_claude": 0,
+  "estrutura_verificada_em": "2026-12-05"
  },
  "mudancas": [
+  {
+   "id": "siorg-1eb2e5234d11",
+   "data": "2026-12-05",
+   "publicado_em": "2026-12-05",
+   "tipo": "estrutura",
+   "subtipo": "renomeacao",
+   "cargo": null,
+   "entra": null,
+   "sai": null,
+   "interino": false,
+   "a_pedido": false,
+   "orgao": "Ministério da Justiça",
+   "sigla": "MJ",
+   "pai": "Presidência da República",
+   "no_id": null,
+   "nivel": "alta",
+   "ato": "SIORG, unidade 235881",
+   "assinante": "SIORG (MGI)",
+   "fonte": "https://estruturaorganizacional.dados.gov.br/doc/unidade-organizacional/235881",
+   "fonte_nome": "SIORG",
+   "origem": "siorg",
+   "resumo": "Ministério da Justiça e Segurança Pública passa a se chamar Ministério da Justiça."
+  },
+  {
+   "id": "siorg-104ca46a571d",
+   "data": "2026-12-05",
+   "publicado_em": "2026-12-05",
+   "tipo": "estrutura",
+   "subtipo": "criacao",
+   "cargo": null,
+   "entra": null,
+   "sai": null,
+   "interino": false,
+   "a_pedido": false,
+   "orgao": "Ministério da Segurança Pública",
+   "sigla": "MSP",
+   "pai": "Presidência da República",
+   "no_id": null,
+   "nivel": "alta",
+   "ato": "SIORG, unidade 682882",
+   "assinante": "SIORG (MGI)",
+   "fonte": "https://estruturaorganizacional.dados.gov.br/doc/unidade-organizacional/682882",
+   "fonte_nome": "SIORG",
+   "origem": "siorg",
+   "resumo": "Ministério da Segurança Pública passa a constar na estrutura, vinculado a Presidência da República."
+  },
   {
    "id": "dou-c2ef6724ef08",
    "data": "2026-11-23",
