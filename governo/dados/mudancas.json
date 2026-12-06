@@ -1,6 +1,6 @@
 {
  "meta": {
-  "gerado_em": "2026-12-05T18:48+00:00",
+  "gerado_em": "2026-12-06T18:43+00:00",
   "gerado_por": "scripts/governo/agentes/agente_dou.py",
   "janela_dias": 120,
   "fonte": {
@@ -10,11 +10,10 @@
   "regra": "O feed registra o que o DOU publicou, com link para cada ato. Ocupantes no grafo só mudam com revisão humana.",
   "contagem": {
    "comando": 1,
-   "alta": 27,
-   "outra": 204
+   "alta": 29,
+   "outra": 200
   },
-  "refinados_por_claude": 0,
-  "estrutura_verificada_em": "2026-12-05"
+  "refinados_por_claude": 0
  },
  "mudancas": [
   {
@@ -4856,90 +4855,6 @@
    "fonte_nome": "DOU, seção 2",
    "origem": "dou",
    "resumo": "Daniel Amaral Nunes Carnaúba assume o cargo de Diretor do Departamento de Proteção e Defesa do Consumidor da Secretaria Nacional do Consumidor do Ministério da Justiça e Segurança Pública."
-  },
-  {
-   "id": "dou-dafdfc11f5f4",
-   "data": "2026-08-07",
-   "publicado_em": "2026-08-10",
-   "tipo": "troca",
-   "cargo": "Subsecretário de Planejamento, Orçamento e Administração da Secretaria-Executiva do Ministério da Agricultura e Pecuária",
-   "codigo": "FCE 1.16",
-   "entra": "Otto Cavalcante Medina",
-   "sai": "Fernando Magalhães Soares Pinto",
-   "interino": false,
-   "a_pedido": true,
-   "desde": null,
-   "no_id": "mapa",
-   "nivel": "outra",
-   "ato": "Portaria nº 932, de 07/08/2026",
-   "assinante": "Casa Civil da Presidência da República",
-   "fonte": "https://www.in.gov.br/web/dou/-/portarias-de-7-de-agosto-de-2026-724217273",
-   "fonte_nome": "DOU, seção 2",
-   "origem": "dou",
-   "resumo": "Fernando Magalhães Soares Pinto deixa o cargo de Subsecretário de Planejamento, Orçamento e Administração da Secretaria-Executiva do Ministério da Agricultura e Pecuária; assume Otto Cavalcante Medina."
-  },
-  {
-   "id": "dou-13de29b50f0c",
-   "data": "2026-08-07",
-   "publicado_em": "2026-08-10",
-   "tipo": "nomeacao",
-   "cargo": "Procuradora-Chefe da Procuradoria Federal junto à Superintendência do Desenvolvimento do Centro-Oeste - Sudeco",
-   "codigo": "FCE 1.13.",
-   "entra": "Gabriela Koetz da Fonseca Guedes",
-   "sai": null,
-   "interino": false,
-   "a_pedido": false,
-   "desde": null,
-   "no_id": "sudeco",
-   "nivel": "outra",
-   "ato": "Portaria nº 934, de 07/08/2026",
-   "assinante": "Casa Civil da Presidência da República",
-   "fonte": "https://www.in.gov.br/web/dou/-/portarias-de-7-de-agosto-de-2026-724217273",
-   "fonte_nome": "DOU, seção 2",
-   "origem": "dou",
-   "resumo": "Gabriela Koetz da Fonseca Guedes assume o cargo de Procuradora-Chefe da Procuradoria Federal junto à Superintendência do Desenvolvimento do Centro-Oeste - Sudeco."
-  },
-  {
-   "id": "dou-646a676e20f0",
-   "data": "2026-08-07",
-   "publicado_em": "2026-08-10",
-   "tipo": "nomeacao",
-   "cargo": "Diretora do Departamento de Operação do Cadastro Único da Secretaria de Avaliação, Gestão da Informação e Cadastro Único do Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome",
-   "codigo": "CCE 1.15.",
-   "entra": "Ellem Saraiva Reis",
-   "sai": null,
-   "interino": false,
-   "a_pedido": false,
-   "desde": null,
-   "no_id": "mds",
-   "nivel": "outra",
-   "ato": "Portaria nº 935, de 07/08/2026",
-   "assinante": "Casa Civil da Presidência da República",
-   "fonte": "https://www.in.gov.br/web/dou/-/portarias-de-7-de-agosto-de-2026-724217273",
-   "fonte_nome": "DOU, seção 2",
-   "origem": "dou",
-   "resumo": "Ellem Saraiva Reis assume o cargo de Diretora do Departamento de Operação do Cadastro Único da Secretaria de Avaliação, Gestão da Informação e Cadastro Único do Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome."
-  },
-  {
-   "id": "dou-b81a2cb5de22",
-   "data": "2026-08-07",
-   "publicado_em": "2026-08-10",
-   "tipo": "saida",
-   "cargo": "Diretor de Defesa dos Direitos Humanos da Secretaria Nacional de Promoção e Defesa dos Direitos Humanos do Ministério dos Direitos Humanos e da Cidadania",
-   "codigo": "CCE 1.15",
-   "entra": null,
-   "sai": "Esly Eduardo Luz",
-   "interino": false,
-   "a_pedido": false,
-   "desde": "2026-07-21",
-   "no_id": "mdhc",
-   "nivel": "outra",
-   "ato": "Portaria nº 936, de 07/08/2026",
-   "assinante": "Casa Civil da Presidência da República",
-   "fonte": "https://www.in.gov.br/web/dou/-/portarias-de-7-de-agosto-de-2026-724217273",
-   "fonte_nome": "DOU, seção 2",
-   "origem": "dou",
-   "resumo": "Esly Eduardo Luz deixa o cargo de Diretor de Defesa dos Direitos Humanos da Secretaria Nacional de Promoção e Defesa dos Direitos Humanos do Ministério dos Direitos Humanos e da Cidadania."
   }
  ]
 }
