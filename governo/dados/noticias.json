@@ -1,6 +1,6 @@
 {
  "meta": {
-  "gerado_em": "2026-12-06T18:44+00:00",
+  "gerado_em": "2026-12-07T23:48+00:00",
   "gerado_por": "scripts/governo/agentes/agente_noticias.py",
   "janela_dias": 90,
   "fontes": [
@@ -30,39 +30,39 @@
     "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/RSS"
    }
   ],
-  "total_artigos": 4143,
-  "artigos_com_no": 1536,
-  "novos_nesta_rodada": 41,
+  "total_artigos": 4200,
+  "artigos_com_no": 1556,
+  "novos_nesta_rodada": 78,
   "artigos_por_fonte": {
-   "agenciabrasil": 2306,
-   "camara": 886,
-   "senado": 935,
+   "agenciabrasil": 2329,
+   "camara": 906,
+   "senado": 950,
    "stf": 6,
-   "planalto": 10
+   "planalto": 9
   },
   "ordem": "peso igual por fonte; contagem real de matérias",
   "resumo_por": "claude"
  },
  "resumo": [
   {
-   "texto": "O Supremo Tribunal Federal formou maioria a favor da Lei da Dosimetria, que reduz penas de condenados por crimes contra a democracia, incluindo os do 8 de janeiro de 2023.",
+   "texto": "Medida provisória recria o Ministério da Segurança Pública, que passa a comandar a Polícia Federal, a Polícia Rodoviária Federal e a Polícia Penal Federal, além de coordenar o Sistema Único de Segurança Pública.",
+   "artigo_id": "n-4985458387",
+   "no_id": "pf"
+  },
+  {
+   "texto": "O Supremo Tribunal Federal formou maioria pela validade da Lei da Dosimetria, que reduz penas de condenados por crimes contra a democracia.",
    "artigo_id": "n-0fbaaa88bd",
    "no_id": "stf"
   },
   {
-   "texto": "Medida provisória publicada no Diário Oficial da União recria o Ministério da Segurança Pública, que passa a comandar a Polícia Federal, a Polícia Rodoviária Federal e a Polícia Penal Federal, antes ligadas ao Ministério da Justiça.",
-   "artigo_id": "n-129d565eee",
-   "no_id": "pf"
+   "texto": "A Agência Nacional de Vigilância Sanitária afastou o diretor da Gerência-Geral de Inspeção e Fiscalização Sanitária, investigado pela Polícia Federal por favorecimento a empresas do mercado de insumos farmacêuticos.",
+   "artigo_id": "n-b048f6b9e3",
+   "no_id": "anvisa"
   },
   {
-   "texto": "A Câmara dos Deputados aprovou, por 311 votos a 160, o projeto que regula a concorrência em mercados digitais e cria uma superintendência no Conselho Administrativo de Defesa Econômica; o texto segue ao Senado.",
-   "artigo_id": "n-f3e8f9915f",
-   "no_id": "cade"
-  },
-  {
-   "texto": "O Ministério do Trabalho e Emprego publicou portaria com regras para jornadas em regimes especiais após a emenda constitucional que encerrou a escala 6x1.",
-   "artigo_id": "n-cc27414376",
-   "no_id": "mte"
+   "texto": "O Congresso Nacional promulgou lei que antecipa R$ 6,49 bilhões em financiamentos do Plano Brasil Soberano a exportadores atingidos por tarifas dos Estados Unidos.",
+   "artigo_id": "n-625b751b1f",
+   "no_id": "congresso"
   }
  ],
  "ranking": {
@@ -70,181 +70,181 @@
    {
     "id": "tse",
     "artigos": 253,
-    "peso": 114.38562092254726,
+    "peso": 114.54290531990836,
     "ultima": "2026-12-05T22:05+00:00"
+   },
+   {
+    "id": "prf",
+    "artigos": 20,
+    "peso": 101.79962374978817,
+    "ultima": "2026-12-07T20:19+00:00"
+   },
+   {
+    "id": "congresso",
+    "artigos": 134,
+    "peso": 97.13962754012661,
+    "ultima": "2026-12-07T21:42:00+00:00"
    },
    {
     "id": "stf",
     "artigos": 232,
-    "peso": 93.56981224746208,
+    "peso": 93.79443784036926,
     "ultima": "2026-12-06T17:50+00:00"
-   },
-   {
-    "id": "congresso",
-    "artigos": 129,
-    "peso": 92.92643488425195,
-    "ultima": "2026-12-04T18:48:00+00:00"
-   },
-   {
-    "id": "prf",
-    "artigos": 19,
-    "peso": 90.38158247955809,
-    "ultima": "2026-12-04T18:42:00+00:00"
    },
    {
     "id": "camara",
     "artigos": 96,
-    "peso": 63.47344013060554,
+    "peso": 63.41904137759599,
     "ultima": "2026-12-04T20:34:00+00:00"
    },
    {
     "id": "pf",
-    "artigos": 109,
-    "peso": 42.903431096381425,
-    "ultima": "2026-12-06T16:51+00:00"
+    "artigos": 112,
+    "peso": 45.23571109479173,
+    "ultima": "2026-12-07T20:19+00:00"
    },
    {
     "id": "mec",
     "artigos": 77,
-    "peso": 34.71339091459888,
+    "peso": 34.74937219213516,
     "ultima": "2026-12-04T15:01:00+00:00"
    },
    {
     "id": "caixa",
     "artigos": 85,
-    "peso": 31.069377536396512,
+    "peso": 31.18047501751379,
     "ultima": "2026-12-04T00:42+00:00"
    },
    {
     "id": "anvisa",
-    "artigos": 71,
-    "peso": 27.619487595716326,
-    "ultima": "2026-11-30T14:44+00:00"
+    "artigos": 76,
+    "peso": 29.505068812004296,
+    "ultima": "2026-12-07T22:12+00:00"
    },
    {
     "id": "ms",
-    "artigos": 50,
-    "peso": 22.757103775419132,
-    "ultima": "2026-12-05T17:34+00:00"
+    "artigos": 51,
+    "peso": 23.148968774006093,
+    "ultima": "2026-12-07T15:20+00:00"
    },
    {
     "id": "ibge",
-    "artigos": 60,
-    "peso": 22.613169643478287,
-    "ultima": "2026-12-06T17:27+00:00"
+    "artigos": 61,
+    "peso": 23.04794015954444,
+    "ultima": "2026-12-07T13:01+00:00"
    },
    {
     "id": "tcu",
     "artigos": 30,
-    "peso": 18.731911925281626,
+    "peso": 18.71614691687291,
     "ultima": "2026-12-04T19:45:00+00:00"
    },
    {
     "id": "petrobras",
-    "artigos": 46,
-    "peso": 17.05576088418495,
-    "ultima": "2026-12-03T22:46+00:00"
+    "artigos": 48,
+    "peso": 17.83569184877178,
+    "ultima": "2026-12-07T18:31+00:00"
+   },
+   {
+    "id": "ebc",
+    "artigos": 45,
+    "peso": 16.230141691713175,
+    "ultima": "2026-12-07T10:30+00:00"
    },
    {
     "id": "inss",
     "artigos": 33,
-    "peso": 16.219746981210093,
+    "peso": 16.219254969506427,
     "ultima": "2026-12-06T15:11+00:00"
-   },
-   {
-    "id": "ebc",
-    "artigos": 44,
-    "peso": 15.81023417172594,
-    "ultima": "2026-12-02T16:09+00:00"
    },
    {
     "id": "inep",
     "artigos": 43,
-    "peso": 15.450910667823077,
+    "peso": 15.508802060970368,
     "ultima": "2026-12-04T10:42+00:00"
    },
    {
     "id": "agu",
     "artigos": 43,
-    "peso": 15.450910667823077,
+    "peso": 15.508802060970368,
     "ultima": "2026-12-01T10:50+00:00"
+   },
+   {
+    "id": "mf",
+    "artigos": 28,
+    "peso": 13.282940887630627,
+    "ultima": "2026-12-07T19:23:00+00:00"
    },
    {
     "id": "senado",
     "artigos": 24,
-    "peso": 12.65500069501683,
+    "peso": 12.62145308647943,
     "ultima": "2026-11-25T23:52+00:00"
-   },
-   {
-    "id": "mf",
-    "artigos": 27,
-    "peso": 12.385144367040166,
-    "ultima": "2026-12-04T21:49+00:00"
    },
    {
     "id": "anp",
     "artigos": 16,
-    "peso": 8.959465528761967,
+    "peso": 8.95490310317378,
     "ultima": "2026-11-10T12:06:00+00:00"
    },
    {
     "id": "mpf",
     "artigos": 23,
-    "peso": 8.26444058976583,
+    "peso": 8.29540575354229,
     "ultima": "2026-11-30T21:59+00:00"
    },
    {
     "id": "bndes",
     "artigos": 14,
-    "peso": 7.811961293095846,
+    "peso": 7.795906344616599,
     "ultima": "2026-12-01T23:05+00:00"
    },
    {
     "id": "aneel",
     "artigos": 17,
-    "peso": 7.68913868030852,
+    "peso": 7.702008994147024,
     "ultima": "2026-12-01T19:01+00:00"
    },
    {
     "id": "stj",
     "artigos": 17,
-    "peso": 7.211270214051677,
+    "peso": 7.221410074767643,
     "ultima": "2026-11-12T15:40+00:00"
    },
    {
     "id": "inmet",
     "artigos": 20,
-    "peso": 7.186470078057243,
+    "peso": 7.213396307428078,
     "ultima": "2026-12-03T11:19+00:00"
    },
    {
     "id": "cnj",
     "artigos": 19,
-    "peso": 6.827146574154381,
+    "peso": 6.852726492056674,
     "ultima": "2026-12-05T13:55+00:00"
    },
    {
     "id": "cmn",
     "artigos": 18,
-    "peso": 6.4678230702515185,
+    "peso": 6.49205667668527,
     "ultima": "2026-12-03T22:46+00:00"
    },
    {
     "id": "tst",
     "artigos": 13,
-    "peso": 5.773976198440229,
+    "peso": 5.778730813282028,
     "ultima": "2026-10-28T22:36+00:00"
    },
    {
     "id": "secom",
     "artigos": 11,
-    "peso": 5.533197656891346,
+    "peso": 5.5379901019186,
     "ultima": "2026-12-03T14:45+00:00"
    },
    {
     "id": "dpu",
     "artigos": 9,
-    "peso": 5.390441592135355,
+    "peso": 5.383132973685183,
     "ultima": "2026-11-25T12:04+00:00"
    }
   ],
@@ -260,9 +260,9 @@
     "uf": null,
     "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Foto_oficial_de_Luiz_In%C3%A1cio_Lula_da_Silva_%28estreita%29.jpg?width=160",
     "foto_fonte": "https://www.wikidata.org/wiki/Q37181",
-    "artigos": 339,
-    "peso": 147.64001726878823,
-    "ultima": "2026-12-06T18:24+00:00"
+    "artigos": 341,
+    "peso": 148.59072087419514,
+    "ultima": "2026-12-07T21:33+00:00"
    },
    {
     "id": "flavio-bolsonaro",
@@ -276,7 +276,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5894.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5894",
     "artigos": 140,
-    "peso": 57.77962888833968,
+    "peso": 57.909227688347904,
     "ultima": "2026-12-01T13:05+00:00"
    },
    {
@@ -290,9 +290,9 @@
     "uf": "AP",
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador3830.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/3830",
-    "artigos": 65,
-    "peso": 47.73952788292657,
-    "ultima": "2026-12-04T20:05:00+00:00"
+    "artigos": 69,
+    "peso": 51.192078182541174,
+    "ultima": "2026-12-07T19:34:00+00:00"
    },
    {
     "id": "damares-alves",
@@ -305,9 +305,9 @@
     "uf": "DF",
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador6335.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/6335",
-    "artigos": 38,
-    "peso": 33.6757219251337,
-    "ultima": "2026-12-04T11:53:00+00:00"
+    "artigos": 40,
+    "peso": 35.36842105263159,
+    "ultima": "2026-12-07T20:28:00+00:00"
    },
    {
     "id": "nunes-marques",
@@ -321,7 +321,7 @@
     "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Nunes_Marques%2C_February_2025_%28cropped%29.jpg?width=160",
     "foto_fonte": "https://www.wikidata.org/wiki/Q99831978",
     "artigos": 66,
-    "peso": 29.033159542518195,
+    "peso": 29.082556715521566,
     "ultima": "2026-12-06T17:50+00:00"
    },
    {
@@ -335,9 +335,9 @@
     "uf": "RS",
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador825.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/825",
-    "artigos": 33,
-    "peso": 28.190946473046377,
-    "ultima": "2026-12-04T19:50:00+00:00"
+    "artigos": 34,
+    "peso": 29.01607647284808,
+    "ultima": "2026-12-07T20:38:00+00:00"
    },
    {
     "id": "hugo-motta",
@@ -351,7 +351,7 @@
     "foto": "https://www.camara.leg.br/internet/deputado/bandep/160674.jpg",
     "foto_fonte": "https://www.camara.leg.br/deputados/160674",
     "artigos": 29,
-    "peso": 22.17101274845229,
+    "peso": 22.054964657512876,
     "ultima": "2026-12-03T00:12+00:00"
    },
    {
@@ -366,7 +366,7 @@
     "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Luiz_Edson_Fachin-12-05.2015.jpg?width=160",
     "foto_fonte": "https://www.wikidata.org/wiki/Q10320705",
     "artigos": 55,
-    "peso": 21.87031153327056,
+    "peso": 21.931002689204778,
     "ultima": "2026-12-03T19:02+00:00"
    },
    {
@@ -381,7 +381,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador6009.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/6009",
     "artigos": 18,
-    "peso": 15.951657754010702,
+    "peso": 15.915789473684203,
     "ultima": "2026-11-30T17:59:00+00:00"
    },
    {
@@ -396,7 +396,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador345.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/345",
     "artigos": 16,
-    "peso": 14.179251336898401,
+    "peso": 14.147368421052626,
     "ultima": "2026-12-04T20:34:00+00:00"
    },
    {
@@ -411,7 +411,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador4770.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/4770",
     "artigos": 15,
-    "peso": 13.293048128342251,
+    "peso": 13.263157894736837,
     "ultima": "2026-12-04T15:01:00+00:00"
    },
    {
@@ -426,7 +426,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5977.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5977",
     "artigos": 12,
-    "peso": 10.6344385026738,
+    "peso": 10.610526315789471,
     "ultima": "2026-11-27T20:52:00+00:00"
    },
    {
@@ -441,8 +441,23 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5985.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5985",
     "artigos": 12,
-    "peso": 10.6344385026738,
+    "peso": 10.610526315789471,
     "ultima": "2026-11-27T15:05:00+00:00"
+   },
+   {
+    "id": "dario-carnevalli-durigan",
+    "nome": "Dario Carnevalli Durigan",
+    "nome_completo": "Dario Carnevalli Durigan",
+    "cargo": "Ministro(a) de Estado · MF",
+    "no_id": "mf",
+    "poder": "executivo",
+    "partido": null,
+    "uf": null,
+    "foto": null,
+    "foto_fonte": null,
+    "artigos": 26,
+    "peso": 9.900955910600887,
+    "ultima": "2026-12-07T20:49+00:00"
    },
    {
     "id": "laura-carneiro",
@@ -456,7 +471,7 @@
     "foto": "https://www.camara.leg.br/internet/deputado/bandep/74856.jpg",
     "foto_fonte": "https://www.camara.leg.br/deputados/74856",
     "artigos": 11,
-    "peso": 9.944280247703434,
+    "peso": 9.898082955733704,
     "ultima": "2026-12-04T14:38+00:00"
    },
    {
@@ -471,23 +486,8 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador22.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/22",
     "artigos": 11,
-    "peso": 9.74823529411765,
+    "peso": 9.726315789473682,
     "ultima": "2026-11-25T19:52:00+00:00"
-   },
-   {
-    "id": "dario-carnevalli-durigan",
-    "nome": "Dario Carnevalli Durigan",
-    "nome_completo": "Dario Carnevalli Durigan",
-    "cargo": "Ministro(a) de Estado · MF",
-    "no_id": "mf",
-    "poder": "executivo",
-    "partido": null,
-    "uf": null,
-    "foto": null,
-    "foto_fonte": null,
-    "artigos": 24,
-    "peso": 9.150643798321981,
-    "ultima": "2026-12-02T20:25+00:00"
    },
    {
     "id": "alessandro-vieira",
@@ -501,7 +501,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5982.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5982",
     "artigos": 10,
-    "peso": 8.8620320855615,
+    "peso": 8.842105263157894,
     "ultima": "2026-12-04T19:16:00+00:00"
    },
    {
@@ -516,7 +516,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5012.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5012",
     "artigos": 10,
-    "peso": 8.8620320855615,
+    "peso": 8.842105263157894,
     "ultima": "2026-11-19T21:27:00+00:00"
    },
    {
@@ -531,7 +531,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5376.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5376",
     "artigos": 10,
-    "peso": 8.8620320855615,
+    "peso": 8.842105263157894,
     "ultima": "2026-11-17T12:00:00+00:00"
    },
    {
@@ -546,7 +546,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador4994.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/4994",
     "artigos": 9,
-    "peso": 7.497960410748508,
+    "peso": 7.477295817462726,
     "ultima": "2026-11-19T20:36:00+00:00"
    },
    {
@@ -561,7 +561,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5672.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5672",
     "artigos": 8,
-    "peso": 6.56274596379591,
+    "peso": 6.55014349958193,
     "ultima": "2026-12-04T12:10:00+00:00"
    },
    {
@@ -576,7 +576,7 @@
     "foto": "https://www.camara.leg.br/internet/deputado/bandep/204427.jpg",
     "foto_fonte": "https://www.camara.leg.br/deputados/204427",
     "artigos": 7,
-    "peso": 6.546501128668171,
+    "peso": 6.490066225165563,
     "ultima": "2026-11-30T21:43+00:00"
    },
    {
@@ -591,7 +591,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador6338.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/6338",
     "artigos": 7,
-    "peso": 6.20342245989305,
+    "peso": 6.189473684210526,
     "ultima": "2026-11-30T16:50:00+00:00"
    },
    {
@@ -606,12 +606,672 @@
     "foto": null,
     "foto_fonte": null,
     "artigos": 15,
-    "peso": 5.389852558542931,
+    "peso": 5.410047230571059,
     "ultima": "2026-12-01T19:14+00:00"
    }
   ]
  },
  "artigos": [
+  {
+   "id": "n-08cd862f6a",
+   "titulo": "Big techs concentram poder e ameaçam democracia, diz relatório",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/big-techs-concentram-poder-e-ameacam-democracia-diz-relatorio",
+   "data": "2026-12-07T22:49+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "A concentração de poder das grandes empresas de tecnologia, as chamadas big techs, é uma ameaça à democracia, à autonomia digital dos Estados e à autodeterminação digital dos indivíduos. Esse fenômeno se manifesta na dependência de serviços utilizados por indivíduos, empresas e governos, como sistemas operacionais de celulares, ferramentas de trabalho, serviços de armazenamento em nuvem, entre outros. A análise está no relatório Impactos estruturais dos algoritmos e da inteligência artificial na democracia e nos direitos humanos , lançado nesta segunda-feira (7) pela Fundação Friedrich Ebert B"
+  },
+  {
+   "id": "n-d4540f664e",
+   "titulo": "Projeto cria rede nacional de atenção materno-infantil no interior e na Amazônia",
+   "url": "https://www.camara.leg.br/noticias/1310200-projeto-cria-rede-nacional-de-atencao-materno-infantil-no-interior-e-na-amazonia",
+   "data": "2026-12-07T22:49+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Texto está em análise na Câmara"
+  },
+  {
+   "id": "n-d06780eb31",
+   "titulo": "Rio: Embratur repassará R$ 12 milhões para escolas do Grupo Especial",
+   "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/rio-embratur-repassara-r-12-milhoes-para-escolas-do-grupo-especial",
+   "data": "2026-12-07T22:46+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "embratur"
+   ],
+   "pessoas": [],
+   "resumo": "A Liga Independente das Escolas de Samba do Rio de Janeiro (Liesa) e o Instituto Brasileiro de Turismo (Embratur) assinaram, nesta segunda-feira (7), na Cidade do Samba, zona portuária da capital fluminense, um novo termo de cooperação para apoiar os desfiles do Rio Carnaval 2027. O acordo prevê o repasse de R$ 12 milhões do governo federal às agremiações. O valor será dividido de forma igualitária entre as 12 escolas do Grupo Especial: R$ 1 milhão para cada uma. O novo termo renova, nos mesmos moldes e valores, a parceria firmada para o carnaval de 2026. Como no ano anterior, a operacionaliza"
+  },
+  {
+   "id": "n-834ad875b9",
+   "titulo": "Dólar tem leve queda e cai 0,24% com reação a pacote fiscal",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-apenas-024-com-reacao-pacote-fiscal",
+   "data": "2026-12-07T22:34+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "O dólar fechou em leve queda nesta segunda-feira (7), cotado a R$ 5,6941, após reduzir boa parte das perdas registradas ao longo do dia. O movimento ocorreu em meio à reação dos investidores ao pacote fiscal apresentado pelo governo. A bolsa encerrou em baixa de 0,83%, aos 168,8 mil pontos, pressionado principalmente pelas ações dos grandes bancos, que caíram após o anúncio de aumento de tributos para o setor financeiro como parte das medidas fiscais. No mercado internacional, o petróleo também terminou o dia em queda, próxima de 2%. Números do dia Dólar comercial: R$ 5,694 (-0,24%); Ibovespa:"
+  },
+  {
+   "id": "n-e9313651e5",
+   "titulo": "Pacote fiscal prevê fundo para investimentos com economia de recursos",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-fundo-para-investimentos-com-economia-de-recursos",
+   "data": "2026-12-07T22:30+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "O governo federal pretende destinar metade dos recursos economizados com o corte de despesas a um fundo de investimento voltado a projetos estruturantes. A outra metade será usada para melhorar o resultado primário e contribuir para a estabilização da dívida pública. A proposta faz parte do novo pacote fiscal apresentado nesta segunda-feira (7) e busca elevar a taxa de investimento do Brasil de 16,8% para 20% do Produto Interno Bruto (PIB) . Notícias relacionadas: Trabuco defende ajustes contínuos e prevê dívida mais barata. Pacote fiscal prevê aperto em limite de gastos e tributos a bancos. G"
+  },
+  {
+   "id": "n-efd3e0e756",
+   "titulo": "Força Nacional do SUS reforça atendimento a atingidos por incêndios",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/forca-nacional-do-sus-reforca-atendimento-atingidos-por-incendios",
+   "data": "2026-12-07T22:12+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "sesai",
+    "anvisa"
+   ],
+   "pessoas": [],
+   "resumo": "A Força Nacional do SUS (FN-SUS), em parceria com a Secretaria de Saúde Indígena (Sesai), vai reforçar a assistência às populações indígenas afetadas pela estiagem e pelas queimadas no oeste do Pará . A mobilização será feita em duas etapas: a primeira começou nesta segunda-feira (7) e vai até o dia 21 deste mês. A segunda começa em 5 de janeiro de 2027 e vai até o dia 19 do mesmo mês. Notícias relacionadas: Após 42 dias sem novos casos, Nigéria se declara livre do ebola. Anvisa afasta diretor de gerência de fiscalização após denúncias. SUS: Mais Médicos Especialistas supera meta e chega a 2.0"
+  },
+  {
+   "id": "n-1690ffbb23",
+   "titulo": "Comissão aprova regras para pesca artesanal em unidades de conservação",
+   "url": "https://www.camara.leg.br/noticias/1326573-comissao-aprova-regras-para-pesca-artesanal-em-unidades-de-conservacao",
+   "data": "2026-12-07T22:12+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Projeto ainda será analisado por outras duas comissões da Câmara"
+  },
+  {
+   "id": "n-964f3d5d6a",
+   "titulo": "Comissão debate desafios para implementação da reforma tributária do consumo",
+   "url": "https://www.camara.leg.br/noticias/1326406-comissao-debate-desafios-para-implementacao-da-reforma-tributaria-do-consumo",
+   "data": "2026-12-07T22:01+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [
+    "paulo-guedes"
+   ],
+   "resumo": "Kayo Magalhães / Câmara dos Deputados Deputado Paulo Guedes, que pediu a audiência A Comissão de Finanças e Tributação da Câmara dos Deputados debate, nesta terça-feira (8), a implementação da reforma tributária do consumo. A audiência pública será as 14 horas, no plenário 4, e atende a pedido do deputado Paulo Guedes (PT-MG). Veja quem foi convidado A discussão busca avaliar os desafios enfrentados pelas empresas para se adequar ao novo modelo de tributação, instituído pela Emenda Constitucional 132 , de 2023, e regulamentado pela Lei Complementar 214/25 . A preocupação é com a entrada em vig"
+  },
+  {
+   "id": "n-1608a89493",
+   "titulo": "Negros são maioria no serviço público, mas ainda ganham menos",
+   "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/negros-sao-maioria-no-servico-publico-mas-ainda-ganham-menos",
+   "data": "2026-12-07T21:58+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "As pessoas pretas e pardas formam a maioria da sociedade brasileira (55,5%), mas apresentam menores índices de escolaridade, salários e acesso ao emprego formal. Mesmo no serviço público, a lógica de discriminação persiste: os negros ocupam a maioria dos cargos (53%), mas ainda têm pouco acesso às funções com melhor remuneração. A conclusão é de um estudo lançado nesta segunda-feira (7) pela organização República.org, com base em dados da Pesquisa Nacional por Amostra de Domicílios Contínua (Pnad Contínua) 2026. Notícias relacionadas: Pesquisadores propõem instituto de pesquisa sobre a populaç"
+  },
+  {
+   "id": "n-ecdc7ce3c1",
+   "titulo": "Destaques da semana (30 de novembro a 4 de dezembro)",
+   "url": "https://www12.senado.leg.br/noticias/infomaterias/2026/12/destaques-da-semana-30-de-novembro-a-4-de-dezembro",
+   "data": "2026-12-07T21:48:00+00:00",
+   "fonte": "senado",
+   "nos": [],
+   "pessoas": [],
+   "resumo": ""
+  },
+  {
+   "id": "n-1637a147a7",
+   "titulo": "Debatedores pedem mudanças em projeto que regula mercados digitais",
+   "url": "https://www.camara.leg.br/noticias/1326600-debatedores-pedem-mudancas-em-projeto-que-regula-mercados-digitais",
+   "data": "2026-12-07T21:46+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Representante do Cade defende projeto por permitir ao órgão atuar de forma preventiva na atuação das grandes empresas do setor"
+  },
+  {
+   "id": "n-02b9168f22",
+   "titulo": "Senado lança filme em realidade virtual sobre violência doméstica contra mulheres",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/07/senado-lanca-filme-em-realidade-virtual-sobre-violencia-domestica-contra-mulheres",
+   "data": "2026-12-07T21:42:00+00:00",
+   "fonte": "senado",
+   "nos": [
+    "congresso"
+   ],
+   "pessoas": [],
+   "resumo": "Foi lançado nesta segunda-feira (7) o filme Dentro de Casa, primeiro documentário em realidade virtual produzido pelo Senado. O filme aborda a violência doméstica contra as mulheres a partir da trajetória de Juliana Domingues, que foi vítima de agressões do então marido quando ela própria atuava em uma delegacia especializada no atendimento à mulher. O documentário pode ser visto, gratuitamente, durante as visitas ao Congresso Nacional nos dias 11, 12 e 13 de dezembro — que são abertas ao público e também são gratuitas. Delegada de polícia há 18 anos, Juliana Domingues esteve no Senado nesta s"
+  },
+  {
+   "id": "n-336ad8a833",
+   "titulo": "Fim das bets tem apoio de 67% dos brasileiros, aponta pesquisa",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fim-das-bets-tem-apoio-de-67-dos-brasileiros-aponta-pesquisa",
+   "data": "2026-12-07T21:33+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [
+    "luiz-inacio-lula-da-silva"
+   ],
+   "resumo": "Há mais de dois meses, as casas de apostas online , as bets, foram proibidas no Brasil com a publicação de uma medida provisória (MP) assinada pelo presidente Luiz Inácio Lula da Silva. A medida tem o apoio de 67% dos brasileiros. Entre as mulheres, esse número sobe para 72%. Os dados são da pesquisa Mulheres & Bets 2, realizada pelo Instituto Ideia e lançada pela Clarice Estúdio de Inteligência e Criação, organização da sociedade civil que estuda mulheres e poder. Notícias relacionadas: Lula diz que Brasil trabalha para zerar apostas on-line. Após proibição das bets, 97% dos apostadores parar"
+  },
+  {
+   "id": "n-7a5071179a",
+   "titulo": "Queimadas no Marajó: moradores denunciam omissão do poder público",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/queimadas-no-marajo-moradores-denunciam-omissao-do-poder-publico",
+   "data": "2026-12-07T21:27+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "inpe"
+   ],
+   "pessoas": [],
+   "resumo": "Moradores do Arquipélago do Marajó, no Pará, enfrentam uma situação de emergência por causa das queimadas há mais de dois meses. Portel, um dos 17 municípios que compõem a região, teve o maior número de focos de fogo identificados no último mês em todo o país: 2.336, segundo dados do Instituto Nacional de Pesquisas Espaciais (Inpe). Apesar disso, representantes locais dizem que foram esquecidos pelo poder público . A ativista socioambiental e coordenadora do coletivo SOS Marajó, Natália Mapuá, relata que a população está combatendo o fogo sozinha, sem equipamentos adequados. Notícias relaciona"
+  },
+  {
+   "id": "n-783d18e39d",
+   "titulo": "Comissão debate regulamentação da enfermagem na atenção domiciliar",
+   "url": "https://www.camara.leg.br/noticias/1326545-comissao-debate-regulamentacao-da-enfermagem-na-atencao-domiciliar",
+   "data": "2026-12-07T21:13+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [
+    "ana-paula-lima",
+    "enfermeira-rejane"
+   ],
+   "resumo": "Thiago Cristino / Câmara dos Deputados Deputada Enfermeira Rejane, uma das autoras do pedido de audiência A Comissão de Saúde da Câmara dos Deputados debate, nesta terça-feira (8), a regulamentação da atuação da enfermagem na atenção domiciliar, conhecida como home care . A audiência será realizada às 17 horas, no plenário 7. O debate atende a pedido das deputadas Enfermeira Rejane (PCdoB-RJ) e Ana Paula Lima (PT-SC). Veja a pauta A discussão terá como base o Projeto de Lei 194/26 , que estabelece direitos, deveres e condições de trabalho para profissionais de enfermagem que atuam na atenção d"
+  },
+  {
+   "id": "n-ecf71c6c83",
+   "titulo": "Comissão pode votar medida provisória do Desenrola Brasil 3.0",
+   "url": "https://www.camara.leg.br/noticias/1326535-comissao-pode-votar-medida-provisoria-do-desenrola-brasil-3-0",
+   "data": "2026-12-07T20:57+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Divergência sobre multas de até R$ 500 milhões por práticas abusivas no mercado de combustíveis adiou a votação para esta terça-feira"
+  },
+  {
+   "id": "n-c46a7a3d78",
+   "titulo": "Governo prepara cobrança de IOF sobre títulos isentos, como LCI e LCA",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-prepara-cobranca-de-iof-sobre-titulos-isentos-como-lci-e-lca",
+   "data": "2026-12-07T20:49+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [
+    "dario-carnevalli-durigan"
+   ],
+   "resumo": "O novo pacote de ajuste fiscal anunciado nesta segunda-feira (7) prevê a edição de um decreto para cobrar Imposto sobre Operações Financeiras (IOF) sobre novas aplicações em títulos incentivados, como as letras de Crédito Imobiliário (LCI) e do Agronegócio (LCA). A alíquota exata de IOF ainda não foi anunciada, mas será equivalente a 5% do Imposto de Renda (IR), segundo o ministro da Fazenda, Dario Durigan. Notícias relacionadas: Pacote fiscal prevê aperto em limite de gastos e tributos a bancos. Governo prepara MP para recalibrar IOF e aumentar arrecadação. Atualmente, esses investimentos são"
+  },
+  {
+   "id": "n-20405c4b50",
+   "titulo": "Homens atacam ocupação de mulheres em SP e agridem integrantes",
+   "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/homens-atacam-ocupacao-de-mulheres-em-sp-e-agridem-integrantes",
+   "data": "2026-12-07T20:45+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Homens munidos de armas de fogo, pedras e paus invadiram, na noite deste domingo (6), a Ocupação Laudelina Campos de Melo, localizada no centro de São Paulo, segundo o Movimento de Mulheres Olga Benário. De acordo com o movimento, mulheres que participam da ocupação tiveram fraturas como resultado das agressões e uma chegou a ser hospitalizada. Notícias relacionadas: Violência doméstica atinge 34% das mulheres negras, aponta pesquisa. Ligado à União Popular (SP), o movimento pretende transformar o imóvel público, que estava abandonado, em um espaço de acolhimento de vítimas de violência de gên"
+  },
+  {
+   "id": "n-d2fef1baf1",
+   "titulo": "Violência contra mulheres e cotas foram destaques de debate sobre direitos humanos",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/07/violencia-contra-mulheres-e-cotas-foram-destaques-de-debate-sobre-direitos-humanos",
+   "data": "2026-12-07T20:38:00+00:00",
+   "fonte": "senado",
+   "nos": [],
+   "pessoas": [
+    "paulo-paim"
+   ],
+   "resumo": "O Senado promoveu nesta segunda-feira (7) uma sessão especial para marcar o Dia Internacional dos Direitos Humanos, que é celebrado em 10 de dezembro. A violência contra as mulheres e a política de cotas, além das propostas legislativas que tratam de direitos humanos, foram alguns dos temas discutidos no evento. A cerimônia foi presidida pelo senador Paulo Paim (PT-RS), que solicitou a homenagem por meio de um requerimento (RQS 47/2026). O evento reuniu representantes do poder público, de entidades sindicais e de organismos internacionais. Na abertura da sessão, Paim associou a garantia dos di"
+  },
+  {
+   "id": "n-e3bd5d5d6f",
+   "titulo": "Trabuco defende ajustes contínuos e prevê dívida mais barata",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-defende-ajustes-continuos-e-preve-divida-mais-barata",
+   "data": "2026-12-07T20:37+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [
+    "luiz-inacio-lula-da-silva"
+   ],
+   "resumo": "As medidas da nova rodada do pacote fiscal são importantes para melhorar as contas públicas, mas não representam uma solução definitiva, disse nesta segunda-feira (7) o indicado a ministro da Fazenda, Luiz Carlos Trabuco. Escolhido pelo presidente Luiz Inácio Lula da Silva para assumir a pasta em 2027, o banqueiro defendeu ajustes permanentes e destacou que novas iniciativas poderão ser adotadas nos próximos anos. Notícias relacionadas: Durigan dividirá com Trabuco decisões sobre nova PEC fiscal. Pacote fiscal prevê aperto em limite de gastos e tributos a bancos. Entenda o pacote fiscal que pr"
+  },
+  {
+   "id": "n-208fd52698",
+   "titulo": "Senado vai analisar PEC com novas medidas de ajuste fiscal",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/07/senado-vai-analisar-pec-com-novas-medidas-de-ajuste-fiscal",
+   "data": "2026-12-07T20:36:00+00:00",
+   "fonte": "senado",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "O Senado deve iniciar a discussão de uma nova proposta de emenda à Constituição (PEC) para o ajuste das contas públicas. Anunciadas pelo governo nesta segunda-feira (7), as medidas incluem a limitação do crescimento real das despesas a 1,8%, a proibição de novas vinculações de receitas e a redução de gastos com emendas parlamentares. A PEC deve ser apresentada ainda hoje no Senado. Segundo o governo, as novas medidas devem gerar uma economia de cerca de R$ 100 bilhões por ano. A esse valor se soma a economia estimada em R$ 50 bilhões para o próximo ano com as primeiras medidas de ajuste, aprov"
+  },
+  {
+   "id": "n-f99fa11ca0",
+   "titulo": "Áudio: Proteção trabalhista para o setor de refeições coletivas segue para o Plenário",
+   "url": "https://www12.senado.leg.br/noticias/audios/2026/12/protecao-trabalhista-para-o-setor-de-refeicoes-coletivas-segue-para-o-plenario",
+   "data": "2026-12-07T20:28:00+00:00",
+   "fonte": "senado",
+   "nos": [],
+   "pessoas": [
+    "damares-alves"
+   ],
+   "resumo": "Seguiu em regime de urgência para votação no Plenário do Senado o projeto que estabelece regras para a proteção dos trabalhadores do setor de refeições coletivas (PL 6.601/2025). Garantias de remuneração, de jornada de trabalho e de segurança para esses profissionais estão previstas no texto. A relatora na Comissão de Assuntos Sociais (CAS), senadora Damares Alves (Republicanos-DF), disse que os limites para a prestação dos serviços vão preservar a saúde dos trabalhadores do setor e daqueles que recebem os alimentos."
+  },
+  {
+   "id": "n-fa1318cf65",
+   "titulo": "Áudio: Redes de ensino terão autonomia para ajustar férias escolares à Copa de 2027",
+   "url": "https://www12.senado.leg.br/noticias/audios/2026/12/redes-de-ensino-terao-autonomia-para-ajustar-ferias-escolares-a-copa-de-2027",
+   "data": "2026-12-07T20:24:00+00:00",
+   "fonte": "senado",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "O Senado aprovou e foi sancionada a lei que permite às redes de ensino alterarem o calendário de férias escolares de 2027 para acompanhar a Copa do Mundo feminina de futebol (Lei 15.565, de 2026), que será no Brasil, de 24 de junho a 25 de julho. A mudança é facultativa e deve respeitar as regras da Lei de Diretrizes e Bases da Educação Nacional (LDB) (Lei 9.394, de 1996), incluindo o cumprimento dos 200 dias letivos e da carga horária mínima."
+  },
+  {
+   "id": "n-4985458387",
+   "titulo": "Medida provisória recria Ministério da Segurança Pública",
+   "url": "https://www.camara.leg.br/noticias/1326663-medida-provisoria-recria-ministerio-da-seguranca-publica",
+   "data": "2026-12-07T20:19+00:00",
+   "fonte": "camara",
+   "nos": [
+    "prf",
+    "pf"
+   ],
+   "pessoas": [],
+   "resumo": "Nova pasta assume o comando da Polícia Federal, da Polícia Rodoviária Federal e da Polícia Penal Federal e vai coordenar o Sistema Único de Segurança Pública"
+  },
+  {
+   "id": "n-65b9d2be69",
+   "titulo": "Áudio: CAS e CDH debatem tratamentos para síndrome que provoca epilepsia",
+   "url": "https://www12.senado.leg.br/noticias/audios/2026/12/acesso-a-exames-e-tratamentos-para-doencas-raras-foi-tema-de-debate",
+   "data": "2026-12-07T20:12:00+00:00",
+   "fonte": "senado",
+   "nos": [],
+   "pessoas": [
+    "damares-alves"
+   ],
+   "resumo": "As Comissões de Assuntos Sociais (CAS) e de Direitos Humanos e Legislação Participativa (CDH) do Senado promoveram audiência pública conjunta para discutir o diagnóstico e o acesso a tratamentos para pessoas com doenças raras, entre elas a síndrome genética SYNGAP1, que provoca epilepsia, alterações motoras, atrasos no desenvolvimento e deficiência intelectual. A senadora Damares Alves (Republicanos-DF) foi autora dos requerimentos para realização da audiência."
+  },
+  {
+   "id": "n-1b2869205f",
+   "titulo": "Saúde mental de profissionais da comunicação abre pauta do CCS em 2027",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/07/saude-mental-de-profissionais-da-comunicacao-abre-pauta-do-ccs-em-2027",
+   "data": "2026-12-07T20:11:00+00:00",
+   "fonte": "senado",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "O Conselho de Comunicação Social (CCS) definiu nesta segunda-feira (7) o calendário de audiências públicas do primeiro semestre de 2027. O primeiro debate foi marcado para 15 de fevereiro, às 9h30, e terá como tema a saúde mental dos trabalhadores da comunicação. Os temas dos meses seguintes são: Março: impactos da inteligência artificial no setor da comunicação; Abril: sustentabilidade do jornalismo e integridade da informação; Maio: combate à violência contra jornalistas, em referência ao Dia Mundial da Liberdade de Imprensa, comemorado em 3 de maio. Os participantes desses debates ainda ser"
+  },
+  {
+   "id": "n-cfe9397123",
+   "titulo": "Audiência debate condições de trabalho dos motoristas de transporte rodoviário de cargas",
+   "url": "https://www.camara.leg.br/noticias/1326531-audiencia-debate-condicoes-de-trabalho-dos-motoristas-de-transporte-rodoviario-de-cargas",
+   "data": "2026-12-07T20:08+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [
+    "jilmar-tatto"
+   ],
+   "resumo": "Depositphotos Audiência vai debater as condições de trabalho dos motoristas a partir de pesquisa da CNTTT A Comissão de Viação e Transportes da Câmara dos Deputados realiza, nesta terça-feira (8), audiência pública para discutir as condições de trabalho dos profissionais do transporte rodoviário de cargas. Veja quem foi convidado O debate foi proposto pelo deputado Jilmar Tatto (PT-SP) e pretende discutir os principais desafios enfrentados pela categoria e possíveis medidas para melhorar as condições de trabalho nas estradas. Entre os pontos que serão abordados estão as jornadas de trabalho, a"
+  },
+  {
+   "id": "n-f634fdff3f",
+   "titulo": "Comissão debate impactos de fiscalização na fronteira entre Roraima e Venezuela",
+   "url": "https://www.camara.leg.br/noticias/1326456-comissao-debate-impactos-de-fiscalizacao-na-fronteira-entre-roraima-e-venezuela",
+   "data": "2026-12-07T19:55+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Moradores e comerciantes relatam dificuldades na travessia e no abastecimento do comércio, além de dúvidas sobre a documentação exigida"
+  },
+  {
+   "id": "n-9186e32539",
+   "titulo": "Pessoas com doença de Huntington lutam por tratamento e acesso a remédios",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/07/pessoas-com-doenca-de-huntington-lutam-por-tratamento-e-acesso-a-remedios",
+   "data": "2026-12-07T19:49:00+00:00",
+   "fonte": "senado",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Desconhecimento da doença, falta de acesso a medicamentos e dificuldades com planos de saúde, home care e previdência social. Esses foram alguns dos principais problemas relatados por pessoas com doença de Huntington e representantes de associações de pacientes em audiência pública das Comissões de Assuntos Sociais (CAS) e de Direitos Humanos (CDH) nesta segunda-feira (7). A doença de Huntington é uma enfermidade rara, genética, neurodegenerativa e progressiva, caracterizada por alterações motoras, cognitivas e psiquiátricas severas, frequentemente associadas à perda progressiva da autonomia f"
+  },
+  {
+   "id": "n-aae4673738",
+   "titulo": "Pacote fiscal prevê aperto em limite de gastos e tributos a bancos",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-aperto-em-limite-de-gastos-e-tributos-bancos",
+   "data": "2026-12-07T19:40+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [
+    "dario-carnevalli-durigan",
+    "bruno-moretti",
+    "paulo-pimenta"
+   ],
+   "resumo": "A nova etapa do pacote de ajuste fiscal, anunciada nesta segunda-feira (7), terá medidas para conter despesas, aumentar a arrecadação e ampliar os investimentos públicos. O plano está sendo anunciado pelo ministro do Planejamento e Orçamento, Bruno Moretti, o ministro da Fazenda, Dario Durigan, e o líder do Governo na Câmara, Paulo Pimenta (PT-RS). O futuro ministro da Fazenda, Luiz Carlos Trabuco, acompanha o anúncio. Com economia estimada em R$ 78,4 bilhões em 2027 e R$ 297,8 bilhões até 2030, o pacote tem propostas como: o corte de 30% nas emendas parlamentares e nos fundos Partidário e Ele"
+  },
+  {
+   "id": "n-aa45c712e1",
+   "titulo": "Nova lei libera R$ 924,9 milhões para abastecimento e segurança alimentar",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/07/nova-lei-libera-r-924-9-milhoes-para-abastecimento-e-seguranca-alimentar",
+   "data": "2026-12-07T19:34:00+00:00",
+   "fonte": "senado",
+   "nos": [
+    "congresso"
+   ],
+   "pessoas": [
+    "davi-alcolumbre"
+   ],
+   "resumo": "O governo federal terá R$ 924,9 milhões para formar estoques públicos de alimentos e distribuir comida a famílias em situação de insegurança alimentar, como forma de enfrentar os efeitos do fenômeno climático El Niño em 2026 e 2027. A Lei 15.568, de 2026, foi promulgada pelo presidente do Senado e do Congresso Nacional, Davi Alcolumbre, e publicada no Diário Oficial da União desta segunda-feira (7). A norma resulta da conversão da Medida Provisória (MP) 1.384/2026, que abriu crédito extraordinário para os ministérios do Desenvolvimento Agrário e Agricultura Familiar e do Desenvolvimento e Assi"
+  },
+  {
+   "id": "n-4450274e2b",
+   "titulo": "Comissão debate impactos da inteligência artificial no trabalho",
+   "url": "https://www.camara.leg.br/noticias/1326542-comissao-debate-impactos-da-inteligencia-artificial-no-trabalho",
+   "data": "2026-12-07T19:33+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Vinicius Loures / Câmara dos Deputados Deputado Alfredinho: processo pode afetar o emprego e as relações de trabalho A Comissão de Trabalho da Câmara dos Deputados debate, nesta terça-feira (8), os impactos da inteligência artificial no mundo do trabalho. A audiência será realizada às 16h30, no plenário 10. O debate atende a pedido do deputado Alfredinho (PT-SP). Veja a pauta Segundo Alfredinho, a inteligência artificial está sendo incorporada rapidamente a diferentes setores da economia. Esse processo pode afetar o emprego, as relações de trabalho e a organização da produção. A audiência disc"
+  },
+  {
+   "id": "n-23697deb42",
+   "titulo": "Porteiro respondeu a mais de 60 ações penais injustamente no Rio",
+   "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/porteiro-respondeu-mais-de-60-acoes-penais-injustamente-no-rio",
+   "data": "2026-12-07T19:30+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "O porteiro Paulo Alberto Costa, um homem negro de 39 anos, passou mais de três anos preso, foi alvo de sete inquéritos policiais e chegou a responder a 62 ações penais injustamente. Contra ele, havia apenas uma prova: uma foto 3x4 retirada de suas redes sociais, que era apresentada pela polícia a vítimas que registravam boletim de ocorrência por roubo. Sem ter qualquer passagem anterior pela polícia, Paulo teve uma imagem de seu rosto exibida em um mural na 54ª Delegacia Policial, em Belford Roxo, na Baixada Fluminense, e também no catálogo usado para o reconhecimento fotográfico de suspeitos "
+  },
+  {
+   "id": "n-625b751b1f",
+   "titulo": "Lei antecipa R$ 6,49 bilhões para exportadores afetados por tarifas dos EUA",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/07/lei-antecipa-r-6-49-bilhoes-para-exportadores-afetados-por-tarifas-dos-eua",
+   "data": "2026-12-07T19:23:00+00:00",
+   "fonte": "senado",
+   "nos": [
+    "mf",
+    "congresso"
+   ],
+   "pessoas": [
+    "davi-alcolumbre"
+   ],
+   "resumo": "Empresas exportadoras e fornecedores afetados pelas restrições comerciais impostas pelos Estados Unidos poderão contar com R$ 6,49 bilhões para financiamentos pelo Plano Brasil Soberano. É o que estabelece a Lei 15.569, promulgada pelo presidente do Congresso Nacional, Davi Alcolumbre, e publicada no Diário Oficial da União desta segunda-feira (7). A lei abre crédito extraordinário para o Fundo de Garantia à Exportação (FGE), sob supervisão do Ministério da Fazenda. O dinheiro será usado para manter as linhas de financiamento das empresas atendidas pelo programa, ajudando a preservar a ativida"
+  },
+  {
+   "id": "n-14b59656b2",
+   "titulo": "Comissão debate criação de programa de financiamento estudantil na área de saúde mental",
+   "url": "https://www.camara.leg.br/noticias/1326550-comissao-debate-criacao-de-programa-de-financiamento-estudantil-na-area-de-saude-mental",
+   "data": "2026-12-07T19:23+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Projeto prevê que estudantes de seis cursos possam quitar a dívida com trabalho na rede pública"
+  },
+  {
+   "id": "n-2f686ee031",
+   "titulo": "Aterros sanitários no país têm potencial de atender 90% da população",
+   "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/aterros-sanitarios-no-pais-tem-potencial-de-atender-90-da-populacao",
+   "data": "2026-12-07T19:06+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "O Panorama dos Resíduos Sólidos no Brasil 2026 divulgado nesta segunda-feira (7) pela Associação Brasileira de Resíduos e Meio Ambiente (Abrema), revela que os resíduos gerados por 90% da população brasileira poderiam ter a disposição final adequada sem novos investimentos. De acordo com o estudo , em 2025, 49 milhões de toneladas de resíduos sólidos urbanos foram destinados aos aterros sanitários em conformidade com a Política Nacional de Resíduos Sólidos . Por outro lado, 21 milhões de toneladas ainda vão parar em lixões, valas e vazadouros a céu aberto. Notícias relacionadas: Uma em cada tr"
+  },
+  {
+   "id": "n-b2447a6a6b",
+   "titulo": "Comissão debate providências diante de ameaças à importação de carne brasileira",
+   "url": "https://www.camara.leg.br/noticias/1326449-comissao-debate-providencias-diante-de-ameacas-a-importacao-de-carne-brasileira",
+   "data": "2026-12-07T19:00+00:00",
+   "fonte": "camara",
+   "nos": [
+    "mre"
+   ],
+   "pessoas": [],
+   "resumo": "Audiência da Comissão de Agricultura, nesta terça-feira (8), ouve diretor do Ministério das Relações Exteriores sobre barreiras comerciais"
+  },
+  {
+   "id": "n-7f09382d83",
+   "titulo": "Política de preços para livros está na pauta do Plenário desta quarta-feira",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/07/politica-de-precos-para-livros-esta-na-pauta-do-plenario-desta-quarta-feira",
+   "data": "2026-12-07T18:56:00+00:00",
+   "fonte": "senado",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "São cinco os itens pautados para votação na sessão do Plenário do Senado desta quarta-feira (9). Entre eles, o projeto de lei que cria uma política nacional de fixação de preços de livros recém-lançados, para incentivar o mercado editorial e livreiro. A proposta (PLS 49/2015) foi apelidada de projeto da Lei do Preço de Capa, porque estabelece que autores e editores, ao lançar um livro novo ou uma reedição, deverão estabelecer um preço de capa que só poderá ter desconto de no máximo 10% durante o período de um ano, a partir da data de lançamento. O texto, da ex-senadora e atual governadora do R"
+  },
+  {
+   "id": "n-a6e05c4105",
+   "titulo": "Comissão ouve ministro da Justiça sobre mudanças na PF e investigação do Banco Master",
+   "url": "https://www.camara.leg.br/noticias/1326683-comissao-ouve-ministro-da-justica-sobre-mudancas-na-pf-e-investigacao-do-banco-master",
+   "data": "2026-12-07T18:47+00:00",
+   "fonte": "camara",
+   "nos": [
+    "pf"
+   ],
+   "pessoas": [
+    "wellington-cesar-lima-e-silva",
+    "delegado-paulo-bilynskyj"
+   ],
+   "resumo": "Vinicius Loures / Câmara dos Deputados Ministro Wellington César Lima e Silva, que será ouvido pelos deputados da comissão A Comissão de Segurança Pública da Câmara dos Deputados ouve, nesta terça-feira (8), o ministro da Justiça e Segurança Pública, Wellington César Lima e Silva. O deputado Delegado Paulo Bilynskyj (PL-SP), que solicitou a presença do ministro, quer esclarecer se mudanças na estrutura da Polícia Federal podem afetar a investigação sobre o Banco Master. Veja informações sobre o evento A reunião será realizada às 14 horas, no plenário 6. O requerimento cita reportagem do UOL se"
+  },
+  {
+   "id": "n-b048f6b9e3",
+   "titulo": "Anvisa afasta diretor de gerência de fiscalização após denúncias",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-afasta-diretor-de-gerencia-de-fiscalizacao-apos-denuncias-de-favorecimento-empresas",
+   "data": "2026-12-07T18:32+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "anvisa",
+    "pf"
+   ],
+   "pessoas": [],
+   "resumo": "A Agência Nacional de Vigilância Sanitária (Anvisa) afastou o diretor Daniel Meirelles Fernandes Pereira da Gerência-Geral de Inspeção e Fiscalização Sanitária. Ele é alvo de investigação da Polícia Federal (PF) sobre um esquema de favorecimento a empresas no mercado de insumos para medicamentos agonistas do receptor de GLP-1, popularmente conhecidos como canetas emagrecedoras. O inquérito corre em sigilo, e o caso também é apurado internamente pela agência. A investigação tem como base denúncias de um servidor da própria Anvisa e outra, feita de forma anônima. Notícias relacionadas: Anvisa ap"
+  },
+  {
+   "id": "n-a21d67dd97",
+   "titulo": "Nova Indústria Brasil será política de Estado, diz ministro",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nova-industria-brasil-sera-politica-de-estado-diz-ministro",
+   "data": "2026-12-07T18:31+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "petrobras"
+   ],
+   "pessoas": [],
+   "resumo": "A Nova Indústria Brasil (NIB) deve se consolidar como uma política de Estado voltada ao fortalecimento da produção nacional, com integração entre diferentes setores econômicos e foco no desenvolvimento social, econômico e ambiental . É o que defendeu o ministro do Desenvolvimento, Indústria, Comércio e Serviços, Márcio Elias Rosa, nesta segunda-feira (7), durante a abertura do Indústria 5.0 - O Encontro da Nova Indústria Brasil, promovido pela Agência Brasileira de Desenvolvimento Industrial (ABDI), em Brasília. Notícias relacionadas: Plataforma gigante chega ao pré-sal, e Petrobras quer ampli"
+  },
+  {
+   "id": "n-488b0b70de",
+   "titulo": "Comissão debate projeto que prevê saídas para animais silvestres em canais artificiais",
+   "url": "https://www.camara.leg.br/noticias/1326434-comissao-debate-projeto-que-preve-saidas-para-animais-silvestres-em-canais-artificiais",
+   "data": "2026-12-07T18:21+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Segundo o deputado que pediu a audiência, canais de irrigação e reservatórios artificiais podem dificultar o deslocamento da fauna e causar mortes"
+  },
+  {
+   "id": "n-47d308bdc3",
+   "titulo": "Áudio: Projeto impõe novas regras a plataformas digitais",
+   "url": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-impoe-novas-regras-a-plataformas-digitais",
+   "data": "2026-12-07T18:12:00+00:00",
+   "fonte": "senado",
+   "nos": [
+    "cade"
+   ],
+   "pessoas": [],
+   "resumo": "O Conselho de Comunicação Social (CCS) promoveu um debate sobre projeto que cria regras de concorrência para os mercados digitais e prevê a criação de uma superintendência específica no Conselho Administrativo de Defesa Econômica (Cade). O PL 4.675/2025 determina que empresas com faturamento anual global de mais de R$ 50 bilhões, como Google, Meta e Amazon, ou de pelo menos R$ 5 bilhões no Brasil, sejam classificadas como agentes de relevância sistêmica. O projeto estabelece ainda medidas para impedir favorecimento dos próprios serviços em prejuízo dos concorrentes, a venda casada e as estraté"
+  },
+  {
+   "id": "n-791c3054df",
+   "titulo": "Comissão aprova prioridade para mulheres do CadÚnico em caso de empate na seleção para o ensino superior",
+   "url": "https://www.camara.leg.br/noticias/1326184-comissao-aprova-prioridade-para-mulheres-do-cadunico-em-caso-de-empate-na-selecao-para-o-ensino-superior",
+   "data": "2026-12-07T18:08+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "O projeto de lei segue em análise na Câmara dos Deputados"
+  },
+  {
+   "id": "n-6ffe9a2b70",
+   "titulo": "Promulgada lei que liberou R$ 360 milhões para socorro a desastres",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/07/promulgada-lei-que-liberou-r-360-milhoes-para-socorro-a-desastres",
+   "data": "2026-12-07T18:05:00+00:00",
+   "fonte": "senado",
+   "nos": [
+    "midr",
+    "congresso"
+   ],
+   "pessoas": [
+    "davi-alcolumbre"
+   ],
+   "resumo": "Foi publicada no Diário Oficial da União desta segunda-feira (7) a lei que abre crédito extraordinário de R$ 360 milhões para o Ministério da Integração e do Desenvolvimento Regional. O dinheiro vai socorrer cidades e moradores atingidos neste ano por chuvas intensas, enxurradas, seca e outros desastres naturais. A Lei 15.567 teve origem na MP 1.383/2026, editada em agosto pelo governo federal. Como o Congresso aprovou o texto sem mudanças, a MP foi convertida em lei e promulgada pelo presidente do Congresso Nacional, Davi Alcolumbre. Os recursos pagam ações de proteção e defesa civil, como so"
+  },
+  {
+   "id": "n-d2dfe0e09b",
+   "titulo": "Prorrogada MP sobre bloqueio de chamadas; outras duas medidas perdem vigência",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/07/prorrogada-mp-sobre-bloqueio-de-chamadas-outras-duas-medidas-perdem-vigencia",
+   "data": "2026-12-07T17:59:00+00:00",
+   "fonte": "senado",
+   "nos": [
+    "congresso"
+   ],
+   "pessoas": [
+    "davi-alcolumbre"
+   ],
+   "resumo": "A medida provisória que estabelece regras para combater fraudes e o uso abusivo de chamadas telefônicas e mensagens valerá por mais 60 dias. A decisão foi assinada na sexta-feira (4) em ato do presidente do Congresso Nacional, senador Davi Alcolumbre, que também determinou o fim da vigência de outras duas medidas provisórias. Originalmente publicada no Diário Oficial da União (DOU) de 9 de outubro, a MP 1.396/2026, que foi prorrogada, determina que as operadoras de telefonia autentiquem as chamadas feitas em suas redes, preservem a identificação durante o encaminhamento e bloqueiem ligações nã"
+  },
+  {
+   "id": "n-54e0b8300b",
+   "titulo": "Comissão debate regulação da inteligência artificial no Brasil",
+   "url": "https://www.camara.leg.br/noticias/1326530-comissao-debate-regulacao-da-inteligencia-artificial-no-brasil",
+   "data": "2026-12-07T17:54+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Audiência aborda a proteção dos direitos fundamentais e riscos como discriminação algorítmica e vigilância abusiva"
+  },
+  {
+   "id": "n-d70616ec7a",
+   "titulo": "Comissão debate papel do terceiro setor na promoção de direitos e na execução de políticas públicas",
+   "url": "https://www.camara.leg.br/noticias/1326419-comissao-debate-papel-do-terceiro-setor-na-promocao-de-direitos-e-na-execucao-de-politicas-publicas",
+   "data": "2026-12-07T17:52+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Deputada que pediu a audiência aponta atrasos nos repasses e excesso de burocracia nas parcerias com a administração pública"
+  },
+  {
+   "id": "n-11b6cf7e8f",
+   "titulo": "Comissão aprova incentivo a feiras livres para agricultores familiares e pequenos produtores rurais",
+   "url": "https://www.camara.leg.br/noticias/1326485-comissao-aprova-incentivo-a-feiras-livres-para-agricultores-familiares-e-pequenos-produtores-rurais",
+   "data": "2026-12-07T17:41+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "O projeto de lei segue em análise na Câmara dos Deputados"
+  },
+  {
+   "id": "n-858b5d709c",
+   "titulo": "Comissão debate impactos da pirataria nos mercados de insumos agrícolas e pneus",
+   "url": "https://www.camara.leg.br/noticias/1326393-comissao-debate-impactos-da-pirataria-nos-mercados-de-insumos-agricolas-e-pneus",
+   "data": "2026-12-07T17:33+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Segundo o deputado que pediu a audiência, defensivos ilegais ameaçam safras, e o contrabando de pneus prejudica fabricantes instaladas no país"
+  },
+  {
+   "id": "n-c31a002277",
+   "titulo": "Comissão debate reajuste médio de 24% nos preços de insumos usados no tratamento do câncer",
+   "url": "https://www.camara.leg.br/noticias/1326388-comissao-debate-reajuste-medio-de-24-nos-precos-de-insumos-usados-no-tratamento-do-cancer",
+   "data": "2026-12-07T17:19+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Audiência pública nesta terça-feira (8) discute possíveis efeitos do aumento no acesso a exames e tratamentos de medicina nuclear"
+  },
+  {
+   "id": "n-311abfd769",
+   "titulo": "Plataforma gigante chega ao pré-sal, e Petrobras quer ampliar produção",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-gigante-chega-ao-pre-sal-e-petrobras-quer-ampliar-producao",
+   "data": "2026-12-07T17:18+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "petrobras"
+   ],
+   "pessoas": [],
+   "resumo": "O navio-plataforma P-80, da Petrobras, chegou no último sábado (5) ao Campo de Búzios, que fica no pré-sal da Bacia de Santos, a cerca de 180 quilômetros do litoral do Rio de Janeiro. É o maior campo produtor de petróleo e gás do país. A P-80 é uma plataforma do tipo FPSO (Floating Production Storage and Offloading, em português, Unidade Flutuante de Produção, Armazenamento e Transferência) e foi apresentada pela Petrobras como a “primeira da série de unidades gigantes” que a empresa colocará em operação nos próximos anos. Notícias relacionadas: Petrobras prevê investimentos de US$ 122 bilhões"
+  },
+  {
+   "id": "n-0c0c2e562c",
+   "titulo": "Após 42 dias sem novos casos, Nigéria se declara livre do ebola",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/apos-42-dias-sem-novos-casos-nigeria-se-declara-livre-do-ebola",
+   "data": "2026-12-07T15:20+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "ms",
+    "anvisa"
+   ],
+   "pessoas": [],
+   "resumo": "Após 42 dias consecutivos sem casos confirmados, o Ministério da Saúde da Nigéria declarou o país livre do ebola. De acordo com comunicado emitido nesta segunda-feira (7), nenhum novo caso da doença foi confirmado depois que um paciente de 26 anos foi isolado em razão do diagnóstico. Notícias relacionadas: Anvisa suspende venda e distribuição de lotes de dois antibióticos. Anvisa aprova duas novas canetas emagrecedoras. SUS: Mais Médicos Especialistas supera meta e chega a 2.036 contratos. A declaração, segundo o governo nigeriano, segue critérios estabelecidos pela Organização Mundial da Saúd"
+  },
+  {
+   "id": "n-9481d043bb",
+   "titulo": "Mercado eleva previsão da inflação para 5,18% em 2026",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-da-inflacao-para-518-em-2026",
+   "data": "2026-12-07T13:08+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "O mercado financeiro manteve praticamente inalteradas as projeções para os principais indicadores econômicos em 2026. Segundo o Boletim Focus divulgado nesta segunda-feira (7) pelo Banco Central, as estimativas para crescimento econômico, taxa básica de juros e câmbio permaneceram estáveis, assim como a previsão para a inflação, que passou de 5,17% para 5,18%. A estabilidade das projeções é comum nas últimas semanas do ano. Com a aproximação do fim do ano, os analistas já dispõem de uma quantidade maior de dados efetivamente observados sobre inflação, atividade econômica, juros e câmbio. Isso "
+  },
+  {
+   "id": "n-635358a297",
+   "titulo": "Uma em cada três localidades indígenas tem acesso à internet, diz IBGE",
+   "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/uma-em-cada-tres-localidades-indigenas-tem-acesso-internet-diz-ibge",
+   "data": "2026-12-07T13:01+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "ibge"
+   ],
+   "pessoas": [],
+   "resumo": "O acesso à internet é a principal forma de telecomunicação em um conjunto de quase 6 mil localidades indígenas do país. Praticamente uma em cada três (35,82%) dessas regiões tem infraestrutura de internet que podia ser utilizada por todos os integrantes da comunidade. A constatação faz parte de um levantamento inédito, divulgado nesta segunda-feira (7) pelo Instituto Brasileiro de Geografia e Estatística (IBGE) . Os dados são parte do Censo 2022, que mapeou 8.579 localidades indígenas em todo o Brasil. Notícias relacionadas: PR: Cimi denuncia violência policial contra indígenas em reintegração"
+  },
+  {
+   "id": "n-dd6020e591",
+   "titulo": "Anvisa suspende venda e distribuição de lotes de dois antibióticos",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-suspende-venda-e-distribuicao-de-lotes-de-dois-antibioticos",
+   "data": "2026-12-07T12:56+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "anvisa"
+   ],
+   "pessoas": [],
+   "resumo": "A Agência Nacional de Vigilância Sanitária (Anvisa) suspendeu a venda e a distribuição do lote DFF4088A do antibiótico que reúne amoxicilina 500 mg + clavulanato de potássio 125 mg, fabricado pela Ranbaxy Farmacêutica. A medida foi publicada nesta segunda-feira (7) no Diário Oficial da União . Em nota, a Anvisa informou que o lote está sendo recolhido voluntariamente pela própria empresa, depois que análises laboratoriais identificaram problemas como alteração da cor dos comprimidos, resultados analíticos fora de especificação para teor, dissolução e uniformidade do componente clavulanato, alé"
+  },
+  {
+   "id": "n-5c7a4b1785",
+   "titulo": "Anvisa aprova duas novas canetas emagrecedoras",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-aprova-duas-novas-canetas-emagrecedoras",
+   "data": "2026-12-07T12:38+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "anvisa"
+   ],
+   "pessoas": [],
+   "resumo": "A Agência Nacional de Vigilância Sanitária (Anvisa) aprovou o registro de dois novos medicamentos agonistas do receptor de GLP-1, popularmente conhecidos como canetas emagrecedoras. Ambos têm como princípio ativo a semaglutida. As resoluções foram publicadas nesta segunda-feira (7) no Diário Oficial da União. Notícias relacionadas: Anvisa aprova primeira caneta de semaglutida sintética para emagrecer. Anvisa manda recolher lotes de insumos para canetas emagrecedoras . Em nota, a Anvisa informou que um dos produtos figura como primeiro medicamento fabricado no Brasil aprovado para o controle de"
+  },
+  {
+   "id": "n-226841bc76",
+   "titulo": "Ditadura: Caminhos da Reportagem mostra esforços para manter arquivos",
+   "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/ditadura-caminhos-da-reportagem-mostra-esforcos-para-manter-arquivos",
+   "data": "2026-12-07T10:30+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "ebc"
+   ],
+   "pessoas": [],
+   "resumo": "O programa Caminhos da Reportagem , da TV Brasil, vai mostrar nesta segunda-feira (7) os esforços de vítimas da ditadura e parentes de mortos e desaparecidos políticos para preservar documentos da Polícia Civil do Rio de Janeiro que podem esclarecer crimes praticados pelo regime militar, de 1964 a 1985. A atração jornalística vai ao ar às 23h na emissora pública da Empresa Brasil de Comunicação (EBC). Notícias relacionadas: Famílias de 16 vítimas da ditadura recebem certidão corrigida no DF. Comissão de Anistia reconhece perseguição à população LGBT na ditadura. Famílias de 14 vítimas da ditad"
+  },
   {
    "id": "n-c565239e89",
    "titulo": "Lula diz que Brasil nunca esteve tão preparado para enfrentar El Niño",
@@ -47916,16 +48576,6 @@
     "edson-fachin"
    ],
    "resumo": "O presidente do Senado, Davi Alcolumbre, participou nesta segunda-feira (7) do desfile de 7 de setembro, ao lado de representantes dos Três Poderes: o presidente da República, Luiz Inácio Lula da Silva, e o presidente do Supremo Tribunal Federal (STF), Edson Fachin. A celebração pelo Dia da Independência também reuniu milhares de pessoas na Esplanada dos Ministérios, em Brasília, e durou cerca de 2h30. No evento, diversas apresentações tradicionais como a pirâmide humana e o vôo da Esquadrilha da Fumaça, além da divulgação do Disque 180 e da Copa do Mundo Feminina de Futebol."
-  },
-  {
-   "id": "n-f82137c507",
-   "titulo": "Presidente da República visita as obras de modernização do Veículo Leve sobre Trilhos (VLT) de Teresina",
-   "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/presidente-da-republica-visita-as-obras-de-modernizacao-do-veiculo-leve-sobre-trilhos-vlt-de-teresina",
-   "data": "2026-09-07T22:54:00+00:00",
-   "fonte": "planalto",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Agenda será às 16h de quarta-feira, 9, e o acesso ao local será pela Estação Boa Esperança"
   }
  ]
 }
