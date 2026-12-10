@@ -1,6 +1,6 @@
 {
  "meta": {
-  "gerado_em": "2026-12-08T21:53+00:00",
+  "gerado_em": "2026-12-10T00:45+00:00",
   "gerado_por": "scripts/governo/agentes/agente_noticias.py",
   "janela_dias": 90,
   "fontes": [
@@ -30,39 +30,39 @@
     "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/RSS"
    }
   ],
-  "total_artigos": 4222,
-  "artigos_com_no": 1561,
-  "novos_nesta_rodada": 81,
+  "total_artigos": 4248,
+  "artigos_com_no": 1577,
+  "novos_nesta_rodada": 97,
   "artigos_por_fonte": {
-   "camara": 913,
-   "senado": 941,
-   "agenciabrasil": 2354,
+   "camara": 912,
+   "senado": 931,
+   "agenciabrasil": 2392,
    "stf": 6,
-   "planalto": 8
+   "planalto": 7
   },
   "ordem": "peso igual por fonte; contagem real de matérias",
   "resumo_por": "claude"
  },
  "resumo": [
   {
-   "texto": "Medida provisória recria o Ministério da Segurança Pública, que passa a comandar a Polícia Federal, a Polícia Rodoviária Federal e a Polícia Penal Federal e a coordenar o Sistema Único de Segurança Pública.",
-   "artigo_id": "n-4985458387",
-   "no_id": "pf"
+   "texto": "O Senado aprovou a alíquota de referência de 10,5% para a Contribuição sobre Bens e Serviços (CBS) em 2027, abaixo dos 11,3% calculados pelo Tribunal de Contas da União; o texto será promulgado pelo Congresso Nacional.",
+   "artigo_id": "n-d9b3505852",
+   "no_id": "senado"
   },
   {
-   "texto": "Comissão especial da Câmara dos Deputados aprovou o parecer da PEC 32/15, que reduz a maioridade penal para 16 anos.",
-   "artigo_id": "n-9d760fa9d1",
-   "no_id": "camara"
+   "texto": "A Comissão Mista de Orçamento do Congresso Nacional aprovou o relatório final da Lei de Diretrizes Orçamentárias de 2027, que vai a votação em sessão conjunta com 28 vetos presidenciais.",
+   "artigo_id": "n-5eacfa08fc",
+   "no_id": "congresso"
   },
   {
-   "texto": "A Agência Nacional de Vigilância Sanitária afastou o diretor da Gerência-Geral de Inspeção e Fiscalização Sanitária, investigado pela Polícia Federal.",
-   "artigo_id": "n-b048f6b9e3",
-   "no_id": "anvisa"
+   "texto": "O Ministério da Educação anunciou a ampliação de 13.522 vagas de professor e técnico nas universidades federais, por remanejamento e distribuição de cargos.",
+   "artigo_id": "n-058a9acd5e",
+   "no_id": "mec"
   },
   {
-   "texto": "O ministro da Justiça afirmou na Comissão de Segurança Pública da Câmara dos Deputados que o ministério supervisiona a Polícia Federal, mas não dirige investigações, após a não recondução de delegados do caso Banco Master.",
-   "artigo_id": "n-1940ba1817",
-   "no_id": "pf"
+   "texto": "A Advocacia-Geral da União ajuizou ação civil pública que pede cerca de R$ 30 milhões de dez influenciadores digitais que divulgaram sites de apostas.",
+   "artigo_id": "n-075b8c4f62",
+   "no_id": "agu"
   }
  ],
  "ranking": {
@@ -70,182 +70,182 @@
    {
     "id": "prf",
     "artigos": 20,
-    "peso": 114.00888689065376,
+    "peso": 129.81108492684172,
     "ultima": "2026-12-07T20:19+00:00"
    },
    {
     "id": "tse",
-    "artigos": 252,
-    "peso": 113.72097230906459,
+    "artigos": 250,
+    "peso": 111.7627681243246,
     "ultima": "2026-12-05T22:05+00:00"
    },
    {
     "id": "congresso",
-    "artigos": 133,
-    "peso": 97.10927404307431,
-    "ultima": "2026-12-08T20:24:00+00:00"
+    "artigos": 136,
+    "peso": 100.42683021457147,
+    "ultima": "2026-12-09T23:48+00:00"
    },
    {
     "id": "stf",
-    "artigos": 230,
-    "peso": 91.76984241154817,
-    "ultima": "2026-12-06T17:50+00:00"
+    "artigos": 231,
+    "peso": 91.59905305547704,
+    "ultima": "2026-12-09T15:35+00:00"
    },
    {
     "id": "camara",
-    "artigos": 97,
-    "peso": 63.88100458938001,
-    "ultima": "2026-12-08T21:14+00:00"
+    "artigos": 103,
+    "peso": 67.79740488344609,
+    "ultima": "2026-12-10T00:29:00+00:00"
    },
    {
     "id": "pf",
     "artigos": 114,
-    "peso": 46.95535881201506,
+    "peso": 46.71724401783258,
     "ultima": "2026-12-08T21:00+00:00"
    },
    {
     "id": "mec",
-    "artigos": 77,
-    "peso": 34.73289081447475,
-    "ultima": "2026-12-04T15:01:00+00:00"
+    "artigos": 79,
+    "peso": 35.38156044674519,
+    "ultima": "2026-12-09T22:09+00:00"
    },
    {
     "id": "caixa",
-    "artigos": 86,
-    "peso": 31.387572648631153,
-    "ultima": "2026-12-08T21:15+00:00"
+    "artigos": 87,
+    "peso": 31.458386530109383,
+    "ultima": "2026-12-09T00:32+00:00"
    },
    {
     "id": "anvisa",
     "artigos": 78,
-    "peso": 30.133808011686966,
+    "peso": 29.93388056859785,
     "ultima": "2026-12-08T20:11+00:00"
    },
    {
-    "id": "ibge",
-    "artigos": 62,
-    "peso": 23.31720137202871,
-    "ultima": "2026-12-08T13:41+00:00"
+    "id": "ms",
+    "artigos": 52,
+    "peso": 24.081420704173258,
+    "ultima": "2026-12-09T22:58+00:00"
    },
    {
-    "id": "ms",
-    "artigos": 51,
-    "peso": 23.16936951141278,
-    "ultima": "2026-12-07T15:20+00:00"
+    "id": "ibge",
+    "artigos": 64,
+    "peso": 23.846538946506286,
+    "ultima": "2026-12-09T13:07+00:00"
    },
    {
     "id": "tcu",
-    "artigos": 30,
-    "peso": 18.86829733183196,
-    "ultima": "2026-12-04T19:45:00+00:00"
+    "artigos": 34,
+    "peso": 21.58979196677791,
+    "ultima": "2026-12-09T23:48+00:00"
    },
    {
     "id": "petrobras",
     "artigos": 48,
-    "peso": 17.756646565368655,
+    "peso": 17.606212617065843,
     "ultima": "2026-12-07T18:31+00:00"
    },
    {
     "id": "ebc",
     "artigos": 46,
-    "peso": 16.50059473237045,
+    "peso": 16.338461538461537,
     "ultima": "2026-12-08T20:44+00:00"
+   },
+   {
+    "id": "agu",
+    "artigos": 44,
+    "peso": 15.628093645484947,
+    "ultima": "2026-12-09T15:10+00:00"
    },
    {
     "id": "inep",
     "artigos": 43,
-    "peso": 15.424468988954985,
+    "peso": 15.272909698996653,
     "ultima": "2026-12-04T10:42+00:00"
    },
    {
-    "id": "agu",
-    "artigos": 43,
-    "peso": 15.424468988954985,
-    "ultima": "2026-12-01T10:50+00:00"
+    "id": "mf",
+    "artigos": 30,
+    "peso": 14.018829323667504,
+    "ultima": "2026-12-09T23:48+00:00"
    },
    {
     "id": "inss",
-    "artigos": 31,
-    "peso": 14.40681371333811,
+    "artigos": 30,
+    "peso": 13.480457953292213,
     "ultima": "2026-12-06T15:11+00:00"
-   },
-   {
-    "id": "mf",
-    "artigos": 28,
-    "peso": 13.303168133063867,
-    "ultima": "2026-12-07T19:23:00+00:00"
    },
    {
     "id": "senado",
     "artigos": 24,
-    "peso": 12.57208750038386,
-    "ultima": "2026-11-25T23:52+00:00"
-   },
-   {
-    "id": "anp",
-    "artigos": 16,
-    "peso": 8.998665159402005,
-    "ultima": "2026-11-10T12:06:00+00:00"
-   },
-   {
-    "id": "bndes",
-    "artigos": 16,
-    "peso": 8.515070162398342,
-    "ultima": "2026-12-08T20:59+00:00"
+    "peso": 11.982784720999827,
+    "ultima": "2026-12-09T23:48+00:00"
    },
    {
     "id": "mpf",
     "artigos": 23,
-    "peso": 8.250297366185215,
+    "peso": 8.169230769230769,
     "ultima": "2026-11-30T21:59+00:00"
+   },
+   {
+    "id": "anp",
+    "artigos": 15,
+    "peso": 8.133686940715382,
+    "ultima": "2026-12-09T17:04+00:00"
    },
    {
     "id": "aneel",
     "artigos": 17,
-    "peso": 7.741469728376784,
+    "peso": 7.729288462436549,
     "ultima": "2026-12-08T17:40+00:00"
    },
    {
+    "id": "bndes",
+    "artigos": 15,
+    "peso": 7.614327385592505,
+    "ultima": "2026-12-08T20:59+00:00"
+   },
+   {
     "id": "inmet",
-    "artigos": 20,
-    "peso": 7.1741716227697525,
-    "ultima": "2026-12-03T11:19+00:00"
+    "artigos": 21,
+    "peso": 7.458862876254179,
+    "ultima": "2026-12-09T23:59+00:00"
    },
    {
     "id": "cnj",
     "artigos": 19,
-    "peso": 6.815463041631265,
+    "peso": 6.748494983277591,
     "ultima": "2026-12-05T13:55+00:00"
    },
    {
     "id": "cmn",
     "artigos": 18,
-    "peso": 6.456754460492777,
+    "peso": 6.393311036789297,
     "ultima": "2026-12-03T22:46+00:00"
-   },
-   {
-    "id": "stj",
-    "artigos": 16,
-    "peso": 6.305491805795825,
-    "ultima": "2026-11-12T15:40+00:00"
    },
    {
     "id": "tst",
     "artigos": 13,
-    "peso": 5.768000733101598,
+    "peso": 5.751169490855663,
     "ultima": "2026-10-28T22:36+00:00"
    },
    {
     "id": "secom",
     "artigos": 11,
-    "peso": 5.561698404687072,
+    "peso": 5.579172968254367,
     "ultima": "2026-12-03T14:45+00:00"
    },
    {
     "id": "cvm",
     "artigos": 12,
-    "peso": 5.381772315104324,
+    "peso": 5.376973729114951,
     "ultima": "2026-12-01T18:49:00+00:00"
+   },
+   {
+    "id": "stj",
+    "artigos": 15,
+    "peso": 5.327759197324414,
+    "ultima": "2026-11-12T15:40+00:00"
    }
   ],
   "pessoas": [
@@ -260,9 +260,9 @@
     "uf": null,
     "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Foto_oficial_de_Luiz_In%C3%A1cio_Lula_da_Silva_%28estreita%29.jpg?width=160",
     "foto_fonte": "https://www.wikidata.org/wiki/Q37181",
-    "artigos": 339,
-    "peso": 146.68212206457122,
-    "ultima": "2026-12-07T21:33+00:00"
+    "artigos": 343,
+    "peso": 148.25324515301685,
+    "ultima": "2026-12-09T21:22+00:00"
    },
    {
     "id": "flavio-bolsonaro",
@@ -276,7 +276,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5894.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5894",
     "artigos": 140,
-    "peso": 57.81512642320307,
+    "peso": 57.56714073765412,
     "ultima": "2026-12-01T13:05+00:00"
    },
    {
@@ -290,9 +290,9 @@
     "uf": "AP",
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador3830.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/3830",
-    "artigos": 68,
-    "peso": 50.867841893334074,
-    "ultima": "2026-12-08T20:55:00+00:00"
+    "artigos": 69,
+    "peso": 52.43388703483503,
+    "ultima": "2026-12-09T23:43:00+00:00"
    },
    {
     "id": "damares-alves",
@@ -306,7 +306,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador6335.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/6335",
     "artigos": 39,
-    "peso": 34.996386822529225,
+    "peso": 35.590118152524134,
     "ultima": "2026-12-07T20:28:00+00:00"
    },
    {
@@ -321,7 +321,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador825.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/825",
     "artigos": 37,
-    "peso": 32.124430977367304,
+    "peso": 32.650217517036715,
     "ultima": "2026-12-08T20:24:00+00:00"
    },
    {
@@ -336,7 +336,7 @@
     "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Nunes_Marques%2C_February_2025_%28cropped%29.jpg?width=160",
     "foto_fonte": "https://www.wikidata.org/wiki/Q99831978",
     "artigos": 66,
-    "peso": 29.088632899211326,
+    "peso": 29.03498413975697,
     "ultima": "2026-12-06T17:50+00:00"
    },
    {
@@ -350,9 +350,9 @@
     "uf": "PB",
     "foto": "https://www.camara.leg.br/internet/deputado/bandep/160674.jpg",
     "foto_fonte": "https://www.camara.leg.br/deputados/160674",
-    "artigos": 28,
-    "peso": 21.201811402325387,
-    "ultima": "2026-12-03T00:12+00:00"
+    "artigos": 30,
+    "peso": 22.645742521617002,
+    "ultima": "2026-12-09T21:18+00:00"
    },
    {
     "id": "edson-fachin",
@@ -366,8 +366,23 @@
     "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Luiz_Edson_Fachin-12-05.2015.jpg?width=160",
     "foto_fonte": "https://www.wikidata.org/wiki/Q10320705",
     "artigos": 53,
-    "peso": 20.088824141782325,
+    "peso": 19.939515535135037,
     "ultima": "2026-12-03T19:02+00:00"
+   },
+   {
+    "id": "flavio-arns",
+    "nome": "Flávio Arns",
+    "nome_completo": "Flávio José Arns",
+    "cargo": "Senador, PR",
+    "no_id": "senado",
+    "poder": "legislativo",
+    "partido": "PSB",
+    "uf": "PR",
+    "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador345.jpg",
+    "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/345",
+    "artigos": 17,
+    "peso": 15.513641245972075,
+    "ultima": "2026-12-09T22:09:00+00:00"
    },
    {
     "id": "astronauta-marcos-pontes",
@@ -381,23 +396,8 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador6009.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/6009",
     "artigos": 17,
-    "peso": 15.254835281615302,
+    "peso": 15.513641245972075,
     "ultima": "2026-11-30T17:59:00+00:00"
-   },
-   {
-    "id": "flavio-arns",
-    "nome": "Flávio Arns",
-    "nome_completo": "Flávio José Arns",
-    "cargo": "Senador, PR",
-    "no_id": "senado",
-    "poder": "legislativo",
-    "partido": "PSB",
-    "uf": "PR",
-    "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador345.jpg",
-    "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/345",
-    "artigos": 16,
-    "peso": 14.357492029755578,
-    "ultima": "2026-12-04T20:34:00+00:00"
    },
    {
     "id": "izalci-lucas",
@@ -411,8 +411,23 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador4770.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/4770",
     "artigos": 15,
-    "peso": 13.460148777895855,
+    "peso": 13.688506981740066,
     "ultima": "2026-12-04T15:01:00+00:00"
+   },
+   {
+    "id": "esperidiao-amin",
+    "nome": "Esperidião Amin",
+    "nome_completo": "Esperidião Amin Helou Filho",
+    "cargo": "Senador, SC",
+    "no_id": "senado",
+    "poder": "legislativo",
+    "partido": "PP",
+    "uf": "SC",
+    "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador22.jpg",
+    "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/22",
+    "artigos": 12,
+    "peso": 10.950805585392052,
+    "ultima": "2026-12-09T22:31:00+00:00"
    },
    {
     "id": "leany-lemos",
@@ -426,7 +441,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5977.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5977",
     "artigos": 12,
-    "peso": 10.768119022316684,
+    "peso": 10.950805585392052,
     "ultima": "2026-11-27T20:52:00+00:00"
    },
    {
@@ -441,7 +456,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5985.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5985",
     "artigos": 12,
-    "peso": 10.768119022316684,
+    "peso": 10.950805585392052,
     "ultima": "2026-11-27T15:05:00+00:00"
    },
    {
@@ -456,8 +471,23 @@
     "foto": "https://www.camara.leg.br/internet/deputado/bandep/74856.jpg",
     "foto_fonte": "https://www.camara.leg.br/deputados/74856",
     "artigos": 11,
-    "peso": 9.980855117892107,
+    "peso": 10.114285714285714,
     "ultima": "2026-12-04T14:38+00:00"
+   },
+   {
+    "id": "mara-gabrilli",
+    "nome": "Mara Gabrilli",
+    "nome_completo": "Mara Cristina Gabrilli",
+    "cargo": "Senadora, SP",
+    "no_id": "senado",
+    "poder": "legislativo",
+    "partido": "PSD",
+    "uf": "SP",
+    "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5376.jpg",
+    "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5376",
+    "artigos": 11,
+    "peso": 10.038238453276048,
+    "ultima": "2026-12-09T22:09:00+00:00"
    },
    {
     "id": "alessandro-vieira",
@@ -471,23 +501,8 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5982.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5982",
     "artigos": 11,
-    "peso": 9.87077577045696,
+    "peso": 10.038238453276048,
     "ultima": "2026-12-08T18:36:00+00:00"
-   },
-   {
-    "id": "esperidiao-amin",
-    "nome": "Esperidião Amin",
-    "nome_completo": "Esperidião Amin Helou Filho",
-    "cargo": "Senador, SC",
-    "no_id": "senado",
-    "poder": "legislativo",
-    "partido": "PP",
-    "uf": "SC",
-    "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador22.jpg",
-    "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/22",
-    "artigos": 11,
-    "peso": 9.87077577045696,
-    "ultima": "2026-11-25T19:52:00+00:00"
    },
    {
     "id": "dario-carnevalli-durigan",
@@ -501,8 +516,23 @@
     "foto": null,
     "foto_fonte": null,
     "artigos": 26,
-    "peso": 9.86505778032192,
+    "peso": 9.792165794323362,
     "ultima": "2026-12-07T20:49+00:00"
+   },
+   {
+    "id": "eduardo-braga",
+    "nome": "Eduardo Braga",
+    "nome_completo": "Carlos Eduardo de Souza Braga",
+    "cargo": "Senador, AM",
+    "no_id": "senado",
+    "poder": "legislativo",
+    "partido": "MDB",
+    "uf": "AM",
+    "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador4994.jpg",
+    "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/4994",
+    "artigos": 12,
+    "peso": 9.297667843761339,
+    "ultima": "2026-12-09T23:48+00:00"
    },
    {
     "id": "randolfe-rodrigues",
@@ -516,38 +546,8 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5012.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5012",
     "artigos": 10,
-    "peso": 8.973432518597237,
+    "peso": 9.125671321160043,
     "ultima": "2026-11-19T21:27:00+00:00"
-   },
-   {
-    "id": "mara-gabrilli",
-    "nome": "Mara Gabrilli",
-    "nome_completo": "Mara Cristina Gabrilli",
-    "cargo": "Senadora, SP",
-    "no_id": "senado",
-    "poder": "legislativo",
-    "partido": "PSD",
-    "uf": "SP",
-    "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5376.jpg",
-    "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5376",
-    "artigos": 10,
-    "peso": 8.973432518597237,
-    "ultima": "2026-11-17T12:00:00+00:00"
-   },
-   {
-    "id": "eduardo-braga",
-    "nome": "Eduardo Braga",
-    "nome_completo": "Carlos Eduardo de Souza Braga",
-    "cargo": "Senador, AM",
-    "no_id": "senado",
-    "poder": "legislativo",
-    "partido": "MDB",
-    "uf": "AM",
-    "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador4994.jpg",
-    "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/4994",
-    "artigos": 9,
-    "peso": 7.564974432875063,
-    "ultima": "2026-11-19T20:36:00+00:00"
    },
    {
     "id": "fernando-rodolfo",
@@ -561,7 +561,7 @@
     "foto": "https://www.camara.leg.br/internet/deputado/bandep/204427.jpg",
     "foto_fonte": "https://www.camara.leg.br/deputados/204427",
     "artigos": 8,
-    "peso": 7.3989047097480825,
+    "peso": 7.4526315789473685,
     "ultima": "2026-12-08T17:46+00:00"
    },
    {
@@ -576,7 +576,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5672.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5672",
     "artigos": 8,
-    "peso": 6.640111344156553,
+    "peso": 6.743153871300326,
     "ultima": "2026-12-04T12:10:00+00:00"
    },
    {
@@ -591,27 +591,890 @@
     "foto": null,
     "foto_fonte": "https://www.wikidata.org/wiki/Q10392065",
     "artigos": 7,
-    "peso": 6.2814027630180655,
+    "peso": 6.3879699248120305,
     "ultima": "2026-12-08T19:39:00+00:00"
    },
    {
-    "id": "teresa-leitao",
-    "nome": "Teresa Leitão",
-    "nome_completo": "Maria Teresa Leitão de Melo",
-    "cargo": "Senadora, PE",
-    "no_id": "senado",
-    "poder": "legislativo",
-    "partido": "PT",
+    "id": "andrei-augusto-passos-rodrigues",
+    "nome": "Augusto Coutinho",
+    "nome_completo": "Andrei Augusto Passos Rodrigues",
+    "cargo": "Diretor(a)-Geral · PF",
+    "no_id": "pf",
+    "poder": "executivo",
+    "partido": "REPUBLICANOS",
     "uf": "PE",
-    "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador6338.jpg",
-    "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/6338",
-    "artigos": 7,
-    "peso": 6.2814027630180655,
-    "ultima": "2026-11-30T16:50:00+00:00"
+    "foto": "https://www.camara.leg.br/internet/deputado/bandep/160665.jpg",
+    "foto_fonte": "https://www.camara.leg.br/deputados/160665",
+    "artigos": 11,
+    "peso": 5.598184783506784,
+    "ultima": "2026-12-08T21:00+00:00"
    }
   ]
  },
  "artigos": [
+  {
+   "id": "n-8f66ef7e38",
+   "titulo": "Relator defende taxar plataformas digitais como parte de ajuste fiscal maior; acompanhe",
+   "url": "https://www.camara.leg.br/noticias/1328038-relator-defende-taxar-plataformas-digitais-como-parte-de-ajuste-fiscal-maior-acompanhe",
+   "data": "2026-12-10T00:31+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Plenário da Câmara analisa a proposta"
+  },
+  {
+   "id": "n-04a4afd6a8",
+   "titulo": "Senado aprova projeto que aumenta penas para crimes sexuais",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-aprova-projeto-que-aumenta-penas-para-crimes-sexuais",
+   "data": "2026-12-10T00:29:00+00:00",
+   "fonte": "senado",
+   "nos": [
+    "camara"
+   ],
+   "pessoas": [
+    "delegada-katarina",
+    "soraya-thronicke"
+   ],
+   "resumo": "O Senado aprovou nesta quarta-feira (9) o projeto que cria a Lei da Dignidade Sexual. O texto aumenta as penas para crimes como estupro e assédio sexual; amplia as restrições ao exercício de cargos públicos e mandatos eletivos por condenados por crimes sexuais; e proíbe visitas íntimas a presos condenados por estupro. O projeto (PL 3.984/2025) já havia sido aprovado na Câmara dos Deputados, mas, como foi alterado no Senado, irá retornar àquela Casa para nova análise. A autora da proposta é a deputada federal Delegada Katarina (PSD-SE). No Senado, a relatora da matéria foi Soraya Thronicke (PSB"
+  },
+  {
+   "id": "n-7ec107a66a",
+   "titulo": "Setor produtivo e centrais sindicais criticam manutenção da Taxa Selic",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-e-centrais-sindicais-criticam-manutencao-da-taxa-selic",
+   "data": "2026-12-10T00:28+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Entidades do setor produtivo e centrais sindicais criticaram a decisão do Comitê de Política Monetária (Copom) do Banco Central de manter a taxa básica de juros (Selic) em 13,75% ao ano. Para representantes da indústria, da construção civil e do mercado imobiliário, a medida prolonga um cenário restritivo, encarece o crédito e compromete investimentos e geração de empregos. Notícias relacionadas: Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida. Já as centrais sindicais questionam a eficácia dos juros elevados no controle da inflação e apontam impactos negativos sobre as co"
+  },
+  {
+   "id": "n-a8855e833f",
+   "titulo": "Áudio: Vai ao Plenário uso de cães farejadores em vigilância agropecuária de fronteiras",
+   "url": "https://www12.senado.leg.br/noticias/audios/2026/12/vai-ao-plenario-uso-de-caes-farejadores-em-vigilancia-agropecuaria-de-fronteiras",
+   "data": "2026-12-10T00:11:00+00:00",
+   "fonte": "senado",
+   "nos": [],
+   "pessoas": [
+    "chico-rodrigues"
+   ],
+   "resumo": "A Comissão de Agricultura e Reforma Agrária (CRA) aprovou projeto que torna obrigatório o uso de cães farejadores na vigilância agropecuária de fronteira (PL 6.028/2019). O relator, senador Chico Rodrigues (PSB-RR), retirou do texto o trecho que previa punições aos viajantes que trouxessem produtos proibidos ao Brasil, mas acatou parcialmente uma emenda que permite o uso dos cães farejadores em ações de fiscalização do trânsito interestadual de plantas e animais."
+  },
+  {
+   "id": "n-f496720cf1",
+   "titulo": "Aprovado protocolo de atendimento a mulher vítima de violência doméstica",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/aprovado-protocolo-de-atendimento-a-mulher-vitima-de-violencia-domestica",
+   "data": "2026-12-10T00:04:00+00:00",
+   "fonte": "senado",
+   "nos": [
+    "camara"
+   ],
+   "pessoas": [],
+   "resumo": "Mulheres vítimas de violência doméstica e familiar poderão contar com um padrão nacional de atendimento em serviços públicos e privados. É o que prevê projeto de lei aprovado nesta quarta-feira (9) em decisão final pela Comissão de Direitos Humanos (CDH). O texto poderá seguir diretamente para a Câmara dos Deputados, a menos que haja pedido para votação no Plenário do Senado. O PL 1.985/2026 cria o Protocolo Nacional Obrigatório de Padronização do Atendimento às Mulheres Vítimas de Violência Doméstica e Familiar, com foco na humanização e dignidade. A matéria leva em consideração uma série de "
+  },
+  {
+   "id": "n-962b134a3f",
+   "titulo": "Inmet emite alerta vermelho para cinco estados por onda de calor",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-emite-alerta-vermelho-para-cinco-estados-por-onda-de-calor",
+   "data": "2026-12-09T23:59+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "inmet"
+   ],
+   "pessoas": [],
+   "resumo": "O Instituto Nacional de Meteorologia (Inmet) emitiu um aviso vermelho de grande perigo para onda de calor até o dia 14 de dezembro. Nos próximos dias, as temperaturas máximas devem permanecer acima da média em áreas do Nordeste e do norte de Minas Gerais. Em algumas localidades, os valores poderão superar em mais de 5°C a média climatológica por pelo menos cinco dias consecutivos. Notícias relacionadas: Dezembro terá chuvas e calor acima da média em grande parte do país. Inmet publica aviso meteorológico de temporal para o Sul do país. O aviso atinge cinco estados: Minas Gerais, Bahia, Goiás, "
+  },
+  {
+   "id": "n-16e52e151a",
+   "titulo": "Aos 92 anos, Luiza Erundina se despede da Câmara dos Deputados após 28 anos de mandato",
+   "url": "https://www.camara.leg.br/noticias/1328001-aos-92-anos-luiza-erundina-se-despede-da-camara-dos-deputados-apos-28-anos-de-mandato",
+   "data": "2026-12-09T23:59+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [
+    "luiza-erundina"
+   ],
+   "resumo": "Depois de sete mandatos consecutivos como deputada federal, ela foi eleita deputada estadual em São Paulo"
+  },
+  {
+   "id": "n-c14a024b0e",
+   "titulo": "Áudio: Senado prorroga incentivo à navegação de cabotagem no Norte e Nordeste",
+   "url": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-prorroga-incentivo-a-navegacao-de-cabotagem-no-norte-e-nordeste",
+   "data": "2026-12-09T23:52:00+00:00",
+   "fonte": "senado",
+   "nos": [
+    "camara"
+   ],
+   "pessoas": [],
+   "resumo": "O Senado aprovou nesta quarta-feira (9) projeto de lei complementar que prorroga até 8 de janeiro de 2032 a isenção do Adicional ao Frete para a Renovação da Marinha Mercante (AFRMM), para o transporte de mercadorias pela costa, fluvial ou lacustre, quando a origem ou o destino for um porto das regiões Norte ou Nordeste (PLP 80/2026). O texto, já analisado pela Câmara dos Deputados, segue para sanção presidencial."
+  },
+  {
+   "id": "n-dc112818c0",
+   "titulo": "Senado confirma acordo do Mercosul sobre medidas protetivas a mulheres",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-confirma-acordo-do-mercosul-sobre-medidas-protetivas-a-mulheres",
+   "data": "2026-12-09T23:51:00+00:00",
+   "fonte": "senado",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "O Senado aprovou nesta quarta-feira (9) o texto do acordo para reconhecimento mútuo, entre os países do Mercosul e Estados associados, de medidas de proteção concedidas a mulheres vítimas de violência de gênero. O objetivo é garantir que essas medidas continuem válidas mesmo quando a mulher precisar se deslocar para outro país do bloco. O Projeto de Decreto Legislativo (PDL) 274/2026 ratifica o texto do Acordo sobre o Reconhecimento Mútuo de Medidas de Proteção às Mulheres em Situações de Violência de Gênero, assinado em 2022 em Assunção, no Paraguai, pelo Brasil e demais países do bloco. A pr"
+  },
+  {
+   "id": "n-d9b3505852",
+   "titulo": "Reforma tributária: Senado aprova CBS de 10,5% para 2027",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027",
+   "data": "2026-12-09T23:48+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "tcu",
+    "mf",
+    "congresso",
+    "senado"
+   ],
+   "pessoas": [
+    "eduardo-braga"
+   ],
+   "resumo": "O plenário do Senado Federal aprovou nesta quarta-feira (9) a alíquota de referência de 10,5% para a Contribuição sobre Bens e Serviços (CBS), novo tributo federal sobre o consumo que começa a valer em 2027. A proposta foi aprovada em votação simbólica e agora será promulgada pelo Congresso Nacional. Relatada pelo senador Eduardo Braga (MDB-AM), o texto foi construído em entendimento com o Ministério da Fazenda e já havia sido aprovado , mais cedo, pela Comissão de Assuntos Econômicos (CAE). O percentual é inferior aos 11,3% calculados pelo Tribunal de Contas da União (TCU) no fim de outubro. "
+  },
+  {
+   "id": "n-55a8886028",
+   "titulo": "Áudio: Nos 300 dias do pacto contra feminicídio, Davi destaca atuação do Senado",
+   "url": "https://www12.senado.leg.br/noticias/audios/2026/12/nos-300-dias-do-pacto-contra-feminicidio-davi-destaca-atuacao-do-senado",
+   "data": "2026-12-09T23:43:00+00:00",
+   "fonte": "senado",
+   "nos": [],
+   "pessoas": [
+    "davi-alcolumbre"
+   ],
+   "resumo": "No lançamento do balanço de 300 dias do Pacto Nacional Brasil contra o Feminicídio, apresentado nesta quarta-feira (9) no Palácio do Planalto, o presidente do Senado, Davi Alcolumbre, destacou a atuação da Casa. Ele lembrou que, no último ano, o Senado aprovou 19 leis voltadas à proteção das mulheres. O pacto articula Executivo, Legislativo e Judiciário. Segundo o balanço, o tempo médio de análise das medidas protetivas de urgência caiu de 16 dias para 48 horas. Entre janeiro e outubro de 2026, foram concedidas 588.712 medidas."
+  },
+  {
+   "id": "n-e92d56e6a2",
+   "titulo": "Estado de São Paulo registra enchentes e alagamentos com chuvas fortes",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sao-paulo-registra-enchentes-e-alagamentos-com-chuvas-fortes-hoje",
+   "data": "2026-12-09T23:42+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "O estado de São Paulo registrou chuvas intensas nesta quarta-feira (9), atingindo principalmente a região central do estado, desde Piracicaba até a região metropolitana. A Defesa Civil estadual emitiu 51 alertas para risco de chuvas e alagamentos. Também houve registro de extravasamento de rios nas cidades de Cajuru, Mogi das Cruzes, Mariápolis, Itatiba, Piracicaba, Atibaia, Jaguariúna e Ribeirão Pires. Nas cidades de Santa Bárbara d'Oeste, Paulínia e Pariquera-Açu houve registro de situação de emergência, que ocorre quando o rio está quase transbordando. Notícias relacionadas: Defesa Civil de"
+  },
+  {
+   "id": "n-c6ca8a0d0e",
+   "titulo": "Vai à sanção prazo maior de proteção a novas variedades de plantas",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/vai-a-sancao-prazo-maior-de-protecao-a-novas-variedades-de-plantas",
+   "data": "2026-12-09T23:30:00+00:00",
+   "fonte": "senado",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "O Plenário do Senado aprovou nesta quarta-feira (9) um projeto de lei que, entre outras medidas, amplia de 18 para 25 anos o prazo de proteção de cultivares de videiras, árvores frutíferas, árvores florestais e árvores e plantas ornamentais. A matéria (PL 2.143/2025) segue agora para a sanção da Presidência da República. Cultivar é uma variedade selecionada de uma espécie de planta, obtida por seleção ou melhoramento genético, que mantém características próprias e estáveis ao longo do tempo. A proposta teve origem em um projeto apresentado no Senado em 2018 — o PLS 404/2018, do então senador G"
+  },
+  {
+   "id": "n-c2f822e298",
+   "titulo": "Mulheres mostram avanços e desafios nos 300 dias do Pacto contra o Feminicídio",
+   "url": "https://www.camara.leg.br/noticias/1327969-mulheres-mostram-avancos-e-desafios-nos-300-dias-do-pacto-contra-o-feminicidio",
+   "data": "2026-12-09T23:28+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Participantes de debate pedem atenção a cidades de até 10 mil habitantes e dados mais detalhados sobre as vítimas"
+  },
+  {
+   "id": "n-74e6ce265c",
+   "titulo": "Câmara aprova a Convenção Interamericana sobre Proteção dos Direitos Humanos dos Idosos",
+   "url": "https://www.camara.leg.br/noticias/1327976-camara-aprova-a-convencao-interamericana-sobre-protecao-dos-direitos-humanos-dos-idosos",
+   "data": "2026-12-09T23:25+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Texto segue para o Senado"
+  },
+  {
+   "id": "n-5085f023b9",
+   "titulo": "Governo reconhece mais oito cidades do Pará afetadas por desastres",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-reconhece-mais-oito-cidades-do-para-afetadas-por-desastres",
+   "data": "2026-12-09T23:16+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "midr"
+   ],
+   "pessoas": [],
+   "resumo": "O Ministério da Integração e do Desenvolvimento Regional (MIDR) reconheceu nesta quarta-feira (9) a situação de emergência em mais oito cidades paraenses afetadas por desastres. Com a medida, as prefeituras estão aptas a solicitar recursos do governo federal para ações de defesa civil. Os municípios com reconhecimento por estiagem são: Acará, Medicilândia, Nova Esperança do Piriá, Oeiras do Pará e Salvaterra. Baião e Itaituba obtiveram o reconhecimento federal de situação de emergência por causa de incêndio florestal. Vitória do Xingu foi atingida por outras infestações. Notícias relacionadas:"
+  },
+  {
+   "id": "n-43d998b28c",
+   "titulo": "Câmara aprova projeto que inclui educação financeira nos ensinos fundamental e médio",
+   "url": "https://www.camara.leg.br/noticias/1327961-camara-aprova-projeto-que-inclui-educacao-financeira-nos-ensinos-fundamental-e-medio",
+   "data": "2026-12-09T23:15+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Texto será enviado à sanção presidencial"
+  },
+  {
+   "id": "n-a614712d1a",
+   "titulo": "Gilberto Gil recebe da USP título de doutor honoris causa",
+   "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/gilberto-gil-recebe-da-usp-titulo-de-doutor-honoris-causa",
+   "data": "2026-12-09T23:11+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "O cantor, compositor e ex-ministro da Cultura Gilberto Gil recebeu, nesta quarta-feira (9), da Universidade de São Paulo (USP), o título de doutor honoris causa . A cerimônia foi realizada no auditório do Centro de Difusão Internacional (CDI), localizado na Cidade Universitária. Aprovada pelo Conselho Universitário, na sessão realizada em 25 de agosto deste ano, a proposta de concessão do título foi apresentada pela Escola de Comunicações e Artes (ECA), por meio do Departamento de Cinema, Rádio e Televisão, que destacou que Gil “é uma das maiores personalidades da cultura nacional dos séculos "
+  },
+  {
+   "id": "n-29f718dfc8",
+   "titulo": "Inaugurado o Senado Cultural, novo espaço público da capital federal",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/inaugurado-o-senado-cultural-novo-espaco-publico-da-capital-federal",
+   "data": "2026-12-09T23:09:00+00:00",
+   "fonte": "senado",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Por iniciativa do Senado Federal, foi inaugurado nesta quarta-feira (9) um novo espaço público na capital brasileira. O Senado Cultural - Senador Eunício Oliveira reúne arte, cultura, história, democracia e lazer às margens do Lago Paranoá, em Brasília. Localizado ao lado da Universidade de Brasília (UnB), o Senado Cultural estará aberto ao público a partir desta quinta-feira (10) e funcionará de quarta a segunda, das 9h às 17h, fechando apenas às terças -feiras. A entrada é gratuita. A primeira exposição, Senado em Movimento: 200 anos de História, é inédita e fica em cartaz até junho de 2027."
+  },
+  {
+   "id": "n-3b978157a5",
+   "titulo": "Senado fixa em 10,5% a alíquota de referência da CBS, novo tributo, para 2027",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027",
+   "data": "2026-12-09T23:06:00+00:00",
+   "fonte": "senado",
+   "nos": [
+    "tcu"
+   ],
+   "pessoas": [
+    "eduardo-braga"
+   ],
+   "resumo": "A alíquota de referência da Contribuição sobre Bens e Serviços (CBS) em 2027 será de 10,5%. O índice foi aprovado pelo Senado nesta quarta-feira (9) e fica 0,8 ponto percentual abaixo dos 11,3% calculados pelo Tribunal de Contas da União (TCU) para preservar a carga tributária federal sobre o consumo. O texto segue para promulgação. O projeto de resolução (PRS 76/2026) é a conclusão do parecer do senador Eduardo Braga (MDB-AM) ao Aviso 1/2026, com o cálculo encaminhado pelo TCU ao Senado. A Comissão de Assuntos Econômicos (CAE) aprovou o parecer na manhã desta quarta-feira, e o projeto seguiu "
+  },
+  {
+   "id": "n-5eacfa08fc",
+   "titulo": "Comissão Mista de Orçamento aprova Lei de Diretrizes Orçamentárias",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/comissao-mista-de-orcamento-aprova-lei-de-diretrizes-orcamentarias",
+   "data": "2026-12-09T23:05:00+00:00",
+   "fonte": "senado",
+   "nos": [
+    "congresso"
+   ],
+   "pessoas": [],
+   "resumo": "A Comissão Mista de Orçamento do Congresso Nacional aprovou nesta quarta-feira (9) o relatório final da Lei de Diretrizes Orçamentárias (LDO) de 2027 (PLN 2/2026). A LDO estabelece as regras para a elaboração do Orçamento do ano seguinte, fixando uma meta de resultado relacionada a receitas e despesas. A LDO 2027 estabelece meta de superávit de R$ 73,22 bilhões (0,5% do PIB), com limite de tolerância de R$ 36,61 bilhões. No projeto original do governo, estavam relacionadas 71 despesas que não podiam ser contingenciadas por determinação legal ou constitucional. Na primeira versão do relatório, "
+  },
+  {
+   "id": "n-5068030524",
+   "titulo": "Dólar cai 0,70% e fecha abaixo de R$ 5,70 em dia de Copom",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-070-e-fecha-abaixo-de-r-570-em-dia-de-copom",
+   "data": "2026-12-09T22:58+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "O dólar fechou em queda nesta quarta-feira (9), abaixo de R$ 5,70, enquanto os investidores acompanharam a decisão do Federal Reserve (Fed), nos Estados Unidos, e aguardavam o anúncio do Comitê de Política Monetária (Copom), no Brasil. Na bolsa, o Ibovespa avançou 0,23%, aos 168,1 mil pontos, registrando a primeira alta de dezembro. O petróleo fechou em queda, pressionado pelo aumento dos estoques estadunidenses e pelas perspectivas de oferta global. Números do dia Dólar comercial: R$ 5,6843 (-0,70%) Ibovespa: 168.112,33 pontos (+0,23%) Petróleo tipo Brent: US$ 89,70 (-1,16%) Petróleo tipo WTI"
+  },
+  {
+   "id": "n-a91a5855a8",
+   "titulo": "Câmara aprova projeto sobre compras no SUS e criação de política de diagnóstico e vigilância laboratorial",
+   "url": "https://www.camara.leg.br/noticias/1327916-camara-aprova-projeto-sobre-compras-no-sus-e-criacao-de-politica-de-diagnostico-e-vigilancia-laboratorial",
+   "data": "2026-12-09T22:58+00:00",
+   "fonte": "camara",
+   "nos": [
+    "ms"
+   ],
+   "pessoas": [],
+   "resumo": "Proposta permite ao Ministério da Saúde gerenciar compras centralizadas destinadas ao SUS demandadas por estados e municípios"
+  },
+  {
+   "id": "n-e3e190f0a1",
+   "titulo": "Relator exclui taxação de alta renda do agro de pacote fiscal",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/relator-exclui-taxacao-de-alta-renda-do-agro-de-pacote-fiscal",
+   "data": "2026-12-09T22:49+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "camara"
+   ],
+   "pessoas": [
+    "claudio-cajado"
+   ],
+   "resumo": "O relator do novo pacote fiscal em tramitação na Câmara dos Deputados, Claudio Cajado (PP-BA), informou nesta quarta-feira (9) que excluiu da proposta a cobrança de Imposto de Renda (IR) mínimo de 10% para produtores rurais com renda anual superior a R$ 600 mil. Com isso, a arrecadação prevista com a proposta deverá ser menor. O substitutivo (texto alternativo) apresentado pelo parlamentar ao projeto de lei (PL) 6155/2026 manteve a tributação das grandes plataformas digitais, as chamadas big techs, e aumentou a contribuição sobre o lucro dos bancos . Notícias relacionadas: Pacote fiscal: Câmar"
+  },
+  {
+   "id": "n-1d2bd66b47",
+   "titulo": "Áudio: Senado Cultural é inaugurado com homenagem a Eunício Oliveira",
+   "url": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-cultural-e-inaugurado-com-homenagem-a-eunicio-oliveira",
+   "data": "2026-12-09T22:32:00+00:00",
+   "fonte": "senado",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Foi inaugurado nesta quarta-feira (9) o Senado Cultural - Senador Eunício Oliveira, às margens do Lago Paranoá, em Brasília. Ocupa o espaço do antigo Clube do Servidor Público, projetado pelo arquiteto Armando Favato, e tem jardins com paisagismo do escritório Burle Marx. A primeira atração aberta ao público é a exposição Senado em Movimento: 200 anos de história. O centro ganhará teatro, biblioteca e galerias. O nome homenageia o ex-presidente do Senado, que morreu em novembro."
+  },
+  {
+   "id": "n-a3baee97bf",
+   "titulo": "Áudio: Conselhos podem ter prazo de 90 dias para registrar engenheiros e agrônomos",
+   "url": "https://www12.senado.leg.br/noticias/audios/2026/12/conselhos-podem-ter-prazo-de-90-dias-para-registrar-engenheiros-e-agronomos",
+   "data": "2026-12-09T22:31:00+00:00",
+   "fonte": "senado",
+   "nos": [],
+   "pessoas": [
+    "esperidiao-amin"
+   ],
+   "resumo": "Os conselhos regionais de Engenharia e Agronomia poderão ter prazo de 90 dias para conceder o registro profissional a engenheiros e engenheiros-agrônomos, e de até 45 dias para registrar empresas. A regra está em projeto que atualiza as normas para o exercício dessas profissões, aprovado nesta quarta-feira (9) pela Comissão de Assuntos Sociais (CAS) do Senado. O texto segue para o Plenário em regime de urgência. O PL 1.024/2020, do Poder Executivo, altera a Lei 5.194, de 1966. Para o relator na CAS, senador Esperidião Amin (PP-SC), o objetivo é modernizar as regras de 1966, levando em conta as"
+  },
+  {
+   "id": "n-321812e37b",
+   "titulo": "No mundo, 35 jornalistas foram mortos por exercer a profissão",
+   "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/no-mundo-35-jornalistas-foram-mortos-por-exercer-profissao",
+   "data": "2026-12-09T22:31+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Em todo o mundo, 35 jornalistas foram mortos em razão do exercício da profissão no último ano, de acordo com balanço divulgado nesta quarta-feira (9) pela Repórteres Sem Fronteiras (RSF). As mortes ocorreram em 15 países, a maior parte registrada na América Latina, onde 18 jornalistas foram vítimas no último ano, o que corresponde a 51% do total.. Notícias relacionadas: Pacto contra feminicídio reduz prazo de análise de medidas protetivas. Casamentos entre pessoas do mesmo sexo crescem 8,8% e atingem recorde. Maioria das mulheres já sofreu assédio ou violência no trabalho. Segundo o relatório,"
+  },
+  {
+   "id": "n-2dd3a00db0",
+   "titulo": "Isenção para transporte aquaviário no Norte e no Nordeste vai à sanção",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/isencao-para-transporte-aquaviario-no-norte-e-no-nordeste-vai-a-sancao",
+   "data": "2026-12-09T22:25:00+00:00",
+   "fonte": "senado",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "O Plenário do Senado aprovou nesta quarta-feira (9) a prorrogação — por cinco anos — do prazo de isenção do Adicional ao Frete para a Renovação da Marinha Mercante (AFRMM) para transportes marítimos e fluviais que tenham origem ou destino em portos das regiões Norte ou Nordeste. O projeto de lei complementar que prevê essa prorrogação (PLP 80/2026) foi aprovado de forma unânime, com 72 votos, e segue para a sanção da Presidência da República. De acordo com a proposta, a isenção, cujo prazo iria até janeiro de 2027, agora valerá até janeiro de 2032. O autor do projeto é o deputado federal Benes"
+  },
+  {
+   "id": "n-6a1b42c26e",
+   "titulo": "Congresso pode votar nesta quinta projeto da LDO e 28 vetos presidenciais",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/congresso-pode-votar-nesta-quinta-projeto-da-ldo-e-28-vetos-presidenciais",
+   "data": "2026-12-09T22:17:00+00:00",
+   "fonte": "senado",
+   "nos": [
+    "congresso"
+   ],
+   "pessoas": [
+    "carlos-gomes"
+   ],
+   "resumo": "O Congresso Nacional pode votar nesta quinta-feira (10) o projeto da Lei de Diretrizes Orçamentárias (LDO) de 2027. A sessão conjunta está marcada para as 9h30 e tem 35 itens na pauta. Entre eles, 28 vetos presidenciais a projetos de lei aprovados por senadores e deputados. Aprovado pela Comissão Mista de Orçamento (CMO) nesta quarta-feira (9), o projeto da LDO (PLN 2/2026) estabelece as metas e prioridades da União e orienta a elaboração e a execução do Orçamento do próximo ano. O relator na CMO, senador Eduardo Gomes (PL-TO), apresentou um substitutivo (texto alternativo) à proposta do Execu"
+  },
+  {
+   "id": "n-e01e7ef2a5",
+   "titulo": "Áudio: Garantia de atendimento contínuo no SUS a pessoas com deficiência avança na CDH",
+   "url": "https://www12.senado.leg.br/noticias/audios/2026/12/garantia-de-atendimento-continuo-no-sus-a-pessoas-com-deficiencia-avanca-na-cdh",
+   "data": "2026-12-09T22:09:00+00:00",
+   "fonte": "senado",
+   "nos": [],
+   "pessoas": [
+    "flavio-arns",
+    "mara-gabrilli"
+   ],
+   "resumo": "Pessoas com deficiência e pacientes que precisam de cuidados permanentes poderão ter garantida a continuidade do atendimento no Sistema Único de Saúde (SUS). O projeto aprovado pela Comissão de Direitos Humanos (CDH) do Senado tem como objetivo evitar interrupções injustificadas do tratamento. Ele prevê uma transição coordenada quando o paciente precisa mudar de um serviço de saúde para outro. O PL 2.115/2026, do senador Flávio Arns (PSB-PR), foi relatado pela senadora Mara Gabrilli (PSD-SP). O texto segue para a Comissão de Assuntos Sociais (CAS), em decisão terminativa."
+  },
+  {
+   "id": "n-058a9acd5e",
+   "titulo": "MEC anuncia mais 13,5 mil vagas para professor e técnico de federais",
+   "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/mec-anuncia-mais-135-mil-vagas-para-professor-e-tecnico-de-federais",
+   "data": "2026-12-09T22:09+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "mec"
+   ],
+   "pessoas": [],
+   "resumo": "O Ministério da Educação (MEC) anunciou a ampliação de 13.522 vagas no quadro de profissionais de universidades federais. O crescimento se dará a partir do remanejamento e distribuição de cargos entre a pasta e instituições Federais de Ensino Superior (Ifes). Do total de vagas, 3.531 são para o cargo de docente, sendo 3.346 são para o magistério superior e 185 para o ensino básico, técnico e tecnológico. Há, ainda, 9,9 mil vagas para técnicos administrativos em educação. Notícias relacionadas: Conflitos políticos em universidades quase triplicam em ano eleitoral. Licenciaturas crescem e somam "
+  },
+  {
+   "id": "n-7859b6c517",
+   "titulo": "Comissão aprova mudanças no Código de Trânsito; texto permite a jovens de 16 e 17 anos dirigir com acompanhante",
+   "url": "https://www.camara.leg.br/noticias/1327905-comissao-aprova-mudancas-no-codigo-de-transito-texto-permite-a-jovens-de-16-e-17-anos-dirigir-com-acompanhante",
+   "data": "2026-12-09T22:00+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Projeto ainda será analisado pelo Plenário da Câmara"
+  },
+  {
+   "id": "n-c0eb0f962e",
+   "titulo": "Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida",
+   "data": "2026-12-09T21:57+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "As tensões em torno do câmbio, da guerra no Oriente Médio e do fenômeno climático El Niño fizeram o Banco Central (BC) continuar com o pé no freio. Por unanimidade, o Comitê de Política Monetária (Copom) manteve a Taxa Selic, juros básicos da economia, em 13,75% ao ano pela segunda vez seguida. A decisão era esperada pelo mercado financeiro . Notícias relacionadas: Durigan diz que é preciso dar condições para a queda dos juros. Em comunicado, o Copom informou que o momento atual exige cuidado e não deu pistas sobre o comportamento dos juros. \"O contexto atual, caracterizado por taxa Selic subs"
+  },
+  {
+   "id": "n-1861f79b3a",
+   "titulo": "Câmara aprova prorrogação de prazo para estados aplicarem recursos em conectividade das escolas",
+   "url": "https://www.camara.leg.br/noticias/1327892-camara-aprova-prorrogacao-de-prazo-para-estados-aplicarem-recursos-em-conectividade-das-escolas",
+   "data": "2026-12-09T21:51+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Projeto será enviado à sanção presidencial"
+  },
+  {
+   "id": "n-0ee520968d",
+   "titulo": "Comissão Mista de Orçamento aprova Lei de Diretrizes Orçamentárias de 2027",
+   "url": "https://www.camara.leg.br/noticias/1327882-comissao-mista-de-orcamento-aprova-lei-de-diretrizes-orcamentarias-de-2027",
+   "data": "2026-12-09T21:33+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "LDO estabelece meta de superávit de R$ 73,22 bilhões (0,5% do PIB) em 2027, com limite de tolerância de R$ 36,61 bilhões"
+  },
+  {
+   "id": "n-a06a6b0af9",
+   "titulo": "Organizações apresentam 14 propostas para economia menos desigual",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/organizacoes-apresentam-14-propostas-para-economia-menos-desigual",
+   "data": "2026-12-09T21:22+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [
+    "luiz-inacio-lula-da-silva"
+   ],
+   "resumo": "Um documento com 14 propostas para os primeiros meses do próximo mandato do presidente Luiz Inácio Lula da Silva foi apresentado nesta quarta-feira (9), no encerramento do Fórum Nova Economia, em Brasília. O evento, organizado pelas entidades Plataforma Cipó e Transforma Economia, reuniu pesquisadores, economistas e representantes da sociedade civil para discutir estratégias para redução das desigualdades, transição energética, economia do cuidado, entre outros temas. Notícias relacionadas: Atlas explica cadeia de exclusões que perpetuou desigualdade racial. Negros são maioria no serviço públi"
+  },
+  {
+   "id": "n-54cbb61eff",
+   "titulo": "Câmara inicia votações do dia e aprova urgência para projeto sobre educação a aluno com deficiência; acompanhe",
+   "url": "https://www.camara.leg.br/noticias/1327851-camara-inicia-votacoes-do-dia-e-aprova-urgencia-para-projeto-sobre-educacao-a-aluno-com-deficiencia-acompanhe",
+   "data": "2026-12-09T21:18+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [
+    "hugo-motta",
+    "benes-leocadio"
+   ],
+   "resumo": "Thiago Cristino / Câmara dos Deputados O presidente da Câmara, Hugo Motta, preside a sessão A Câmara dos Deputados iniciou a Ordem do Dia do Plenário e aprovou o regime de urgência para o Projeto de Lei 657/25 , do deputado Benes Leocádio (União-RN), que obriga as instituições de ensino privadas e públicas a oferecer educação especial ao aluno com deficiência que apresente laudo médico. Os projetos com urgência podem ser votados diretamente no Plenário, sem passar antes pelas comissões da Câmara. Assista ao vivo Mais informações em instantes"
+  },
+  {
+   "id": "n-a2100ae040",
+   "titulo": "Emprego na indústria cai 0,5% e atinge menor nível em dois anos",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/emprego-na-industria-cai-05-e-atinge-menor-nivel-em-dois-anos",
+   "data": "2026-12-09T20:58+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "O emprego na indústria de transformação caiu 0,5% em outubro, na comparação com setembro, e atingiu o menor nível desde julho de 2024. O resultado representa a terceira queda consecutiva do indicador, que acumula retração de 1,1% desde agosto. Os dados são dos Indicadores Industriais, divulgados nesta quarta-feira (9) pela Confederação Nacional da Indústria (CNI). Notícias relacionadas: Indústria precisará qualificar 20,3 milhões de trabalhadores até 2030. Produção industrial recua 0,2% em outubro. Na comparação com outubro de 2025, o emprego no setor recuou 1,3%. No acumulado dos dez primeiro"
+  },
+  {
+   "id": "n-59fbca6ce0",
+   "titulo": "México aposta em comunicação direta para ampliar participação popular",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/mexico-aposta-em-comunicacao-direta-para-ampliar-participacao-popular",
+   "data": "2026-12-09T20:40+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "seg-geral"
+   ],
+   "pessoas": [],
+   "resumo": "A comunicação direta entre governo e população é um dos elementos centrais da experiência mexicana de participação social. A estratégia combina visitas domiciliares, informações sobre políticas públicas e assembleias comunitárias para aproximar as decisões governamentais das necessidades dos cidadãos. A prática do México foi apresentada nesta quarta-feira (9), em Brasília, durante o Seminário de Participação Social Governo do Povo, organizado pela Secretaria-Geral da Presidência da República. Notícias relacionadas: Políticas ampliam participação feminina e transformam instituições. O objetivo "
+  },
+  {
+   "id": "n-371301319e",
+   "titulo": "Conflitos políticos em universidades quase triplicam em ano eleitoral",
+   "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/conflitos-politicos-em-universidades-quase-triplicam-em-ano-eleitoral",
+   "data": "2026-12-09T20:30+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "mec"
+   ],
+   "pessoas": [],
+   "resumo": "No dia 27 de setembro, uma semana antes do primeiro turno das eleições gerais, o então candidato a deputado federal Wilker Leão, do partido Novo, pintou, sem autorização, um muro da Universidade de Brasília (UnB). A ação recebeu repúdio da UnB, que a classificou como ilegal, “covarde” e ligada à extrema-direita. Notícias relacionadas: Violência política: estudo registra 18 mortes e 379 casos em 27 dias. Denúncias de violência política quadriplicam em outubro no Disque 100. MEC encaminha à PF denúncias de violência política. Wilker Leão, que não conseguiu se eleger, foi preso pela Polícia Feder"
+  },
+  {
+   "id": "n-4073f5bd2d",
+   "titulo": "Senado aprova proposta que torna feminicídio e estupro imprescritíveis",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-proposta-que-torna-feminicidio-e-estupro-imprescritiveis",
+   "data": "2026-12-09T20:13+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "camara"
+   ],
+   "pessoas": [],
+   "resumo": "A Comissão de Constituição e Justiça (CCJ) do Senado aprovou nesta quarta-feira (9), em decisão terminativa, o projeto de lei que torna imprescritíveis os crimes de estupro, estupro de vulnerável e feminicídio . Agora o texto será analisado pela Câmara dos Deputados, salvo se houver recurso para votação no Plenário. O Projeto de Lei (PL) 2.664/2024 altera o Código Penal. A proposta original, da senadora licenciada Leila Barros (PDT-DF), previa que não prescreveriam apenas estupro e estupro de vulnerável — praticado contra menor de 14 anos ou pessoa sem discernimento por enfermidade ou deficiên"
+  },
+  {
+   "id": "n-89904b552d",
+   "titulo": "Lei de renegociação de dívidas rurais é sancionada com vetos",
+   "url": "https://www.camara.leg.br/noticias/1327300-lei-de-renegociacao-de-dividas-rurais-e-sancionada-com-vetos",
+   "data": "2026-12-09T20:07+00:00",
+   "fonte": "camara",
+   "nos": [
+    "congresso"
+   ],
+   "pessoas": [],
+   "resumo": "Os vetos serão analisados pelo Congresso Nacional"
+  },
+  {
+   "id": "n-3d19bff557",
+   "titulo": "Papai Noel dos Correios visita crianças em tratamento no Inca",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/papai-noel-dos-correios-visita-criancas-em-tratamento-no-inca",
+   "data": "2026-12-09T19:36+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "inca",
+    "correios"
+   ],
+   "pessoas": [],
+   "resumo": "O Natal deste ano vai ser mais especial para um grupo de crianças no Rio de Janeiro. Nesta quarta-feira (9), pequenos pacientes do Instituto Nacional de Câncer (Inca) receberam o Papai Noel dos Correios . A visita ocorreu na unidade pediátrica do Hospital do Câncer, na Praça da Cruz Vermelha, no Centro do Rio. Notícias relacionadas: Crianças de até 5 anos sofrem metade das intoxicações por corrosivos. Brasil tem 387 mil crianças e adolescentes em união conjugal. Inca lança atlas sobre características do câncer em brasileiros. A ação é fruto de uma parceria da estatal com o INCAvoluntário, área"
+  },
+  {
+   "id": "n-774361207b",
+   "titulo": "Lei altera cálculo do ITR para imóveis rurais atingidos por calamidade pública",
+   "url": "https://www.camara.leg.br/noticias/1327078-lei-altera-calculo-do-itr-para-imoveis-rurais-atingidos-por-calamidade-publica",
+   "data": "2026-12-09T19:14+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [
+    "luiz-inacio-lula-da-silva"
+   ],
+   "resumo": "Emater / MG Calamidades que destruam safras ou pastagens serão consideradas no cálculo do ITR Imóveis rurais localizados em áreas atingidas por calamidade pública que frustre safras ou destrua pastagens poderão ter essas áreas consideradas efetivamente utilizadas para efeitos de cálculo do Imposto sobre a Propriedade Territorial Rural (ITR). A medida está na Lei 15.574/26 , sancionada pelo presidente Luiz Inácio Lula da Silva e publicada no Diário Oficial da União (DOU) em 7 de dezembro. A norma altera a Lei 9.393/96 , que regulamenta o ITR. Pela nova regra, áreas de imóveis rurais situadas em"
+  },
+  {
+   "id": "n-65d60689d4",
+   "titulo": "Pacto contra feminicídio reduz prazo de análise de medidas protetivas",
+   "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/pacto-contra-feminicidio-reduz-prazo-de-analise-de-medidas-protetivas",
+   "data": "2026-12-09T19:12+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [
+    "luiz-inacio-lula-da-silva"
+   ],
+   "resumo": "O tempo médio para analisar medidas protetivas de urgência da Lei Maria da Penha caiu de 16 dias para 48 horas no Brasil entre fevereiro e dezembro deste ano. Entre janeiro e outubro de 2026, o Poder Judiciário concedeu 588.712 medidas, uma média de 1.962 por dia, o que corresponde a 82 por hora, no país. Notícias relacionadas: Pacto contra o feminicídio busca colocar leis em prática, diz Lula. Três Poderes lançam pacto para enfrentamento ao feminicídio no Brasil. Os dados fazem parte do balanço dos 300 dias do Pacto Nacional Brasil entre os Três Poderes para Enfrentamento do Feminicídio , apr"
+  },
+  {
+   "id": "n-74afb5e3ef",
+   "titulo": "Comissão do Senado aprova CBS de 10,5% para 2027",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/comissao-do-senado-aprova-cbs-de-105-para-2027",
+   "data": "2026-12-09T18:43+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "tcu",
+    "mf"
+   ],
+   "pessoas": [
+    "eduardo-braga"
+   ],
+   "resumo": "A Comissão de Assuntos Econômicos (CAE) do Senado aprovou nesta quarta-feira (9) a alíquota de referência de 10,5% para a Contribuição sobre Bens e Serviços (CBS), novo tributo federal sobre o consumo que começa a valer em 2027. O percentual é inferior aos 11,3% calculados pelo Tribunal de Contas da União (TCU) no fim de outubro. A proposta foi apresentada pelo relator, senador Eduardo Braga (MDB-AM), após entendimento com o Ministério da Fazenda. O texto ainda precisa ser aprovado pelo plenário do Senado. A expectativa é que a votação ocorra ainda nesta quarta. Notícias relacionadas: CBS apar"
+  },
+  {
+   "id": "n-61123f2485",
+   "titulo": "Projeto proíbe qualquer tipo de perdão a condenados por crimes contra crianças",
+   "url": "https://www.camara.leg.br/noticias/1307034-projeto-proibe-qualquer-tipo-de-perdao-a-condenados-por-crimes-contra-criancas",
+   "data": "2026-12-09T18:22+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [
+    "rodrigo-valadares"
+   ],
+   "resumo": "Kayo Magalhães / Câmara dos Deputados Rodrigo Valadares, autor do projeto O Projeto de Lei 3059/26 proíbe a concessão de anistia, indulto, graça ou perdão judicial a pessoas processadas ou condenadas por crimes contra crianças (menores de 12 anos de idade). A proposta está em análise na Câmara dos Deputados. A iniciativa abrange os crimes dolosos (com intenção) e culposos (sem intenção), consumados ou tentados, inclusive nos casos de omissão. A regra se aplicará a todos os delitos contra a infância, mesmo que não sejam classificados como crimes hediondos. O texto altera o Código Penal , o Esta"
+  },
+  {
+   "id": "n-1edefc1927",
+   "titulo": "Comissão debate preservação do Galo Mura como patrimônio cultural brasileiro",
+   "url": "https://www.camara.leg.br/noticias/1327125-comissao-debate-preservacao-do-galo-mura-como-patrimonio-cultural-brasileiro",
+   "data": "2026-12-09T17:55+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [
+    "nelson-barbudo"
+   ],
+   "resumo": "Kayo Magalhães / Câmara dos Deputados Deputado Nelson Barbudo, que pediu a audiência na Comissão de Agricultura A Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural realiza, na quinta-feira (10), audiência pública para discutir a preservação do Galo Mura (Índio Mura) como patrimônio cultural brasileiro. A reunião será realizada às 10 horas, no plenário 6. Veja quem foi convidado O debate atende a requerimento do deputado Nelson Barbudo (Pode-MT) e pretende discutir formas de preservar as características genéticas e históricas da raça, além de estabelecer parâmetros para a"
+  },
+  {
+   "id": "n-116a0fab66",
+   "titulo": "Lei estabelece regras para compartilhamento de postes entre empresas de energia e de telecomunicações",
+   "url": "https://www.camara.leg.br/noticias/1326495-lei-estabelece-regras-para-compartilhamento-de-postes-entre-empresas-de-energia-e-de-telecomunicacoes",
+   "data": "2026-12-09T17:54+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Texto surgiu de projeto aprovado pela Câmara e pelo Senado"
+  },
+  {
+   "id": "n-61950645b2",
+   "titulo": "Nova lei cria incentivo à contratação de mulheres com câncer de mama",
+   "url": "https://www.camara.leg.br/noticias/1327072-nova-lei-cria-incentivo-a-contratacao-de-mulheres-com-cancer-de-mama",
+   "data": "2026-12-09T17:54+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [
+    "maria-rosas"
+   ],
+   "resumo": "A norma teve origem em projeto de lei da deputada Maria Rosas"
+  },
+  {
+   "id": "n-624d5a4493",
+   "titulo": "TCU recomenda paralisação de repasses para o VLT de Teresina no Orçamento de 2027",
+   "url": "https://www.camara.leg.br/noticias/1327758-tcu-recomenda-paralisacao-de-repasses-para-o-vlt-de-teresina-no-orcamento-de-2027",
+   "data": "2026-12-09T17:53+00:00",
+   "fonte": "camara",
+   "nos": [
+    "tcu"
+   ],
+   "pessoas": [],
+   "resumo": "Tribunal identificou sobrepreço na compra de trilhos e pagamento antecipado sem obra realizada"
+  },
+  {
+   "id": "n-5923513d05",
+   "titulo": "Comissão debate participação social no acompanhamento de recomendações da ONU ao Brasil",
+   "url": "https://www.camara.leg.br/noticias/1327051-comissao-debate-participacao-social-no-acompanhamento-de-recomendacoes-da-onu-ao-brasil",
+   "data": "2026-12-09T17:43+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [
+    "alice-portugal"
+   ],
+   "resumo": "Bruno Spada / Câmara dos Deputados Deputada Alice Portugal, presidente da Comissão de Direitos Humanos A Comissão de Direitos Humanos, Minorias e Igualdade Racial da Câmara dos Deputados realiza, na quinta-feira (10), audiência pública para discutir a implementação das recomendações recebidas pelo Brasil no âmbito da Revisão Periódica Universal (RPU), mecanismo do Conselho de Direitos Humanos das Nações Unidas. Veja quem foi convidado O debate ocorrerá às 10 horas, em plenário a ser definido, e atende a requerimento da deputada Alice Portugal (PCdoB-BA). Segundo ela, o objetivo é fortalecer a "
+  },
+  {
+   "id": "n-684278094f",
+   "titulo": "Nova lei fortalece o combate a fraudes em combustíveis",
+   "url": "https://www.camara.leg.br/noticias/1327065-nova-lei-fortalece-o-combate-a-fraudes-em-combustiveis",
+   "data": "2026-12-09T17:04+00:00",
+   "fonte": "camara",
+   "nos": [
+    "anp"
+   ],
+   "pessoas": [],
+   "resumo": "A norma sancionada na última terça permite à ANP cruzar dados para identificar indícios de adulteração de combustíveis e sonegação de impostos"
+  },
+  {
+   "id": "n-38013d4fb3",
+   "titulo": "Comissão aprova prioridade para ônibus com passageiros na pesagem em rodovias",
+   "url": "https://www.camara.leg.br/noticias/1327695-comissao-aprova-prioridade-para-onibus-com-passageiros-na-pesagem-em-rodovias",
+   "data": "2026-12-09T16:42+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "O projeto segue em análise na Câmara dos Deputados"
+  },
+  {
+   "id": "n-a468b1e3e4",
+   "titulo": "Morre primeira pessoa intoxicada por fumaça de queimadas em Santarém",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/morre-primeira-pessoa-intoxicada-por-fumaca-de-queimadas-em-santarem",
+   "data": "2026-12-09T15:35+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "stf"
+   ],
+   "pessoas": [],
+   "resumo": "A prefeitura de Santarém, no Pará, confirmou a primeira morte por intoxicação causada pela fumaça das queimadas que atingem a Região Norte do país. O óbito foi registrado na terça-feira (8). No mesmo dia, dez pessoas foram atendidas no município pelo mesmo motivo: sete na faixa etária de 20 a 59 anos, duas na faixa etária de 1 a 19 anos, e uma com menos de 1 ano. Notícias relacionadas: STF: governo do Amazonas contesta responsabilidade por crise de fumaça. Força Nacional do SUS reforça atendimento a atingidos por incêndios. Santarém registra 434 casos de intoxicação por fumaça em 2026. Até o m"
+  },
+  {
+   "id": "n-c56f2a7d4f",
+   "titulo": "Sul e Sudeste concentram data centers no país, mostra pesquisa",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sul-e-sudeste-concentram-data-centers-no-pais-mostra-pesquisa",
+   "data": "2026-12-09T15:31+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "O Brasil tem 535 data centers em funcionamento, instalados em 128 municípios do país, próximos às melhores redes de internet, água e energia elétrica. A informação consta de mapeamento inédito divulgado nesta quarta-feira (9), pelo Centro Regional de Estudos para o Desenvolvimento da Sociedade da Informação (Cetic.br) e o Núcleo de Informação e Coordenação do Ponto BR (NIC.br). Notícias relacionadas: MPSP estabelece recomendações ambientais para data centers até janeiro. Ao analisar a distribuição dos centros de processamento no país, a pesquisa Data centers no Brasil: análises para o fortalec"
+  },
+  {
+   "id": "n-075b8c4f62",
+   "titulo": "AGU quer R$ 30 milhões de influenciadores que divulgaram bets",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/agu-quer-r-30-milhoes-de-influenciadores-que-divulgaram-bets",
+   "data": "2026-12-09T15:10+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "agu"
+   ],
+   "pessoas": [
+    "luiz-inacio-lula-da-silva"
+   ],
+   "resumo": "A Advocacia-Geral da União (AGU) ingressou com uma ação civil pública com pedido de indenização de quase R$ 30 milhões contra dez influenciadores digitais que faziam propagandas de sites de aposta por quota fixa, conhecidas como bets . O órgão se baseou na medida provisória assinada em setembro pelo presidente Luiz Inácio Lula da Silva, que proibiu as bets em todo território nacional e classificou como abusiva qualquer publicidade relacionada às apostas online . Notícias relacionadas: Fim das bets tem apoio de 67% dos brasileiros, aponta pesquisa. Após proibição das bets, 97% dos apostadores p"
+  },
+  {
+   "id": "n-a62a8a74dc",
+   "titulo": "GCM e PM são proibidas de usar spray contra população de rua em SP",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/gcm-e-pm-sao-proibidas-de-usar-spray-contra-populacao-de-rua-em-sp",
+   "data": "2026-12-09T14:52+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "A Justiça de São Paulo proibiu a Guarda Civil Metropolitana (GCM) e a Polícia Militar (PM) de usar gás lacrimogêneo e spray de pimenta de maneira indiscriminada contra a população em situação de rua. Segundo determinação da Justiça paulista, os agentes devem se abster “do emprego imoderado e indiscriminado de armas de menor potencial ofensivo, espargidores de pimenta e agentes químicos lacrimogêneos contra a população em situação de rua, profissionais de saúde e entidades que atuem na assistência social e pastoral”. Notícias relacionadas: Padre Julio Lancellotti é atingido por spray de pimenta"
+  },
+  {
+   "id": "n-937ce32304",
+   "titulo": "Tempestade deixa mortos no Paraguai e capital sofre com apagões",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/tempestade-deixa-mortos-no-paraguai-e-capital-sofre-com-apagoes",
+   "data": "2026-12-09T14:20+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Pelo menos oito pessoas morreram no Paraguai depois de forte tempestade durante a madrugada, atingindo com maior intensidade a capital, Assunção, e o departamento Central, informou a mídia local nesta quarta-feira (9), citando autoridades. Cerca de 80% da população da região metropolitana de Assunção estão sem energia elétrica, assim como 20% a 25% do restante do país, de acordo com a concessionária estatal do setor. Notícias relacionadas: Com ebola e El Niño, ONU eleva apelo por ajuda em 2027 para US$ 37 bi. OMM: Super El Niño segue em 2027 e prolonga risco de eventos extremos. O presidente p"
+  },
+  {
+   "id": "n-331314b080",
+   "titulo": "Prefeito de Rio Bonito (RJ) é assassinado a tiros",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/prefeito-de-rio-bonito-rj-e-assassinado-tiros",
+   "data": "2026-12-09T13:51+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "O prefeito de Rio Bonito (RJ), Marcos Abrahão, foi assassinado a tiros na manhã desta quarta-feira (9) enquanto caminhava na cidade. A Polícia Civil informou que a Delegacia de Homicídios de Niterói, São Gonçalo e Itaboraí, em conjunto com a 119ª DP (Rio Bonito), investiga a morte . A perícia foi acionada para o local e outras diligências estão em andamento para identificar a autoria do crime. O governo do estado do Rio divulgou nota lamentando “profundamente” a morte do prefeito, informando que acompanha o caso e reafirmando o compromisso da Polícia Civil com a apuração rigorosa para que o cr"
+  },
+  {
+   "id": "n-11d0225026",
+   "titulo": "“Medidas atingem andar de cima”, diz Boulos sobre ajuste fiscal",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/medidas-atingem-andar-de-cima-diz-boulos-sobre-ajuste-fiscal",
+   "data": "2026-12-09T13:45+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [
+    "guilherme-castro-boulos"
+   ],
+   "resumo": "O ministro da Secretaria Geral da Presidência da República, Guilherme Boulos, defendeu nesta quarta-feira (9) o pacote de ajuste fiscal apresentado pelo governo federal. Segundo ele, os pisos de saúde e educação, garantidos pela Constituição, e programas sociais são pontos inegociáveis. Notícias relacionadas: Trabuco defende ajustes contínuos e prevê dívida mais barata. Pacote fiscal: Câmara aprova urgência para PL que taxa big techs. Pacote fiscal prevê fundo para investimentos com economia de recursos. “A agenda de arrocho sobre os trabalhadores foi derrotada na urna e não será aplicada. O n"
+  },
+  {
+   "id": "n-962cb77058",
+   "titulo": "Poupança tem maior retirada em novembro desde 1995",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/poupanca-tem-maior-retirada-em-novembro-desde-1995",
+   "data": "2026-12-09T13:41+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "A caderneta de poupança registrou retirada líquida de R$ 14,74 bilhões em novembro, o pior resultado para o mês desde o início da série histórica, em 1995. Os dados constam do relatório divulgado nesta quarta-feira (9) pelo Banco Central (BC). No mês passado, os brasileiros depositaram R$ 344,43 bilhões na poupança e sacaram R$ 359,17 bilhões. Os rendimentos creditados somaram R$ 6,14 bilhões, e o saldo total da aplicação ficou em R$ 1 trilhão. Notícias relacionadas: Saques da poupança superam depósitos em R$ 8,88 bilhões em outubro. Copom deve manter Selic em 13,75% na última reunião do ano. "
+  },
+  {
+   "id": "n-b70f177bad",
+   "titulo": "Dezembro é o mês preferido do brasileiro para se casar; veja o ranking",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/dezembro-e-o-mes-preferido-do-brasileiro-para-se-casar-veja-o-ranking",
+   "data": "2026-12-09T13:07+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "ibge"
+   ],
+   "pessoas": [],
+   "resumo": "Além do Natal e das festas de fim de ano, outra característica marca o mês de dezembro para os brasileiros. O mês foi o preferido para a realização de casamentos. A constatação faz parte da pesquisa Estatísticas do Registro Civil , divulgada nesta quarta-feira (9) pelo Instituto Brasileiro de Geografia e Estatística (IBGE). Notícias relacionadas: Número de nascimentos cresce 3% em 2025; primeira alta após seis anos. Casamentos entre pessoas do mesmo sexo crescem 8,8% e atingem recorde. O levantamento mostrou que o país teve 966,8 mil matrimônios no ano passado , o que corresponde a uma média d"
+  },
+  {
+   "id": "n-ea74e6a4a3",
+   "titulo": "Casamentos entre pessoas do mesmo sexo crescem 8,8% e atingem recorde",
+   "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/casamentos-entre-pessoas-do-mesmo-sexo-crescem-88-e-atingem-recorde",
+   "data": "2026-12-09T13:03+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "ibge"
+   ],
+   "pessoas": [],
+   "resumo": "O Brasil celebrou quase 13,3 mil casamentos entre pessoas do mesmo sexo em 2025. O número é o maior já registrado no país e representa aumento de 8,8% em relação ao ano anterior. O crescimento também havia sido de 8,8% em 2024, na comparação com 2023. O recorde foi revelado pela pesquisa Estatísticas do Registro Civil , divulgada nesta quarta-feira (9) pelo Instituto Brasileiro de Geografia e Estatística (IBGE). Notícias relacionadas: Número de nascimentos cresce 3% em 2025; primeira alta após seis anos. Dezembro é o mês preferido do brasileiro para se casar; veja o ranking. Para chegar aos nú"
+  },
+  {
+   "id": "n-fea63d61ae",
+   "titulo": "Número de nascimentos cresce 3% em 2025; primeira alta após seis anos",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/numero-de-nascimentos-cresce-3-em-2025-primeira-alta-ap%C3%B3s-seis-anos",
+   "data": "2026-12-09T13:01+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "ibge"
+   ],
+   "pessoas": [],
+   "resumo": "O Brasil registrou média de 279 nascimentos por hora em 2025, fazendo com que o número de novos bebês chegasse a cerca de 2,4 milhões ao longo do ano. Esse dado, que equivale praticamente à população de Belo Horizonte, representa crescimento de 3% em relação a 2024 e interrompe uma série de seis anos seguidos de queda da natalidade. As informações fazem parte da pesquisa Estatísticas do Registro Civil , divulgada nesta quarta-feira (9) pelo Instituto Brasileiro de Geografia e Estatística (IBGE). Notícias relacionadas: Casamentos entre pessoas do mesmo sexo crescem 8,8% e atingem recorde. Dezem"
+  },
+  {
+   "id": "n-d47e883441",
+   "titulo": "Rio: PF deflagra operação contra esquema de liberação ilegal de fuzis",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/rio-pf-deflagra-operacao-contra-esquema-de-liberacao-ilegal-de-fuzis",
+   "data": "2026-12-09T12:29+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Na manhã desta quarta-feira (9), policiais federais cumprem 11 mandados de prisão preventiva e 37 mandados de busca e apreensão em diversos municípios fluminenses contra uma organização criminosa que fraudava o sistema federal de controle de armas para comprar fuzis e pistolas de uso restrito em nome de terceiros. Até a publicação deste texto, dez pessoas já haviam sido presas na operação: oito em decorrência de mandado de prisão preventiva e duas em flagrante, pelos crimes de milícia armada e porte ilegal de arma de fogo. Os mandados estão sendo cumpridos nos seguintes municípios: Rio de Jane"
+  },
+  {
+   "id": "n-9572061337",
+   "titulo": "Copom deve manter Selic em 13,75% na última reunião do ano",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-deve-manter-selic-em-1375-na-ultima-reuniao-do-ano",
+   "data": "2026-12-09T10:48+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Em meio à alta do dólar e às incertezas econômicas, o Comitê de Política Monetária (Copom) do Banco Central (BC) faz nesta quarta-feira (9) a última reunião do ano. Mesmo com a alta recente do dólar, analistas de mercado acreditam na sexta redução seguida de juros. Atualmente em 13,75% ao ano, a Taxa Selic (juros básicos da economia) deve ser mantida, segundo o boletim Focus , pesquisa semanal do BC com instituições financeiras Notícias relacionadas: Ata do Copom indica que desaceleração da economia não conteve inflação. Mercado eleva previsão da inflação para 5,18% em 2026. A taxa ficou em 15"
+  },
+  {
+   "id": "n-7d79b33a85",
+   "titulo": "Mais de 500 celulares são recuperados em operação no Rio",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mais-de-500-celulares-sao-recuperados-em-operacao-no-rio",
+   "data": "2026-12-09T10:02+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Agentes da Delegacia de Roubos e Furtos (DRF), com o apoio da Delegacia de Repressão a Entorpecentes (DRE), apreenderam, nessa terça-feira (8), mais de 500 aparelhos celulares numa operação contra investigados por receptação e desbloqueio de celulares roubados e furtados. Os agentes cumpriram sete mandados de busca e apreensão no centro da cidade e no Santo Cristo, na região portuária, e nos municípios de São Gonçalo e Nilópolis, região metropolitana do Rio. Notícias relacionadas: Ministério da Justiça bloqueia 4 mil celulares em presídios . Governo cria programa nacional para bloquear celular"
+  },
+  {
+   "id": "n-6c174a0f5c",
+   "titulo": "Pacote fiscal: Câmara aprova urgência para PL que taxa big techs",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pacote-fiscal-camara-aprova-urgencia-para-pl-que-taxa-big-techs",
+   "data": "2026-12-09T01:09+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "camara"
+   ],
+   "pessoas": [
+    "paulo-pimenta"
+   ],
+   "resumo": "O plenário da Câmara dos Deputados aprovou, nesta terça-feira (8), o regime de urgência do projeto de lei (PL) 6155/2026, que traz medidas de parte do novo pacote fiscal do governo federal , apresentado um dia antes. Foram 318 votos favoráveis e 153 contrários. O pedido de urgência foi apresentado pelo líder do governo na Casa, deputado Paulo Pimenta (PT-RS). O regime de urgência dispensa prazos de análise e a necessidade de a medida tramitar em comissões da Câmara e, com isso, ela já pode ser votada em plenário, o que deve ocorrer nesta quarta-feira (9). Notícias relacionadas: Dólar sobe a R$"
+  },
+  {
+   "id": "n-7b61fab7c2",
+   "titulo": "Mega-Sena acumula para R$ 7 milhões; confira os números sorteados",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-acumula-para-r-7-milhoes-confira-os-numeros-sorteados",
+   "data": "2026-12-09T00:32+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "caixa"
+   ],
+   "pessoas": [],
+   "resumo": "Nenhum apostador acertou as seis dezenas do Concurso 3.096 da Mega-Sena, realizado nesta terça-feira (8). O prêmio acumulou e está estimado em R$ 7 milhões para o próximo sorteio. Os números sorteados foram: 28 - 30 - 36 - 44 - 53 - 59 15 apostas acertaram cinco dezenas e irão receber R$ 50.698,15 cada 1.350 apostas acertaram quatro dezenas e irão receber R$ 804,73 cada Apostas Notícias relacionadas: Mega da Virada: Caixa anuncia que prêmio deve superar R$ 1 bilhão. Para o próximo concurso, as apostas podem ser feitas até às 20h de quinta-feira (10) em qualquer lotérica do país ou pela interne"
+  },
+  {
+   "id": "n-58f14b6048",
+   "titulo": "Entenda o que muda com a PEC que reduz a maioridade penal",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/entenda-o-que-muda-com-pec-que-reduz-maioridade-penal",
+   "data": "2026-12-08T23:57+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "camara"
+   ],
+   "pessoas": [
+    "hugo-motta",
+    "mendonca-filho"
+   ],
+   "resumo": "Aprovada por ampla maioria em uma comissão especial da Câmara dos Deputados, nesta terça-feira (8), a Proposta de Emenda Constitucional (PEC) que reduz a maioridade penal no país para 16 anos está pronta para ser votada em plenário, o que pode ocorre ainda essa semana. Após quase quatro horas de debates, ao final da sessão o deputado Mendonça Filho (União-PE), relator do texto, disse que a votação já pode ocorrer nesta quarta-feira (9). A inclusão na pauta do plenário, no entanto, depende do presidente da Casa, Hugo Motta (Republicanos-PB). Notícias relacionadas: Comissão aprova redução da mai"
+  },
+  {
+   "id": "n-7681226ba9",
+   "titulo": "Governo conclui Portal Único para simplificar comércio exterior",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-conclui-portal-unico-para-simplificar-comercio-exterior",
+   "data": "2026-12-08T23:56+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Após 12 anos de implementação, o governo federal realizou nesta terça-feira (8), em Brasília, a entrega oficial do Portal Único de Comércio Exterior, plataforma digital criada para simplificar os procedimentos de importação e exportação no Brasil. A ferramenta integra sistemas e informações de 18 órgãos públicos, com o objetivo de reduzir a burocracia, diminuir custos e agilizar operações comerciais. Notícias relacionadas: Brasil simplifica exportação de cosméticos para América Latina. Durigan defende que Brasil deve ampliar comércio exterior. Coordenada pelo Ministério do Desenvolvimento, Ind"
+  },
+  {
+   "id": "n-6aab23b295",
+   "titulo": "Maioria das mulheres já sofreu assédio ou violência no trabalho",
+   "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/maioria-das-mulheres-ja-sofreu-assedio-ou-violencia-no-trabalho",
+   "data": "2026-12-08T23:37+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "mmulheres"
+   ],
+   "pessoas": [],
+   "resumo": "Mais da metade das brasileiras (55%) afirma já ter sofrido discriminação, constrangimento, violência ou assédio no trabalho pelo fato de ser mulher, e em metade dos casos (50%) o agressor não sofreu punição. Os dados são da pesquisa Violência e assédio contra as mulheres no trabalho, lançada nesta segunda-feira (7) pelos institutos Patrícia Galvão e GMR – Inteligência de Mercado, com apoio do Ministério das Mulheres. A pesquisa mostra ainda que três em cada quatro (75%) conhecem alguma mulher que passou por pelo menos uma dessas situações. Notícias relacionadas: Mapa interativo mostra cidades "
+  },
+  {
+   "id": "n-2d301f20d7",
+   "titulo": "Agência Brasil ganha o primeiro lugar no Prêmio CAU/DF de Jornalismo",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/agencia-brasil-ganha-o-primeiro-lugar-no-premio-caudf-de-jornalismo",
+   "data": "2026-12-08T23:29+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "A reportagem Arquitetura de Brasília é racista e excludente, defendem pesquisadores , do jornalista Luiz Cláudio Ferreira, conquistou o primeiro lugar na categoria texto do Prêmio CAU/DF de Jornalismo. Publicada no dia 20 de novembro, Dia da Consciência Negra, a matéria da Agência Brasil ouviu pesquisadores que apontam o caráter contraditório da capital do Brasil: no discurso, igualdade; na execução, racismo e exclusão. Com edição de Talita Cavalcante, a reportagem ouviu o professor de arquitetura Paulo Tavares, da Universidade de Brasília (UnB). Autor do livro Lúcio Costa era racista? , o pes"
+  },
+  {
+   "id": "n-0d53933112",
+   "titulo": "Contraventor Vinícius Drumond é executado em shopping no Rio",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/contraventor-vinicius-drumond-e-executado-em-shopping-no-rio",
+   "data": "2026-12-08T22:36+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "O contraventor Vinícius Pereira Drumond, de 38 anos, foi assassinado a tiros no final da manhã desta terça-feira (8) no estacionamento do subsolo do Shopping Vogue Square, na Barra da Tijuca, bairro da Zona Sudoeste do Rio de Janeiro. Vinícius era filho de Luiz Pacheco Drumond, o Luizinho, ex-integrante da cúpula do Jogo do Bicho e ex-presidente e patrono da escola de samba Imperatriz Leopoldinense. Luizinho morreu em 2020, por problemas de saúde. Notícias relacionadas: Irmãos são condenados pela morte do contraventor Fernando Iggnácio. MP impede que contraventor Adilsinho retorne para o Rio d"
+  },
   {
    "id": "n-b43b7fd257",
    "titulo": "Empresários defendem mais um ano de testes para nova Contribuição sobre Bens e Serviços",
@@ -19888,9 +20751,7 @@
    "data": "2026-11-05T13:46:00+00:00",
    "fonte": "senado",
    "nos": [],
-   "pessoas": [
-    "sargento-reginauro"
-   ],
+   "pessoas": [],
    "resumo": "Foi apresentado ao Senado o projeto que cria o Auxílio Representação Esportiva para atletas oficialmente convocados para competições nacionais ou internacionais. O PL 5.485/2026, do senador Sargento Reginauro (PSDB-CE), altera a Lei Geral do Esporte e se soma a mecanismos já existentes de apoio ao setor, a exemplo do Bolsa-Atleta. A presidente da Comissão do Esporte, senadora Leila Barros (PDT-DF), ressaltou a importância de iniciativas que possibilitem aos atletas condições de treinar, de competir e de representar o Brasil com dignidade."
   },
   {
@@ -28099,9 +28960,7 @@
    "data": "2026-10-21T13:10:00+00:00",
    "fonte": "senado",
    "nos": [],
-   "pessoas": [
-    "sargento-reginauro"
-   ],
+   "pessoas": [],
    "resumo": "Tramita no Senado projeto de lei (PL) 5.177/2026, que altera a Lei de Licitações e Contratos Administrativos para permitir que editais estabeleçam percentual mínimo de mão de obra formada por pessoas com câncer. Segundo o autor, a medida busca ampliar oportunidades de emprego e facilitar a reinserção social e econômica de pacientes oncológicos. Do senador Sargento Reginauro (PSDB-CE), o projeto foi apresentado em 26 de agosto e aguarda despacho para as comissões do Senado."
   },
   {
@@ -31608,7 +32467,9 @@
    "data": "2026-10-15T12:35:00+00:00",
    "fonte": "senado",
    "nos": [],
-   "pessoas": [],
+   "pessoas": [
+    "eduardo-girao"
+   ],
    "resumo": "O senador Eduardo Girão (Novo-CE) apresentou o projeto que considera ato de improbidade o uso de verbas de emendas parlamentares para a contratação de artistas e shows musicais (PL 3.533/2026). As punições previstas podem envolver multa de até duas vezes o valor utilizado bem como a perda da função pública."
   },
   {
@@ -48315,527 +49176,6 @@
    "nos": [],
    "pessoas": [],
    "resumo": "Reunião será sobre o Fundo de Apoio à Infraestrutura para Recuperação e Adaptação a Eventos Climáticos Extremos, com a presenca dos prefeitos de Porto Alegre, Canoas e Eldorado do Sul"
-  },
-  {
-   "id": "n-c596a1411e",
-   "titulo": "Na CDH, especialistas propõem medidas para prevenir automutilação e suicídio",
-   "url": "https://www12.senado.leg.br/noticias/materias/2026/09/10/na-cdh-especialistas-propoem-medidas-para-prevenir-automutilacao-e-suicidio",
-   "data": "2026-09-10T23:47:00+00:00",
-   "fonte": "senado",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Os desafios das políticas públicas para a prevenção da automutilação e do suicídio foram o tema da audiência desta quinta-feira (10) na Comissão de Direitos Humanos (CDH) do Senado. A reunião teve como eixo central o Setembro Amarelo, campanha voltada para essa questão. Especialistas e representantes do governo federal, da sociedade civil e de ONGs discutiram os cuidados necessários com crianças e adolescentes em casa e na escola; os impactos do ambiente de trabalho na saúde mental; e os canais disponíveis para pedir ajuda em situações de emergência. A audiência pública foi requerida pela sena"
-  },
-  {
-   "id": "n-b43e307435",
-   "titulo": "Áudio: TSE envia aos TREs programas de registro e apuração de votos das urnas",
-   "url": "https://www12.senado.leg.br/noticias/audios/2026/09/tse-envia-aos-tres-programas-de-registro-e-apuracao-de-votos-das-urnas",
-   "data": "2026-09-10T22:48:00+00:00",
-   "fonte": "senado",
-   "nos": [
-    "tse"
-   ],
-   "pessoas": [],
-   "resumo": "O Tribunal Superior Eleitoral (TSE) iniciou a distribuição dos programas que serão usados nas urnas eletrônicas nas eleições de outubro. Os sistemas de registro e apuração de votos foram enviados aos Tribunais Regionais Eleitorais após serem fiscalizados por partidos políticos e sociedade civil. Os programas também passaram por testes de segurança."
-  },
-  {
-   "id": "n-905ce13c44",
-   "titulo": "Áudio: Fim da 'taxa das blusinhas' é sancionado",
-   "url": "https://www12.senado.leg.br/noticias/audios/2026/09/fim-da-taxa-das-blusinhas-e-sancionado",
-   "data": "2026-09-10T22:46:00+00:00",
-   "fonte": "senado",
-   "nos": [
-    "congresso"
-   ],
-   "pessoas": [],
-   "resumo": "O Poder Executivo sancionou nesta quinta-feira (10) o fim do Imposto de Importação de 20% sobre compras internacionais de até US$ 50, a chamada 'taxa das blusinhas'. A norma também diminui de 60% para 30% a tarifa sobre mercadorias de até US$ 3 mil. Esses pontos foram determinados por medida provisória (MPV 1.357/2026), que estava em vigor desde maio, mas o texto foi modificado pelo Congresso Nacional (PLV 13/2026)."
-  },
-  {
-   "id": "n-67cfe903e8",
-   "titulo": "Número de lares com idosos em insegurança alimentar cai em dois anos",
-   "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-09/numero-de-lares-com-idosos-em-inseguranca-alimentar-cai-em-dois-anos",
-   "data": "2026-09-10T22:23+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "ibge"
-   ],
-   "pessoas": [],
-   "resumo": "Um levantamento feito a partir dos dados da Pesquisa Nacional por Amostra de Domicílios Contínua (PNAD) do Instituto Brasileiro de Geografia e Estatística (IBGE) identificou que o número de domicílios com pessoas com mais de 60 anos em insegurança alimentar caiu no país entre 2023 e 2024, últimos anos com informações consolidadas. A queda foi de 300 mil lares, passando de 5,9 milhões em 2023 para 5,6 milhões em 2024. Entre as categorias possíveis - insuficiência alimentar grave, moderada e leve, segundo a Escala Brasileira de Insegurança Alimentar (EBIA) - o grupo em situação grave foi o que m"
-  },
-  {
-   "id": "n-cc33357ddd",
-   "titulo": "Medida Provisória abre crédito no Orçamento de 2026 para financiamento da agricultura familiar",
-   "url": "https://www.camara.leg.br/noticias/1303872-medida-provisoria-abre-credito-no-orcamento-de-2026-para-financiamento-da-agricultura-familiar",
-   "data": "2026-09-10T20:31+00:00",
-   "fonte": "camara",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Eventos climáticos adversos afetaram a capacidade produtiva de agricultores familiares em diferentes regiões do país"
-  },
-  {
-   "id": "n-72e9256e63",
-   "titulo": "Comissão de Constituição e Justiça aprova inclusão de pessoas idosas no programa Educação de Jovens e Adultos",
-   "url": "https://www.camara.leg.br/noticias/1303926-comissao-de-constituicao-e-justica-aprova-inclusao-de-pessoas-idosas-no-programa-educacao-de-jovens-e-adultos",
-   "data": "2026-09-10T20:12+00:00",
-   "fonte": "camara",
-   "nos": [
-    "senado"
-   ],
-   "pessoas": [],
-   "resumo": "O projeto de lei pode seguir para análise do Senado Federal"
-  },
-  {
-   "id": "n-f70c6c2fc1",
-   "titulo": "Projeto amplia mecanismos para regularização de dívidas com a União",
-   "url": "https://www.camara.leg.br/noticias/1303527-projeto-amplia-mecanismos-para-regularizacao-de-dividas-com-a-uniao",
-   "data": "2026-09-10T20:08+00:00",
-   "fonte": "camara",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "A Câmara dos Deputados discute o assunto"
-  },
-  {
-   "id": "n-4bd2c52aa6",
-   "titulo": "Medida provisória amplia crédito para subsídios aos preços dos combustíveis",
-   "url": "https://www.camara.leg.br/noticias/1303849-medida-provisoria-amplia-credito-para-subsidios-aos-precos-dos-combustiveis",
-   "data": "2026-09-10T19:32+00:00",
-   "fonte": "camara",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "O governo justificou a medida pelo aumento dos preços do petróleo em razão da Guerra no Oriente Médio"
-  },
-  {
-   "id": "n-f875972137",
-   "titulo": "Irmã de PM suspeito de feminicídio é investigada e está foragida",
-   "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-09/irma-de-pm-suspeito-de-feminicidio-e-investigada-e-esta-foragida",
-   "data": "2026-09-10T19:14+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "A Polícia Civil fez, nesta quinta-feira (10), uma operação para cumprir mandados de busca e apreensão contra a irmã do policial militar Vinícius Costa Silva, suspeito de ter cometido feminicídio contra a esposa, Larissa Cruz Morata. Thamires Matias, irmã do policial, está sendo investigada pela Delegacia de Embu das Artes, cidade na região metropolitana de São Paulo, por suspeita de fraude processual. A polícia não localizou Thamires em casa, e ela passou a ser considerada foragida. Notícias relacionadas: Após audiência de custódia, PM suspeito de matar esposa continua preso. Policial militar "
-  },
-  {
-   "id": "n-1a4cf097d3",
-   "titulo": "Visita presidencial à sede própria do campus Viamão do Instituto Federal do Rio Grande do Sul",
-   "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/visita-presidencial-a-sede-propria-do-campus-viamao-do-instituto-federal-do-rio-grande-do-sul-1",
-   "data": "2026-09-10T19:05:00+00:00",
-   "fonte": "planalto",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Adquirido pelo governo federal pós-tragédia climática de 2024, local reúne hoje 1,2 mil alunos e engloba TecnoParque com 13 empresas residentes"
-  },
-  {
-   "id": "n-07beb45317",
-   "titulo": "Vídeo: Aprovado pelo Senado, fim da taxa das blusinhas é sancionado",
-   "url": "https://www12.senado.leg.br/noticias/videos/2026/09/aprovado-pelo-senado-fim-da-taxa-das-blusinhas-e-sancionado",
-   "data": "2026-09-10T18:45:00+00:00",
-   "fonte": "senado",
-   "nos": [],
-   "pessoas": [
-    "teresa-leitao"
-   ],
-   "resumo": "O Projeto de Lei de Conversão (PLV) 13/2026, que zera o Imposto de Importação sobre compras internacionais de até US$ 50, a chamada “taxa das blusinhas”, foi sancionado nesta quinta-feira (10). Participaram da cerimônia no Palácio do Planalto as senadoras Teresa Leitão (PT-PE), líder do governo no Senado, e Leila Barros (PDT-DF), relatora na comissão mista que apreciou a medida provisória."
-  },
-  {
-   "id": "n-f60b9bef8e",
-   "titulo": "Vídeo: CDH promove a campanha “Setembro Amarelo” – 10/9/26",
-   "url": "https://www12.senado.leg.br/noticias/videos/2026/09/ao-vivo-cdh-promove-a-campanha-201csetembro-amarelo201d-2013-10-9-26",
-   "data": "2026-09-10T18:17:00+00:00",
-   "fonte": "senado",
-   "nos": [],
-   "pessoas": [],
-   "resumo": ""
-  },
-  {
-   "id": "n-7b564d1126",
-   "titulo": "Projeto obriga postos a trocar bombas de combustíveis flagradas em fraude",
-   "url": "https://www.camara.leg.br/noticias/1303080-projeto-obriga-postos-a-trocar-bombas-de-combustiveis-flagradas-em-fraude",
-   "data": "2026-09-10T18:13+00:00",
-   "fonte": "camara",
-   "nos": [
-    "anp"
-   ],
-   "pessoas": [],
-   "resumo": "A proposta obriga a ANP a manter um mapa público atualizado com os resultados das fiscalizações nos postos; texto está em análise na Câmara dos Deputados"
-  },
-  {
-   "id": "n-9aec011a1a",
-   "titulo": "Áudio: Há 25 anos, Senado repercutiu atentados de 11 de setembro",
-   "url": "https://www12.senado.leg.br/noticias/audios/2026/09/ha-25-anos-senado-repercutiu-atentados-de-11-de-setembro",
-   "data": "2026-09-10T18:10:00+00:00",
-   "fonte": "senado",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Em 11 de setembro, completam-se 25 anos dos atentados ao World Trade Center e ao Pentágono, nos Estados Unidos. Naquele dia, quatro aviões foram sequestrados: dois atingiram as Torres Gêmeas, em Nova York, um atingiu o Pentágono e o quarto caiu em uma área rural da Pensilvânia. Os ataques deixaram 2.977 vítimas fatais. No mesmo dia, no Plenário do Senado, os então senadores Pedro Simon e Jeferson Peres reagiram aos atentados. Simon relatou ter acompanhado com lágrimas e profunda angústia as imagens dos ataques. Peres afirmou que o mundo seria outro depois dos atentados."
-  },
-  {
-   "id": "n-9ba573bbe0",
-   "titulo": "Sancionada lei que autoriza o BNDES a criar subsidiárias; novo fundo é vetado",
-   "url": "https://www12.senado.leg.br/noticias/materias/2026/09/10/sancionada-lei-que-autoriza-o-bndes-a-criar-subsidiarias",
-   "data": "2026-09-10T17:32:00+00:00",
-   "fonte": "senado",
-   "nos": [
-    "bndes"
-   ],
-   "pessoas": [],
-   "resumo": "Foi sancionada pela Presidência da República a Lei 15.501, de 2026, que autoriza o Banco Nacional de Desenvolvimento Econômico e Social (BNDES) a constituir novas subsidiárias para ampliar sua capacidade de atuação. Pela norma, o BNDES — que já conta com subsidiárias, como o BNDESPar, que atua no mercado de capitais, e a Finame, de financiamento à indústria — poderá criar outras para complementar sua atuação, desde que obedeça às determinações da Lei de Responsabilidade Fiscal (Lei Complementar 101, de 2000). A norma foi sancionada com veto à criação do Fundo de Crédito à Exportação (FCE), que"
-  },
-  {
-   "id": "n-418371ef5b",
-   "titulo": "Projeto permite transferência gratuita de titularidade de passagem aérea",
-   "url": "https://www.camara.leg.br/noticias/1303529-projeto-permite-transferencia-gratuita-de-titularidade-de-passagem-aerea",
-   "data": "2026-09-10T15:45+00:00",
-   "fonte": "camara",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Ficam de fora os bilhetes comprados com descontos exclusivos para idosos, estudantes e outros grupos específicos; texto está em análise na Câmara"
-  },
-  {
-   "id": "n-e322afc6bf",
-   "titulo": "Eleições 2026: quem fica, quem sai e quem concorre ao Senado",
-   "url": "https://www12.senado.leg.br/noticias/materias/2026/09/10/eleicoes-2026-quem-fica-quem-sai-e-quem-concorre-ao-senado",
-   "data": "2026-09-10T15:07:00+00:00",
-   "fonte": "senado",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Nas eleições de 4 de outubro, 54 das 81 cadeiras do Senado estarão em disputa. São duas vagas por estado e pelo Distrito Federal. Entre os ocupantes dessas cadeiras no mês de setembro, 32 tentam a reeleição, 9 participam das eleições concorrendo a outros cargos ou como suplentes e 13 não são candidatos. As outras 27 cadeiras não estão em disputa neste ano. A renovação ocorre dessa forma porque o mandato de senador dura oito anos. A cada quatro anos, as eleições alternam a escolha de um terço e de dois terços dos integrantes da Casa. Em 2022, foi escolhido um senador por unidade da Federação. N"
-  },
-  {
-   "id": "n-7978479873",
-   "titulo": "Áudio: Arquivo do Senado revela histórias curiosas do Brasil",
-   "url": "https://www12.senado.leg.br/noticias/audios/2026/09/arquivo-do-senado-revela-historias-curiosas-do-brasil",
-   "data": "2026-09-10T15:02:00+00:00",
-   "fonte": "senado",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "O Arquivo do Senado Federal guarda documentos que ajudam a contar a história do Brasil. Entre eles estão o processo legislativo completo da Lei Áurea e cartas enviadas por crianças ao presidente da República na década de 1980 em defesa das baleias. Também há um abaixo-assinado de quase duas mil mulheres pelo direito ao voto, liderado por Bertha Lutz em 1927. O acervo reúne documentos produzidos ao longo da história do Senado e parte dele pode ser consultada pelo público por meio do Arquivo Digital."
-  },
-  {
-   "id": "n-6f7c8c3c74",
-   "titulo": "Áudio: Lei cria Fundo de Fortalecimento do Acesso à Justiça",
-   "url": "https://www12.senado.leg.br/noticias/audios/2026/09/lei-cria-fundo-de-fortalecimento-do-acesso-a-justica",
-   "data": "2026-09-10T14:18:00+00:00",
-   "fonte": "senado",
-   "nos": [
-    "dpu"
-   ],
-   "pessoas": [],
-   "resumo": "Lei sancionada pela Presidência da República cria e estrutura o Fundo de Fortalecimento do Acesso à Justiça. O objetivo da Lei 15.500, de 2026, é reforçar a atuação institucional da Defensoria Pública da União na defesa dos direitos individuais e coletivos das pessoas necessitadas, de forma integral e gratuita. O projeto (PL 1.881/2025), de iniciativa da DPU, foi aprovado pelo Senado e deu origem à nova lei, que deverá entrar em vigor em outubro, 45 dias depois de sua publicação."
-  },
-  {
-   "id": "n-2a15a271c5",
-   "titulo": "Comissão aprova proposta sobre desembarque fora do ponto de ônibus durante a noite",
-   "url": "https://www.camara.leg.br/noticias/1303631-comissao-aprova-proposta-sobre-desembarque-fora-do-ponto-de-onibus-durante-a-noite",
-   "data": "2026-09-10T13:25+00:00",
-   "fonte": "camara",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Texto poderá seguir para análise do Senado, a menos que haja recurso para votação pelo Plenário da Câmara"
-  },
-  {
-   "id": "n-032c886789",
-   "titulo": "Vídeo: Senado aprova projeto de incentivo ao futebol feminino",
-   "url": "https://www12.senado.leg.br/noticias/videos/2026/09/senado-aprova-projeto-de-incentivo-ao-futebol-feminino",
-   "data": "2026-09-10T12:44:00+00:00",
-   "fonte": "senado",
-   "nos": [],
-   "pessoas": [
-    "teresa-leitao"
-   ],
-   "resumo": "O Senado aprovou projeto que prioriza e incentiva o futebol feminino no país. O PL 4.578/2025 busca a profissionalização das atletas e estabelece que clubes de futebol masculino mantenham equipes femininas com a mesma estrutura física e equipe técnica. A relatora, senadora Teresa Leitão (PT-PE), destacou que a medida visa superar o preconceito de gênero e a histórica escassez de apoio à modalidade."
-  },
-  {
-   "id": "n-16be630349",
-   "titulo": "Áudio: Brasília ganhará centro cultural do Senado",
-   "url": "https://www12.senado.leg.br/noticias/audios/2026/09/brasilia-ganhara-centro-cultural-do-senado",
-   "data": "2026-09-10T12:21:00+00:00",
-   "fonte": "senado",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "O Senado terá um centro cultural em Brasília. O espaço será instalado na antiga sede do Clube dos Servidores Públicos, às margens do Lago Paranoá. O Senado Cultural vai abrigar exposições sobre a história do Senado e da democracia, além de palestras, oficinas e atividades educativas. O novo centro também vai valorizar obras que representem os estados brasileiros e trabalhos de artistas do cerrado. A inauguração está prevista para 9 de dezembro de 2026, com a exposição \"Senado em movimento: 200 anos de história\"."
-  },
-  {
-   "id": "n-a5f178e13f",
-   "titulo": "Áudio: Lei amplia proteção a pessoas com Síndrome de Tourette",
-   "url": "https://www12.senado.leg.br/noticias/audios/2026/09/lei-amplia-protecao-a-pessoas-com-sindrome-de-tourette",
-   "data": "2026-09-10T12:16:00+00:00",
-   "fonte": "senado",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Foi publicada na semana passada a Lei 15.492, de 2026, que cria a Política Nacional de Proteção dos Direitos da Pessoa com Síndrome de Tourette. A medida prevê ações nas áreas de saúde, educação e trabalho. E permite o uso do chamado cordão de girassóis para diagnosticados com a síndrome, que podem receber os mesmos direitos das pessoas com deficiência, quando houver prejuízo à funcionalidade e à participação social."
-  },
-  {
-   "id": "n-45a34fd06d",
-   "titulo": "Vídeo: Senado vai inaugurar espaço cultural em dezembro",
-   "url": "https://www12.senado.leg.br/noticias/videos/2026/09/senado-vai-inaugurar-espaco-cultural-em-dezembro",
-   "data": "2026-09-10T12:11:00+00:00",
-   "fonte": "senado",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "O Senado terá um espaço cultural em Brasília, às margens do Lago Paranoá. A inauguração está prevista para 9 de dezembro, com a exposição \"Senado em movimento: 200 anos de história\"."
-  },
-  {
-   "id": "n-cc8209fb81",
-   "titulo": "Comissão aprova projeto que exige separação de torcidas nos estádios",
-   "url": "https://www.camara.leg.br/noticias/1303642-comissao-aprova-projeto-que-exige-separacao-de-torcidas-nos-estadios",
-   "data": "2026-09-10T11:53+00:00",
-   "fonte": "camara",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "A proposta poderá seguir para análise do Senado, a menos que haja recurso para votação pelo Plenário da Câmara"
-  },
-  {
-   "id": "n-e0b1f5127c",
-   "titulo": "Comissão aprova atendimento acessível a mulheres com deficiência vítimas de violência doméstica",
-   "url": "https://www.camara.leg.br/noticias/1303636-comissao-aprova-atendimento-acessivel-a-mulheres-com-deficiencia-vitimas-de-violencia-domestica",
-   "data": "2026-09-09T23:13+00:00",
-   "fonte": "camara",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Proposta pode seguir para sanção presidencial se não tiver recurso para análise no Plenário da Câmara"
-  },
-  {
-   "id": "n-8b58ff9673",
-   "titulo": "Projeto limita a rolagem contínua de vídeos em redes sociais para proteger saúde mental",
-   "url": "https://www.camara.leg.br/noticias/1302968-projeto-limita-a-rolagem-continua-de-videos-em-redes-sociais-para-proteger-saude-mental",
-   "data": "2026-09-09T22:34+00:00",
-   "fonte": "camara",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "A Câmara dos Deputados analisa a proposta"
-  },
-  {
-   "id": "n-0400621b8b",
-   "titulo": "Comissão aprova projeto que amplia possibilidades de embarque armado para agentes de segurança pública",
-   "url": "https://www.camara.leg.br/noticias/1303311-comissao-aprova-projeto-que-amplia-possibilidades-de-embarque-armado-para-agentes-de-seguranca-publica",
-   "data": "2026-09-09T22:03+00:00",
-   "fonte": "camara",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Projeto de lei segue em análise na Câmara"
-  },
-  {
-   "id": "n-3439bb687b",
-   "titulo": "Lei atualiza custas judiciais e cria fundos para Justiça Federal e STJ",
-   "url": "https://www.camara.leg.br/noticias/1303313-lei-atualiza-custas-judiciais-e-cria-fundos-para-justica-federal-e-stj",
-   "data": "2026-09-09T20:34+00:00",
-   "fonte": "camara",
-   "nos": [
-    "stj"
-   ],
-   "pessoas": [],
-   "resumo": "Novas tabelas entram em vigor em 2027; norma também define regras de gratuidade"
-  },
-  {
-   "id": "n-f1cd746749",
-   "titulo": "Comissão aprova regulamentação da atividade de operador logístico no Brasil",
-   "url": "https://www.camara.leg.br/noticias/1303299-comissao-aprova-regulamentacao-da-atividade-de-operador-logistico-no-brasil",
-   "data": "2026-09-09T20:08+00:00",
-   "fonte": "camara",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Projeto de lei poderá seguir para análise do Senado, a menos que haja recurso para votação pelo Plenário da Câmara"
-  },
-  {
-   "id": "n-c08a288fef",
-   "titulo": "Comissão aprova avaliação de risco para benefícios de condenados por crimes ligados a facções",
-   "url": "https://www.camara.leg.br/noticias/1303200-comissao-aprova-avaliacao-de-risco-para-beneficios-de-condenados-por-crimes-ligados-a-faccoes",
-   "data": "2026-09-09T19:40+00:00",
-   "fonte": "camara",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Proposta segue em análise na Câmara"
-  },
-  {
-   "id": "n-a197874605",
-   "titulo": "Lei limita multas e amplia acordos tributários",
-   "url": "https://www.camara.leg.br/noticias/1303227-lei-limita-multas-e-amplia-acordos-tributarios",
-   "data": "2026-09-09T19:11+00:00",
-   "fonte": "camara",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Norma aumenta descontos para contribuintes que regularizam dívidas"
-  },
-  {
-   "id": "n-6ddc825d8c",
-   "titulo": "Comissão aprova direito de mulheres e idosos desembarcarem fora da parada de ônibus à noite",
-   "url": "https://www.camara.leg.br/noticias/1303283-comissao-aprova-direito-de-mulheres-e-idosos-desembarcarem-fora-da-parada-de-onibus-a-noite",
-   "data": "2026-09-09T18:19+00:00",
-   "fonte": "camara",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Projeto de lei poderá seguir para sanção presidencial, a menos que haja recurso para votação pelo Plenário da Câmara"
-  },
-  {
-   "id": "n-83480a7cef",
-   "titulo": "Áudio: Entenda como são feitas as pesquisas eleitorais",
-   "url": "https://www12.senado.leg.br/noticias/audios/2026/09/entenda-como-sao-feitas-as-pesquisas-eleitorais",
-   "data": "2026-09-09T17:34:00+00:00",
-   "fonte": "senado",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "As pesquisas eleitorais funcionam como um termômetro das campanhas políticas. Mas muitas pessoas não sabem como elas são feitas ou têm dificuldade para avaliar se uma pesquisa é confiável. A jornalista Raíssa Abreu conversou sobre o assunto com Marcos Ruben, estatístico do Instituto DataSenado. Ele explica como são definidas as amostras, o que é seleção probabilística, como funciona a margem de erro e por que os resultados podem oscilar."
-  },
-  {
-   "id": "n-19294446a4",
-   "titulo": "Câmara dos Deputados anuncia novo concurso público com mais de 150 vagas",
-   "url": "https://www.camara.leg.br/noticias/1303542-camara-dos-deputados-anuncia-novo-concurso-publico-com-mais-de-150-vagas",
-   "data": "2026-09-09T17:06+00:00",
-   "fonte": "camara",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Terceiro edital do concurso público autorizado pela Câmara em 2025 sai neste mês"
-  },
-  {
-   "id": "n-83942701c8",
-   "titulo": "Senado terá centro cultural em Brasília",
-   "url": "https://www12.senado.leg.br/noticias/materias/2026/09/09/senado-tera-centro-cultural-em-brasilia",
-   "data": "2026-09-09T16:31:00+00:00",
-   "fonte": "senado",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "O Senado terá um espaço cultural em Brasília. Com 80 mil m², às margens do Lago Paranoá, o Senado Cultural será inaugurado no dia 9 de dezembro, com a exposição Senado em Movimento: 200 Anos de História. O endereço, que abrigou o antigo Clube dos Servidores Públicos, passa por obras de revitalização. — Será um espaço aberto a toda comunidade. Além de exposições e galerias, pretendemos incluir playground, coworking, paisagismo e local para palestras. Este é um projeto grandioso e diferenciado de tudo que já existe em Brasília — disse a diretora-geral do Senado, Ilana Trombka. Senado Cultural O "
-  },
-  {
-   "id": "n-7553d5809a",
-   "titulo": "Comissão aprova regras para saída temporária de condenados por violência doméstica",
-   "url": "https://www.camara.leg.br/noticias/1303351-comissao-aprova-regras-para-saida-temporaria-de-condenados-por-violencia-domestica",
-   "data": "2026-09-09T16:31+00:00",
-   "fonte": "camara",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Projeto de lei segue em análise na Câmara dos Deputados"
-  },
-  {
-   "id": "n-eaf18bc3a0",
-   "titulo": "Comissão aprova gratuidade por 15 minutos em estacionamento rotativo pago nas vias públicas",
-   "url": "https://www.camara.leg.br/noticias/1303294-comissao-aprova-gratuidade-por-15-minutos-em-estacionamento-rotativo-pago-nas-vias-publicas",
-   "data": "2026-09-09T15:48+00:00",
-   "fonte": "camara",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Projeto de lei poderá seguir para análise do Senado, a menos que haja recurso para votação pelo Plenário da Câmara"
-  },
-  {
-   "id": "n-2dab2b8650",
-   "titulo": "Vídeo: TREs já começaram a instalar sistemas para as eleições de outubro",
-   "url": "https://www12.senado.leg.br/noticias/videos/2026/09/tres-ja-comecaram-a-instalar-sistemas-para-as-eleicoes-de-outubro",
-   "data": "2026-09-09T15:34:00+00:00",
-   "fonte": "senado",
-   "nos": [
-    "tse"
-   ],
-   "pessoas": [],
-   "resumo": "Os tribunais regionais eleitorais já começaram a instalar os programas de computador para as eleições de outubro. Segundo o Tribunal Superior Eleitoral (TSE), a segurança do voto está garantida por diversas camadas de proteção."
-  },
-  {
-   "id": "n-d2f58edf54",
-   "titulo": "Vídeo: Pessoas com deficiência devem ter direitos plenos nas eleições, aponta debate",
-   "url": "https://www12.senado.leg.br/noticias/videos/2026/09/pessoas-com-deficiencia-devem-ter-direitos-plenos-nas-eleicoes-aponta-debate",
-   "data": "2026-09-09T15:20:00+00:00",
-   "fonte": "senado",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "A inclusão das pessoas com deficiência nas eleições foi debatida na Comissão de Direitos Humanos (CDH) na quinta-feira (3). Os convidados relataram os desafios de participar do processo eleitoral."
-  },
-  {
-   "id": "n-be4aa2e40c",
-   "titulo": "Fundo Eleitoral reduz desigualdade entre partidos, mas diferenças internas persistem",
-   "url": "https://www12.senado.leg.br/noticias/materias/2026/09/09/fundo-eleitoral-reduz-desigualdade-entre-partidos-mas-diferencas-internas-persistem",
-   "data": "2026-09-09T13:58:00+00:00",
-   "fonte": "senado",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Com a expansão do financiamento público nas campanhas eleitorais entre 2018 e 2022, a desigualdade entre os partidos na distribuição desses recursos diminuiu. A conclusão está no Texto para Discussão 367, do Núcleo de Estudos e Pesquisas da Consultoria Legislativa do Senado. Apesar disso, o estudo mostra que o movimento não ocorreu da mesma maneira dentro das legendas, onde a distribuição ainda depende dos critérios de cada partido. O texto é assinado pelo consultor legislativo Clay Souza e Teles. O estudo usou dados de candidaturas, prestações de contas e resultados eleitorais divulgados pelo"
-  },
-  {
-   "id": "n-83b97f2f1c",
-   "titulo": "Áudio: Sem aprovação pelo Congresso, cinco medidas provisórias perdem validade",
-   "url": "https://www12.senado.leg.br/noticias/audios/2026/09/sem-aprovacao-pelo-congresso-cinco-medidas-provisorias-perdem-validade",
-   "data": "2026-09-09T13:16:00+00:00",
-   "fonte": "senado",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Cinco medidas provisórias perderam eficácia no final do mês de agosto por não terem sido aprovadas a tempo pelo Congresso. Entre elas, está a MP do Novo Desenrola, programa do governo federal voltado à renegociação de dívidas de pessoas físicas. Também perderam validade quatro medidas provisórias editadas pelo governo para reduzir os impactos econômicos dos conflitos no Oriente Médio."
-  },
-  {
-   "id": "n-e16cc3a67d",
-   "titulo": "Publicada MP com crédito extraordinário para a agricultura familiar",
-   "url": "https://www12.senado.leg.br/noticias/materias/2026/09/09/publicada-mp-com-credito-extraordinario-para-a-agricultura-familiar",
-   "data": "2026-09-09T13:01:00+00:00",
-   "fonte": "senado",
-   "nos": [
-    "mapa"
-   ],
-   "pessoas": [],
-   "resumo": "O governo publicou Medida Provisória (MPV 1.390/2026) que abre crédito extraordinário de R$ 375 milhões. O valor será destinado diretamente às operações sob responsabilidade do Tesouro Nacional para financiar o Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf). O texto foi publicado na edição do Diário Oficial da União desta quarta-feira (9). Ainda em julho o Ministério da Agricultura e Pecuária publicou norma estabelecendo os critérios, limites, normas operacionais e procedimentos para o pagamento da equalização das taxas de juros pelo Tesouro Nacional às instituições finan"
-  },
-  {
-   "id": "n-1a8b413ce2",
-   "titulo": "Comissão aprova inclusão de povos indígenas e comunidades tradicionais na agricultura familiar",
-   "url": "https://www.camara.leg.br/noticias/1303188-comissao-aprova-inclusao-de-povos-indigenas-e-comunidades-tradicionais-na-agricultura-familiar",
-   "data": "2026-09-09T12:35+00:00",
-   "fonte": "camara",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Projeto de lei continua sendo discutido na Câmara dos Deputados"
-  },
-  {
-   "id": "n-8a2c864a64",
-   "titulo": "MP libera R$ 6,6 bilhões para subsídios a combustíveis",
-   "url": "https://www12.senado.leg.br/noticias/materias/2026/09/09/mp-libera-r-6-6-bilhoes-para-subsidios-a-combustiveis",
-   "data": "2026-09-09T12:33:00+00:00",
-   "fonte": "senado",
-   "nos": [
-    "anp",
-    "mme"
-   ],
-   "pessoas": [],
-   "resumo": "Foi publicada no Diário Oficial da União desta quarta-feira (9) medida provisória que destina R$ 6,605 bilhões para subsídios à produção e importação de combustíveis. O crédito extraordinário será administrado pelo Ministério de Minas e Energia, por meio da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP). Do total previsto na MP 1.389/2026, R$ 5,607 bilhões serão destinados à subvenção do óleo diesel de uso rodoviário. Os outros R$ 998 milhões serão usados em subvenções à produção e à importação de combustíveis derivados de petróleo. Créditos extraordinários têm a finalidade "
-  },
-  {
-   "id": "n-455e26aec8",
-   "titulo": "Mais vigilância pelas crianças na internet",
-   "url": "https://www12.senado.leg.br/noticias/infomaterias/2026/09/mais-vigilancia-pelas-criancas-na-internet",
-   "data": "2026-09-09T12:13:00+00:00",
-   "fonte": "senado",
-   "nos": [],
-   "pessoas": [],
-   "resumo": ""
-  },
-  {
-   "id": "n-78096fc8b6",
-   "titulo": "Áudio: Congresso promulga lei que reduz filas para a concessão de benefícios do INSS",
-   "url": "https://www12.senado.leg.br/noticias/audios/2026/09/congresso-promulga-lei-para-reduzir-filas-para-a-concessao-de-beneficios-do-inss",
-   "data": "2026-09-09T12:08:00+00:00",
-   "fonte": "senado",
-   "nos": [
-    "inss"
-   ],
-   "pessoas": [],
-   "resumo": "Foi promulgada a Lei 15.497, de 2026, que expande a força-tarefa do INSS, implementada para a revisão de benefícios, à concessão inicial desses direitos. Proveniente de medida provisória, a lei visa reduzir as filas de espera. O texto diminui o prazo de 45 a 30 dias para que um processo seja considerado apto a entrar nesse regime especial de análise."
-  },
-  {
-   "id": "n-ecb7f28f7a",
-   "titulo": "Comissão aprova destinação de recursos públicos para combate a crimes financeiros virtuais",
-   "url": "https://www.camara.leg.br/noticias/1302915-comissao-aprova-destinacao-de-recursos-publicos-para-combate-a-crimes-financeiros-virtuais",
-   "data": "2026-09-09T12:08+00:00",
-   "fonte": "camara",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Projeto de lei segue em análise na Câmara dos Deputados"
-  },
-  {
-   "id": "n-2b044a8190",
-   "titulo": "Áudio: Acesso ao Fundo Partidário depende de desempenho em eleição anterior",
-   "url": "https://www12.senado.leg.br/noticias/audios/2026/09/acesso-ao-fundo-partidario-depende-de-desempenho-em-eleicao-anterior",
-   "data": "2026-09-09T11:47:00+00:00",
-   "fonte": "senado",
-   "nos": [
-    "camara"
-   ],
-   "pessoas": [],
-   "resumo": "Nem todos os partidos políticos têm acesso ao Fundo Partidário e à propaganda eleitoral gratuita em rádio e televisão. A Emenda Constitucional 97 trouxe a chamada cláusula de barreira ou de desempenho, que impõe exigências mínimas para conseguir os apoios financeiro e de comunicação. A legislação pede quantidade ou percentual mínimo de votos válidos para a Câmara dos Deputados na eleição anterior. Consultor legislativo do Senado, Arlindo Fernandes explicou a cláusula de barreira tem sido implementada gradualmente, a cada eleição, e por fim exigirá que os partidos obtenham pelo menos 3% dos vot"
   }
  ]
 }
