@@ -1,6 +1,6 @@
 {
  "meta": {
-  "gerado_em": "2026-12-17T16:25+00:00",
+  "gerado_em": "2026-12-18T16:10+00:00",
   "gerado_por": "scripts/governo/agentes/agente_noticias.py",
   "janela_dias": 90,
   "fontes": [
@@ -30,14 +30,14 @@
     "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/RSS"
    }
   ],
-  "total_artigos": 4426,
-  "artigos_com_no": 1659,
-  "novos_nesta_rodada": 87,
+  "total_artigos": 4445,
+  "artigos_com_no": 1681,
+  "novos_nesta_rodada": 98,
   "artigos_por_fonte": {
-   "agenciabrasil": 2545,
-   "camara": 966,
-   "senado": 905,
-   "stf": 6,
+   "agenciabrasil": 2554,
+   "senado": 909,
+   "camara": 973,
+   "stf": 5,
    "planalto": 4
   },
   "ordem": "peso igual por fonte; contagem real de matérias",
@@ -45,23 +45,23 @@
  },
  "resumo": [
   {
-   "texto": "O presidente Lula convidou Márcio Fernando Elias Rosa, atual ministro do Desenvolvimento, Indústria, Comércio e Serviços, para comandar o Ministério da Defesa a partir de janeiro de 2027.",
-   "artigo_id": "n-77cb6ac527",
-   "no_id": "md"
+   "texto": "O Congresso Nacional aprovou a Lei Orçamentária Anual de 2027, com despesas de R$ 7,5 trilhões, salário mínimo de R$ 1.743 e R$ 69 bilhões em emendas parlamentares; o texto segue para sanção presidencial.",
+   "artigo_id": "n-fb74ba3af9",
+   "no_id": "congresso"
   },
   {
-   "texto": "O presidente do Supremo Tribunal Federal, Edson Fachin, deu prazo de 15 dias para a Procuradoria-Geral da República se manifestar sobre pedidos de investigação contra os ministros Alexandre de Moraes e Flávio Dino.",
-   "artigo_id": "n-fc63b92be7",
+   "texto": "O Congresso Nacional derrubou 18 vetos presidenciais, entre eles os que tratavam de reajustes de servidores do Judiciário federal, do Ministério Público da União e do Tribunal de Contas da União.",
+   "artigo_id": "n-940f5a05da",
+   "no_id": "congresso"
+  },
+  {
+   "texto": "O ministro Luiz Fux, do Supremo Tribunal Federal, mandou o TRE do Paraná restabelecer a diplomação do senador eleito Deltan Dallagnol, após decisão contrária do ministro Flávio Dino e suspensão determinada pelo Tribunal Superior Eleitoral.",
+   "artigo_id": "n-5f5caff88b",
    "no_id": "stf"
   },
   {
-   "texto": "O Tribunal Superior Eleitoral aprovou, por unanimidade, o registro da federação partidária formada por PSB e PDT, a sexta do país.",
-   "artigo_id": "n-177a84eff2",
-   "no_id": "tse"
-  },
-  {
-   "texto": "O Supremo Tribunal Federal concluiu o julgamento que validou a Lei da Dosimetria, que altera o cálculo de penas por crimes contra o Estado Democrático de Direito.",
-   "artigo_id": "n-269a4f0b58",
+   "texto": "O presidente do Supremo Tribunal Federal, Edson Fachin, enviou aos demais ministros proposta do primeiro código de conduta da Corte, elaborada pela ministra Cármen Lúcia.",
+   "artigo_id": "n-c19bf49b58",
    "no_id": "stf"
   }
  ],
@@ -69,183 +69,183 @@
   "orgaos": [
    {
     "id": "congresso",
-    "artigos": 143,
-    "peso": 107.3680195104954,
-    "ultima": "2026-12-17T15:45:00+00:00"
+    "artigos": 158,
+    "peso": 119.28592301887511,
+    "ultima": "2026-12-18T15:44:00+00:00"
    },
    {
     "id": "tse",
-    "artigos": 242,
-    "peso": 107.12285155657736,
-    "ultima": "2026-12-17T14:27+00:00"
+    "artigos": 245,
+    "peso": 107.57096952519287,
+    "ultima": "2026-12-18T13:41+00:00"
    },
    {
     "id": "stf",
-    "artigos": 240,
-    "peso": 90.22464973600015,
-    "ultima": "2026-12-17T14:13+00:00"
+    "artigos": 244,
+    "peso": 91.66796531683799,
+    "ultima": "2026-12-18T16:05+00:00"
    },
    {
     "id": "camara",
-    "artigos": 127,
-    "peso": 87.03360114621903,
-    "ultima": "2026-12-17T15:51:00+00:00"
+    "artigos": 128,
+    "peso": 88.01865319656477,
+    "ultima": "2026-12-18T15:42:00+00:00"
    },
    {
     "id": "pf",
-    "artigos": 114,
-    "peso": 45.64559063067266,
-    "ultima": "2026-12-16T00:44+00:00"
+    "artigos": 116,
+    "peso": 46.35496705560871,
+    "ultima": "2026-12-18T13:41+00:00"
    },
    {
     "id": "mec",
     "artigos": 86,
-    "peso": 38.48962614779929,
+    "peso": 38.4965179999406,
     "ultima": "2026-12-16T19:08:00+00:00"
    },
    {
     "id": "caixa",
-    "artigos": 96,
-    "peso": 34.020950623582166,
+    "artigos": 95,
+    "peso": 33.69765324222323,
     "ultima": "2026-12-16T18:54+00:00"
    },
    {
     "id": "anvisa",
-    "artigos": 81,
-    "peso": 30.694568702580103,
-    "ultima": "2026-12-17T16:16+00:00"
+    "artigos": 82,
+    "peso": 31.692259946433207,
+    "ultima": "2026-12-18T12:24:00+00:00"
    },
    {
     "id": "ibge",
-    "artigos": 69,
-    "peso": 25.260133074276307,
-    "ultima": "2026-12-17T11:02+00:00"
+    "artigos": 68,
+    "peso": 24.929370697445652,
+    "ultima": "2026-12-18T15:43+00:00"
    },
    {
     "id": "ms",
-    "artigos": 55,
-    "peso": 24.048946408680237,
-    "ultima": "2026-12-17T00:04+00:00"
+    "artigos": 57,
+    "peso": 24.185727907280867,
+    "ultima": "2026-12-18T00:15+00:00"
    },
    {
     "id": "tcu",
-    "artigos": 34,
-    "peso": 22.41746272818874,
-    "ultima": "2026-12-09T23:48+00:00"
+    "artigos": 36,
+    "peso": 23.740768861763055,
+    "ultima": "2026-12-18T12:06:00+00:00"
    },
    {
     "id": "ebc",
-    "artigos": 53,
-    "peso": 18.434420432220055,
-    "ultima": "2026-12-16T17:49+00:00"
+    "artigos": 54,
+    "peso": 18.79639780736102,
+    "ultima": "2026-12-17T18:20+00:00"
    },
    {
     "id": "petrobras",
     "artigos": 48,
-    "peso": 17.325626458552694,
+    "peso": 17.337825521001605,
     "ultima": "2026-12-13T21:02+00:00"
    },
    {
     "id": "mf",
     "artigos": 36,
-    "peso": 16.871843739133723,
+    "peso": 16.87601764886269,
     "ultima": "2026-12-16T02:27:00+00:00"
    },
    {
     "id": "agu",
-    "artigos": 46,
-    "peso": 15.999685658153256,
+    "artigos": 44,
+    "peso": 15.315583398590459,
     "ultima": "2026-12-12T16:46+00:00"
    },
    {
     "id": "inep",
-    "artigos": 43,
-    "peso": 15.586530191362126,
+    "artigos": 42,
+    "peso": 15.249336875739267,
     "ultima": "2026-12-16T19:08:00+00:00"
+   },
+   {
+    "id": "senado",
+    "artigos": 28,
+    "peso": 14.836568959397876,
+    "ultima": "2026-12-18T12:32+00:00"
    },
    {
     "id": "inss",
     "artigos": 33,
-    "peso": 13.937479098249746,
-    "ultima": "2026-12-16T13:58+00:00"
-   },
-   {
-    "id": "senado",
-    "artigos": 26,
-    "peso": 13.023058568947357,
-    "ultima": "2026-12-16T16:00+00:00"
+    "peso": 14.507611873393897,
+    "ultima": "2026-12-18T12:19+00:00"
    },
    {
     "id": "prf",
     "artigos": 17,
-    "peso": 8.310605603939049,
+    "peso": 8.30839246045808,
     "ultima": "2026-12-17T15:50+00:00"
    },
    {
     "id": "anp",
     "artigos": 15,
-    "peso": 8.307034829886902,
+    "peso": 8.306474672638668,
     "ultima": "2026-12-09T17:04+00:00"
    },
    {
     "id": "aneel",
     "artigos": 18,
-    "peso": 8.08988800315482,
+    "peso": 8.090886277463989,
     "ultima": "2026-12-11T21:16+00:00"
    },
    {
     "id": "mpf",
-    "artigos": 23,
-    "peso": 7.999842829076626,
+    "artigos": 21,
+    "peso": 7.309710258418165,
     "ultima": "2026-12-14T23:37+00:00"
    },
    {
     "id": "cnj",
     "artigos": 20,
-    "peso": 6.956385068762283,
+    "peso": 6.96162881754111,
     "ultima": "2026-12-15T19:28+00:00"
    },
    {
     "id": "inmet",
     "artigos": 20,
-    "peso": 6.956385068762283,
+    "peso": 6.96162881754111,
     "ultima": "2026-12-09T23:59+00:00"
+   },
+   {
+    "id": "mte",
+    "artigos": 19,
+    "peso": 6.613547376664054,
+    "ultima": "2026-12-17T21:11+00:00"
    },
    {
     "id": "cmn",
     "artigos": 19,
-    "peso": 6.608565815324169,
+    "peso": 6.613547376664054,
     "ultima": "2026-12-11T21:32+00:00"
-   },
-   {
-    "id": "mte",
-    "artigos": 18,
-    "peso": 6.260746561886054,
-    "ultima": "2026-12-16T18:01+00:00"
-   },
-   {
-    "id": "tst",
-    "artigos": 13,
-    "peso": 5.720489442441036,
-    "ultima": "2026-10-28T22:36+00:00"
    },
    {
     "id": "bndes",
     "artigos": 13,
-    "peso": 5.658724003140166,
+    "peso": 5.656233979144014,
     "ultima": "2026-12-15T18:53+00:00"
    },
    {
     "id": "anatel",
     "artigos": 12,
-    "peso": 5.372670189002923,
+    "peso": 5.372481273298734,
     "ultima": "2026-12-13T15:01+00:00"
    },
    {
     "id": "midr",
     "artigos": 8,
-    "peso": 5.30376320159776,
+    "peso": 5.304316962628134,
     "ultima": "2026-12-09T23:16+00:00"
+   },
+   {
+    "id": "aeronautica",
+    "artigos": 11,
+    "peso": 5.0887285674534555,
+    "ultima": "2026-12-15T23:44+00:00"
    }
   ],
   "pessoas": [
@@ -260,9 +260,9 @@
     "uf": null,
     "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Foto_oficial_de_Luiz_In%C3%A1cio_Lula_da_Silva_%28estreita%29.jpg?width=160",
     "foto_fonte": "https://www.wikidata.org/wiki/Q37181",
-    "artigos": 367,
-    "peso": 157.79329312281442,
-    "ultima": "2026-12-17T14:15+00:00"
+    "artigos": 371,
+    "peso": 159.86208769015187,
+    "ultima": "2026-12-18T15:41+00:00"
    },
    {
     "id": "davi-alcolumbre",
@@ -275,9 +275,9 @@
     "uf": "AP",
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador3830.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/3830",
-    "artigos": 74,
-    "peso": 59.58965228677123,
-    "ultima": "2026-12-16T02:34:00+00:00"
+    "artigos": 76,
+    "peso": 61.472190665092725,
+    "ultima": "2026-12-18T14:21:00+00:00"
    },
    {
     "id": "flavio-bolsonaro",
@@ -290,8 +290,8 @@
     "uf": "RJ",
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5894.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5894",
-    "artigos": 139,
-    "peso": 57.0475774586209,
+    "artigos": 138,
+    "peso": 56.725410395610886,
     "ultima": "2026-12-01T13:05+00:00"
    },
    {
@@ -306,7 +306,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador6335.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/6335",
     "artigos": 39,
-    "peso": 38.14674033149171,
+    "peso": 38.14191419141913,
     "ultima": "2026-12-17T15:51:00+00:00"
    },
    {
@@ -321,7 +321,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador825.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/825",
     "artigos": 36,
-    "peso": 33.95177110356131,
+    "peso": 33.94808807427336,
     "ultima": "2026-12-08T20:24:00+00:00"
    },
    {
@@ -336,7 +336,7 @@
     "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Nunes_Marques%2C_February_2025_%28cropped%29.jpg?width=160",
     "foto_fonte": "https://www.wikidata.org/wiki/Q99831978",
     "artigos": 69,
-    "peso": 30.871088276684343,
+    "peso": 30.882370633417235,
     "ultima": "2026-12-11T13:58+00:00"
    },
    {
@@ -351,7 +351,7 @@
     "foto": "https://www.camara.leg.br/internet/deputado/bandep/160674.jpg",
     "foto_fonte": "https://www.camara.leg.br/deputados/160674",
     "artigos": 35,
-    "peso": 26.18915100747541,
+    "peso": 26.142925813795113,
     "ultima": "2026-12-16T21:52+00:00"
    },
    {
@@ -365,9 +365,9 @@
     "uf": null,
     "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Luiz_Edson_Fachin-12-05.2015.jpg?width=160",
     "foto_fonte": "https://www.wikidata.org/wiki/Q10320705",
-    "artigos": 60,
-    "peso": 22.12975979333328,
-    "ultima": "2026-12-17T14:13+00:00"
+    "artigos": 62,
+    "peso": 22.840882052183314,
+    "ultima": "2026-12-18T15:59+00:00"
    },
    {
     "id": "astronauta-marcos-pontes",
@@ -381,7 +381,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador6009.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/6009",
     "artigos": 18,
-    "peso": 17.606187845303868,
+    "peso": 17.6039603960396,
     "ultima": "2026-12-16T19:24:00+00:00"
    },
    {
@@ -396,7 +396,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador345.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/345",
     "artigos": 17,
-    "peso": 16.628066298342542,
+    "peso": 16.625962596259622,
     "ultima": "2026-12-09T22:09:00+00:00"
    },
    {
@@ -410,9 +410,9 @@
     "uf": "DF",
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador4770.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/4770",
-    "artigos": 15,
-    "peso": 14.671823204419889,
-    "ultima": "2026-12-17T15:45:00+00:00"
+    "artigos": 16,
+    "peso": 15.647964796479643,
+    "ultima": "2026-12-18T15:42:00+00:00"
    },
    {
     "id": "leany-lemos",
@@ -426,7 +426,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5977.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5977",
     "artigos": 15,
-    "peso": 14.671823204419889,
+    "peso": 14.669966996699666,
     "ultima": "2026-12-16T19:28:00+00:00"
    },
    {
@@ -441,7 +441,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador22.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/22",
     "artigos": 13,
-    "peso": 12.715580110497237,
+    "peso": 12.71397139713971,
     "ultima": "2026-12-17T13:04:00+00:00"
    },
    {
@@ -456,7 +456,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5982.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5982",
     "artigos": 13,
-    "peso": 12.715580110497237,
+    "peso": 12.71397139713971,
     "ultima": "2026-12-17T04:11:00+00:00"
    },
    {
@@ -471,8 +471,23 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5985.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5985",
     "artigos": 13,
-    "peso": 12.715580110497237,
+    "peso": 12.71397139713971,
     "ultima": "2026-12-11T20:37:00+00:00"
+   },
+   {
+    "id": "dario-carnevalli-durigan",
+    "nome": "Dario Carnevalli Durigan",
+    "nome_completo": "Dario Carnevalli Durigan",
+    "cargo": "Ministro(a) de Estado · MF",
+    "no_id": "mf",
+    "poder": "executivo",
+    "partido": null,
+    "uf": null,
+    "foto": null,
+    "foto_fonte": null,
+    "artigos": 33,
+    "peso": 12.116603907845763,
+    "ultima": "2026-12-17T19:07+00:00"
    },
    {
     "id": "mara-gabrilli",
@@ -486,23 +501,23 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5376.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5376",
     "artigos": 12,
-    "peso": 11.737458563535911,
+    "peso": 11.735973597359733,
     "ultima": "2026-12-10T20:19:00+00:00"
    },
    {
-    "id": "dario-carnevalli-durigan",
-    "nome": "Dario Carnevalli Durigan",
-    "nome_completo": "Dario Carnevalli Durigan",
-    "cargo": "Ministro(a) de Estado · MF",
-    "no_id": "mf",
-    "poder": "executivo",
-    "partido": null,
-    "uf": null,
-    "foto": null,
-    "foto_fonte": null,
-    "artigos": 30,
-    "peso": 11.064879896666637,
-    "ultima": "2026-12-17T15:51+00:00"
+    "id": "eduardo-braga",
+    "nome": "Eduardo Braga",
+    "nome_completo": "Carlos Eduardo de Souza Braga",
+    "cargo": "Senador, AM",
+    "no_id": "senado",
+    "poder": "legislativo",
+    "partido": "MDB",
+    "uf": "AM",
+    "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador4994.jpg",
+    "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/4994",
+    "artigos": 13,
+    "peso": 10.759893585399169,
+    "ultima": "2026-12-18T02:39:00+00:00"
    },
    {
     "id": "randolfe-rodrigues",
@@ -516,7 +531,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5012.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5012",
     "artigos": 11,
-    "peso": 10.759337016574586,
+    "peso": 10.757975797579755,
     "ultima": "2026-12-16T02:05:00+00:00"
    },
    {
@@ -531,23 +546,38 @@
     "foto": "https://www.camara.leg.br/internet/deputado/bandep/74856.jpg",
     "foto_fonte": "https://www.camara.leg.br/deputados/74856",
     "artigos": 11,
-    "peso": 10.512275259371103,
+    "peso": 10.500660857452651,
     "ultima": "2026-12-15T22:08+00:00"
    },
    {
-    "id": "eduardo-braga",
-    "nome": "Eduardo Braga",
-    "nome_completo": "Carlos Eduardo de Souza Braga",
-    "cargo": "Senador, AM",
+    "id": "carlos-gomes",
+    "nome": "Carlos Gomes",
+    "nome_completo": "Carlos Gomes",
+    "cargo": "Deputado(a) federal, RS",
+    "no_id": "camara",
+    "poder": "legislativo",
+    "partido": "PL",
+    "uf": "TO",
+    "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador3777.jpg",
+    "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/3777",
+    "artigos": 9,
+    "peso": 8.8019801980198,
+    "ultima": "2026-12-18T02:55:00+00:00"
+   },
+   {
+    "id": "laercio-oliveira",
+    "nome": "Laércio Oliveira",
+    "nome_completo": "Laércio José de Oliveira",
+    "cargo": "Senador, SE",
     "no_id": "senado",
     "poder": "legislativo",
-    "partido": "MDB",
-    "uf": "AM",
-    "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador4994.jpg",
-    "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/4994",
-    "artigos": 12,
-    "peso": 9.784786243665405,
-    "ultima": "2026-12-09T23:48+00:00"
+    "partido": "PP",
+    "uf": "SE",
+    "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador4811.jpg",
+    "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/4811",
+    "artigos": 8,
+    "peso": 7.8239823982398224,
+    "ultima": "2026-12-18T02:05:00+00:00"
    },
    {
     "id": "soraya-thronicke",
@@ -561,7 +591,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5988.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5988",
     "artigos": 8,
-    "peso": 7.824972375690607,
+    "peso": 7.8239823982398224,
     "ultima": "2026-12-17T15:35:00+00:00"
    },
    {
@@ -576,42 +606,879 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador475.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/475",
     "artigos": 8,
-    "peso": 7.824972375690607,
+    "peso": 7.8239823982398224,
     "ultima": "2026-12-16T19:28:00+00:00"
-   },
-   {
-    "id": "tereza-cristina",
-    "nome": "Tereza Cristina",
-    "nome_completo": "Tereza Cristina Correa da Costa Dias",
-    "cargo": "Senadora, MS",
-    "no_id": "senado",
-    "poder": "legislativo",
-    "partido": "PP",
-    "uf": "MS",
-    "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5736.jpg",
-    "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5736",
-    "artigos": 8,
-    "peso": 7.763206936389738,
-    "ultima": "2026-12-17T13:04:00+00:00"
-   },
-   {
-    "id": "camilo-santana",
-    "nome": "Camilo Santana",
-    "nome_completo": "Camilo Sobreira de Santana",
-    "cargo": "Senador, CE",
-    "no_id": "senado",
-    "poder": "legislativo",
-    "partido": "PT",
-    "uf": "CE",
-    "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador6336.jpg",
-    "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/6336",
-    "artigos": 9,
-    "peso": 7.54248933560551,
-    "ultima": "2026-12-16T19:31:00+00:00"
    }
   ]
  },
  "artigos": [
+  {
+   "id": "n-8a8ad871ae",
+   "titulo": "Moraes reduz mais 30 penas de condenados por atos golpistas de 8/1",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-reduz-mais-30-penas-de-condenados-por-atos-golpistas-de-81",
+   "data": "2026-12-18T16:05+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "stf"
+   ],
+   "pessoas": [],
+   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), despachou nesta sexta-feira (18) a revisão das penas de mais 30 condenados pelos atos golpistas de 8 de janeiro de 2023, quando apoiadores do ex-presidente Jair Bolsonaro invadiram e depredaram as sedes dos Três Poderes, em Brasília. A análise começou por 37 processos , na quinta, com prioridade para condenados presos e aqueles com as menores penas, informou o gabinete de Moraes. Com isso, já são 67 recálculos. As novas decisões podem ser encontradas no portal do STF. Notícias relacionadas: Fachin envia proposta de novo código "
+  },
+  {
+   "id": "n-c19bf49b58",
+   "titulo": "Fachin envia proposta de novo código de conduta a ministros do STF",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-envia-proposta-de-novo-codigo-de-conduta-ministros-do-stf",
+   "data": "2026-12-18T15:59+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "stf"
+   ],
+   "pessoas": [
+    "edson-fachin"
+   ],
+   "resumo": "Ao encerrar o ano no Poder Judiciário, o presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, anunciou nesta sexta-feira (18) ter enviado aos pares uma proposta para o primeiro código de conduta para ministros da Corte. A minuta foi preparada pela ministra Cármen Lúcia, que recebeu a missão diretamente de Fachin após uma série de crises institucionais em torno do envolvimento de ministros do STF com o caso do Banco Master. Os ministros terão 90 dias para analisar e fazer propostas ao novo código, afirmou Fachin. Notícias relacionadas: Gilmar pede sessão urgente para limitar dec"
+  },
+  {
+   "id": "n-cc6e712bd9",
+   "titulo": "Áudio: Lei aumenta pena para tráfico de animais silvestres",
+   "url": "https://www12.senado.leg.br/noticias/audios/2026/12/lei-aumenta-pena-para-trafico-de-animais-silvestres",
+   "data": "2026-12-18T15:44:00+00:00",
+   "fonte": "senado",
+   "nos": [
+    "congresso"
+   ],
+   "pessoas": [],
+   "resumo": "A lei que endurece as penas para o tráfico de animais silvestres e outros crimes ambientais foi sancionada com veto parcial. A Lei 15.587, de 2026, define como crime vender, transportar, guardar ou comercializar animais sem autorização. A pena geral passa a ser de dois a cinco anos de prisão, podendo chegar a oito anos em casos mais graves, como maus-tratos. Os vetos serão analisados pelo Congresso Nacional, que poderá mantê-los ou derrubá-los."
+  },
+  {
+   "id": "n-4da28f2580",
+   "titulo": "Salário mínimo deve chegar a R$ 1.743 em 2027",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-minimo-deve-chegar-r-1743-em-2027",
+   "data": "2026-12-18T15:43+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "ibge"
+   ],
+   "pessoas": [],
+   "resumo": "O salário mínimo de 2027 deve ficar em R$ 1.743, considerando as regras de reajuste usadas para o piso brasileiro. A projeção leva em conta o Índice Nacional de Preços ao Consumidor (INPC) acumulado de 12 meses até novembro (4,89%) , divulgado na semana passada pelo Instituto Brasileiro de Geografia e Estatística (IBGE), somado ao índice de crescimento real do Produto Interno Bruto (PIB) de dois anos antes. Notícias relacionadas: Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões. CMO aprova Orçamento de 2027; texto será votado ainda hoje no plenário. INPC: inflação que corri"
+  },
+  {
+   "id": "n-382602d594",
+   "titulo": "Izalci faz balanço do mandato e ressalta PEC da autonomia do DF",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/18/izalci-faz-balanco-do-mandato-e-ressalta-pec-da-autonomia-do-df",
+   "data": "2026-12-18T15:42:00+00:00",
+   "fonte": "senado",
+   "nos": [
+    "camara"
+   ],
+   "pessoas": [
+    "izalci-lucas"
+   ],
+   "resumo": "Em pronunciamento no Plenário nesta sexta-feira (18), o senador Izalci Lucas (PL-DF) fez um balanço de sua atuação no Senado e informou que foi autor ou coautor de 365 projetos, além de ter relatado 197 matérias. Uma das principais conquistas do mandato, Izalci apontou a aprovação da proposta de emenda à Constituição (PEC) 1/2025, no início de dezembro, que amplia a autonomia administrativa do Distrito Federal. Ele afirmou que vai trabalhar pela aprovação da PEC na Câmara dos Deputados, onde exercerá seu próximo mandato. — Há uma distorção na Constituição que nós estamos corrigindo, porque em "
+  },
+  {
+   "id": "n-426291e5aa",
+   "titulo": "Governo entrega 2.254 moradias em dez cidades de oito estados",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-entrega-2254-moradias-em-dez-cidades-de-oito-estados",
+   "data": "2026-12-18T15:41+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [
+    "luiz-inacio-lula-da-silva"
+   ],
+   "resumo": "O governo federal vai entregar, ao longo desta sexta-feira (18), as chaves de 2.254 novas unidades habitacionais a beneficiários dos programas Minha Casa, Minha Vida e Periferia Viva. A cerimônia principal contará com as participações do presidente da República, Luiz Inácio Lula da Silva, e do ministro das Cidades, Vladimir Lima, e ocorrerá esta tarde, em São Bernardo do Campo (SP). Os imóveis foram construídos em dez cidades de oito estados brasileiros, nos seguintes empreendimentos: Notícias relacionadas: Conselho do FGTS eleva limite e reduz juros do Minha Casa, Minha Vida. Minha Casa, Minh"
+  },
+  {
+   "id": "n-74f2d72feb",
+   "titulo": "Arrecadação federal bate recorde de R$ 253,9 bilhões em novembro",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro",
+   "data": "2026-12-18T14:52+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "A arrecadação federal somou R$ 253,923 bilhões em novembro, com crescimento real de 6,84% em relação ao mesmo mês de 2025, descontada a inflação. O resultado é o maior registrado para meses de novembro desde o início da série histórica, em 1995, segundo dados divulgados nesta sexta-feira (18) pela Receita Federal. No acumulado de janeiro a novembro, a arrecadação alcançou R$ 2,899 trilhões, alta real de 6,99% na comparação com o mesmo período do ano passado. O resultado também é recorde para os 11 primeiros meses do ano. Notícias relacionadas: Arrecadação federal atinge R$ 294 bilhões e bate r"
+  },
+  {
+   "id": "n-f717db8c6b",
+   "titulo": "Seminário debate políticas públicas para pessoas com deficiência",
+   "url": "https://www.camara.leg.br/noticias/1331371-seminario-debate-politicas-publicas-para-pessoas-com-deficiencia",
+   "data": "2026-12-18T14:49+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [
+    "erika-kokay"
+   ],
+   "resumo": "Lúcio Bernardo Jr/Agência Brasília Acessibilidade será um dos temas discutidos no encontro A Comissão de Defesa dos Direitos das Pessoas com Deficiência da Câmara dos Deputados promove na segunda-feira (21) seminário sobre políticas públicas e o planejamento governamental voltados às pessoas com deficiência. O debate será realizado no plenário 13, às 10 horas, e atende a pedido da deputada Erika Kokay (PT-DF). Veja quem foi convidado A parlamentar destaca a importância de avaliar os resultados do Plano Nacional dos Direitos da Pessoa com Deficiência – Novo Viver sem Limite, instituído pelo gov"
+  },
+  {
+   "id": "n-fe25abdcfe",
+   "titulo": "Lei institucionaliza Força Nacional do SUS",
+   "url": "https://www.camara.leg.br/noticias/1331405-lei-institucionaliza-forca-nacional-do-sus",
+   "data": "2026-12-18T14:25+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "A norma detalha as atribuições da FN-SUS, amplia as possibilidades de composição das equipes e dá respaldo legal à estrutura"
+  },
+  {
+   "id": "n-f669b1d830",
+   "titulo": "CI aprova regras para reaproveitar plataformas de petróleo",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/18/ci-aprova-regras-para-reaproveitar-plataformas-de-petroleo",
+   "data": "2026-12-18T14:21:00+00:00",
+   "fonte": "senado",
+   "nos": [],
+   "pessoas": [
+    "davi-alcolumbre",
+    "rogerio-carvalho"
+   ],
+   "resumo": "A Comissão de Infraestrutura (CI) aprovou na quarta-feira (16) proposta do senador Davi Alcolumbre (União-AP), presidente do Senado, que obriga empresas de petróleo e gás natural a avaliar alternativas de reaproveitamento de plataformas e outras instalações no planejamento da desativação dessas estruturas. Uma plataforma que deixou de produzir petróleo, por exemplo, poderá ser transformada em subestação elétrica para parques eólicos em alto-mar, centro de pesquisa ou base para armazenamento de carbono no subsolo. O texto recebeu parecer favorável, com emendas, do senador Rogério Carvalho (PT-S"
+  },
+  {
+   "id": "n-2c792f1f00",
+   "titulo": "Áudio: Aprovado acompanhamento infantil até cinco anos para identificar autismo",
+   "url": "https://www12.senado.leg.br/noticias/audios/2026/12/aprovado-acompanhamento-infantil-ate-cinco-anos-para-identificar-autismo",
+   "data": "2026-12-18T14:15:00+00:00",
+   "fonte": "senado",
+   "nos": [],
+   "pessoas": [
+    "roberta-acioly"
+   ],
+   "resumo": "O Senado aprovou na quarta-feira (16) projeto que institui a vigilância contínua e sistemática do desenvolvimento infantil no Sistema Único de Saúde (SUS) para identificar precocemente o Transtorno do Espectro Autista (TEA) e outros transtornos do neurodesenvolvimento. De acordo com o PL 2.413/2026, a triagem será obrigatória até os cinco anos de vida da criança. A autora do texto, senadora Roberta Acioly (Republicanos-RR), relatou que sua motivação partiu de sua própria trajetória como mãe."
+  },
+  {
+   "id": "n-3b47c4f8bb",
+   "titulo": "Mais Médicos abre 800 vagas em 588 cidades; bolsa é R$ 14,1 mil",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mais-medicos-abre-800-vagas-em-588-cidades-bolsa-e-r-141-mil",
+   "data": "2026-12-18T13:58+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "O programa Mais Médicos, criado pelo governo para aumentar a presença de profissionais de medicina em áreas mais remotas e desassistidas do país, abriu seleção para 791 vagas em 588 municípios, de 26 estados. A bolsa formação recebida pelos médicos é R$ 14,1 mil bruta . A seleção é direcionada tanto para profissionais brasileiros quanto para estrangeiros. A inscrição começou na quinta-feira e segue até 26 de dezembro, por meio da Plataforma de Gerenciamento de Programas de Provimento (PGP) . Notícias relacionadas: SUS: Mais Médicos Especialistas supera meta e chega a 2.036 contratos. Mais Médi"
+  },
+  {
+   "id": "n-e7ed329244",
+   "titulo": "Lei cria Força Nacional do SUS e estabelece regras para atuação em emergências",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/18/lei-cria-forca-nacional-do-sus-e-estabelece-regras-para-atuacao-em-emergencias",
+   "data": "2026-12-18T13:49:00+00:00",
+   "fonte": "senado",
+   "nos": [],
+   "pessoas": [
+    "alexandre-rocha-santos-padilha"
+   ],
+   "resumo": "A Força Nacional do Sistema Único de Saúde (FN-SUS), responsável pelo atendimento a situações de emergência em saúde pública, como epidemias, desastres, acidentes com múltiplas vítimas e desassistência, passa a ter respaldo legal. O programa de cooperação busca apoiar estados e municípios quando suas capacidades de resposta forem insuficientes. A medida está prevista em lei publicada no Diário Oficial da União nesta sexta-feira (18). A Lei 15.589, de 2026, do deputado licenciado e atual ministro da Saúde, Alexandre Padilha (PT-SP), prevê uma equipe de resposta rápida, formada por profissionais"
+  },
+  {
+   "id": "n-5ad437f547",
+   "titulo": "PF prende Leonardo Valverde, apontado como elo entre Ibaneis e Vorcaro",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-pf-prende-empresario-ligado-ibaneis-e-vorcaro",
+   "data": "2026-12-18T13:41+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "stf",
+    "pf",
+    "tse"
+   ],
+   "pessoas": [],
+   "resumo": "A Polícia Federal (PF) prendeu, na noite de quinta-feira (17), em Brasília, o empresário Leonardo Valverde, apontado como elo entre Daniel Vorcaro, ex-dono do Banco Master, e Ibaneis Rocha, ex-governador do Distrito Federal. Valverde se entregou à PF por volta das 22h30, após retornar de uma viagem ao exterior. O mandado de prisão preventiva havia sido expedido pelo Supremo Tribunal Federal (STF) e ainda estava pendente de cumprimento. Notícias relacionadas: Fachin faz apelo para TSE definir situação de Dallagnol. Fux manda restabelecer validade de diplomação de Deltan Dallagnol. Dino pede exp"
+  },
+  {
+   "id": "n-9ac6f66697",
+   "titulo": "Contas externas têm déficit de US$ 4,4 bilhões em novembro",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/contas-externas-tem-deficit-de-us-44-bilhoes-em-novembro",
+   "data": "2026-12-18T13:27+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "As contas externas brasileiras registraram déficit de US$ 4,4 bilhões em novembro de 2026, acima dos US$ 3,4 bilhões observados no mesmo mês do ano passado. Os dados foram divulgados nesta sexta-feira (18) pelo Banco Central (BC). As exportações de bens cresceram 24,3% na comparação anual, alcançando US$ 35,2 bilhões. As importações avançaram 21,7%, para US$ 28,3 bilhões. Com isso, o superávit comercial chegou a US$ 6,9 bilhões, ante US$ 5 bilhões em novembro de 2025. Notícias relacionadas: Conselho do FGTS eleva limite e reduz juros do Minha Casa, Minha Vida. Empresas têm até esta sexta para "
+  },
+  {
+   "id": "n-6a63683c3f",
+   "titulo": "Mulheres de 15 a 49 anos avaliam saúde física e mental como muito boa",
+   "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/mulheres-de-15-49-anos-avaliam-saude-fisica-e-mental-como-muito-boa",
+   "data": "2026-12-18T13:03+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Em 2023, entre as 56,1 milhões de mulheres de 15 a 49 anos, 68,7% avaliaram seu estado de saúde física como muito bom ou bom; em relação à saúde mental, 64,8% classificaram seu estado de saúde da mesma forma. Do contingente de 66,8 milhões de homens de 15 a 59 anos, 75,3% avaliaram seu estado de saúde física como muito bom ou bom; enquanto 83,1% consideravam seu estado de saúde mental positivo. Notícias relacionadas: Prêmio Jovem Cientista: mulheres vencem nas três categorias. Censo: 54% dos alunos na pós-graduação são mulheres. Maioria das mulheres já sofreu assédio ou violência no trabalho. "
+  },
+  {
+   "id": "n-8f13b21c9b",
+   "titulo": "IBGE: 4 milhões de brasileiras sofreram violência sexual até os 9 anos",
+   "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/ibge-4-milhoes-de-brasileiras-sofreram-violencia-sexual-ate-os-9-anos",
+   "data": "2026-12-18T13:01+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "ibge"
+   ],
+   "pessoas": [],
+   "resumo": "No Brasil, 4 milhões de mulheres com idade entre 15 e 49 anos sofreram a primeira violência sexual até os 9 anos de idade e outras 2,7 milhões tinham entre 10 e 13 anos. Na mesma faixa etária, mais de 2 milhões de mulheres vivenciaram a primeira agressão sexual entre 14 e 18 anos. Notícias relacionadas: Maioria das mulheres já sofreu assédio ou violência no trabalho. Violência sexual na primeira infância cresce 4 vezes entre 2014 e 2024. Entre as 55,8 milhões de mulheres de 15 a 49 anos de idade, 10,7 milhões (19,2%) sofreram violência sexual alguma vez na vida. No grupo que abrange as mulhere"
+  },
+  {
+   "id": "n-9925c1da37",
+   "titulo": "Comissão debate aplicação da Convenção de Haia em casos de violência doméstica",
+   "url": "https://www.camara.leg.br/noticias/1331368-comissao-debate-aplicacao-da-convencao-de-haia-em-casos-de-violencia-domestica",
+   "data": "2026-12-18T13:00+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Convenção foi criada para combater sequestro internacional de crianças"
+  },
+  {
+   "id": "n-ded2fa56d0",
+   "titulo": "Satélites indicam mais duas manchas de óleo no litoral do Nordeste",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/satelites-indicam-mais-duas-manchas-de-oleo-no-litoral-do-nordeste",
+   "data": "2026-12-18T12:51+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "ibama",
+    "mma"
+   ],
+   "pessoas": [],
+   "resumo": "Duas manchas de óleo foram avistadas no mar próximo ao litoral sul da Paraíba por satélites utilizados pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama) para monitorar um possível derramamento da substância por embarcação. Os primeiros indícios de poluição foram avistados por banhistas em diferentes praias do estado. Nota divulgada pelo Ministério do Meio Ambiente e Mudança do Clima (MMA), na noite dessa quinta-feira (17), confirmou o aparecimento de manchas de óleo em praias de três estados do Nordeste: Pernambuco, Paraíba e Rio Grande do Norte. Notícias re"
+  },
+  {
+   "id": "n-c7ad1e2080",
+   "titulo": "Fachin faz apelo para TSE definir situação de Dallagnol",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-faz-apelo-para-tse-definir-situacao-de-dallagnol",
+   "data": "2026-12-18T12:43+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "tse",
+    "stf"
+   ],
+   "pessoas": [
+    "edson-fachin"
+   ],
+   "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, fez um apelo para que o Tribunal Superior Eleitoral (TSE) convoque uma sessão plenária virtual de urgência para julgar, “no mais breve espaço de tempo possível”, a regularidade da candidatura do ex-procurador Deltan Dallagnol ao Senado pelo Paraná. Fachin também pediu aos demais ministros do STF que não tomem novas decisões relacionadas ao caso, após os ministros Flávio Dino e Luiz Fux protagonizarem, nos últimos dias, uma troca de liminares (decisões provisórias) contraditórias. Notícias relacionadas: Fux manda restabelece"
+  },
+  {
+   "id": "n-9d31fc454e",
+   "titulo": "Comissão de Constituição e Justiça aprova mudanças em regras sobre testemunhas, interdição e cobrança de dívidas",
+   "url": "https://www.camara.leg.br/noticias/1331375-comissao-de-constituicao-e-justica-aprova-mudancas-em-regras-sobre-testemunhas-interdicao-e-cobranca-de-dividas",
+   "data": "2026-12-18T12:32+00:00",
+   "fonte": "camara",
+   "nos": [
+    "senado"
+   ],
+   "pessoas": [],
+   "resumo": "Projeto de lei ainda será analisada pelo Senado Federal"
+  },
+  {
+   "id": "n-ab9298e030",
+   "titulo": "Vídeo: Ao vivo: CDH debate regras da Anvisa para emagrecedores manipulados – 18/12/26",
+   "url": "https://www12.senado.leg.br/noticias/videos/2026/12/ao-vivo-cdh-debate-regras-da-anvisa-para-emagrecedores-manipulados-2013-18-12-26",
+   "data": "2026-12-18T12:24:00+00:00",
+   "fonte": "senado",
+   "nos": [
+    "anvisa"
+   ],
+   "pessoas": [],
+   "resumo": ""
+  },
+  {
+   "id": "n-32239fdd74",
+   "titulo": "Projeto prevê teleperícia médica permanente do INSS em todo o País",
+   "url": "https://www.camara.leg.br/noticias/1309872-projeto-preve-telepericia-medica-permanente-do-inss-em-todo-o-pais",
+   "data": "2026-12-18T12:19+00:00",
+   "fonte": "camara",
+   "nos": [
+    "inss"
+   ],
+   "pessoas": [],
+   "resumo": "Proposta quer utilizar o atendimento remoto para reduzir a espera e os custos de deslocamento da população"
+  },
+  {
+   "id": "n-e1dd983de7",
+   "titulo": "Vídeo: Reajustes de servidores e primeiro emprego marcam sessão do Congresso",
+   "url": "https://www12.senado.leg.br/noticias/videos/2026/12/congresso-derruba-vetos-sobre-reajuste-de-servidores-e-lei-do-primeiro-emprego",
+   "data": "2026-12-18T12:06:00+00:00",
+   "fonte": "senado",
+   "nos": [
+    "tcu",
+    "mpu",
+    "congresso"
+   ],
+   "pessoas": [],
+   "resumo": "Nesta quinta (17), o Congresso Nacional derrubou onze vetos integrais e seis parciais, entre eles os que tratam de reajuste de servidores do Judiciário federal, do Ministério Público da União, do Tribunal de Contas da União e do Senado. Foi também derrubado o veto à Lei do Primeiro Emprego, que prevê incentivos para a contratação de jovens de 18 a 29 anos sem experiência formal em troca da redução de encargos trabalhistas. Durante a sessão, os congressistas aprovaram a liberação de créditos para para quatro ministérios, para o poder Judiciário e para investimentos da União. Aprovaram ainda a c"
+  },
+  {
+   "id": "n-41526f7dc0",
+   "titulo": "Vídeo: Alunos e professores que participaram da Oficina Legislativa são premiados",
+   "url": "https://www12.senado.leg.br/noticias/videos/2026/12/alunos-e-professores-que-participaram-da-oficina-legislativa-sao-premiados",
+   "data": "2026-12-18T11:53:00+00:00",
+   "fonte": "senado",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "O Senado premiou na quinta-feira (17) professores e estudantes do Distrito Federal que venceram a Oficina Legislativa, uma iniciativa do programa E-Cidadania. Os participantes tiveram uma experiência prática sobre o funcionamento do Poder Legislativo, com destaque para a elaboração de leis."
+  },
+  {
+   "id": "n-dcd6ea61ac",
+   "titulo": "Procon-RJ encontra irregularidades na venda de bacalhau",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/procon-rj-encontra-irregularidades-na-venda-de-bacalhau",
+   "data": "2026-12-18T11:48+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Várias irregularidades na venda de bacalhau e de outros produtos comercializados com prazo de validade vencido foram encontradas pelo Programa de Proteção e Defesa do Consumidor (Procon-RJ) nessa quinta-feira (17), durante operação de fiscalização no Mercado Municipal (Cadeg), em Benfica, na zona norte da cidade. O Cadeg é conhecido pela venda de produtos de Natal e os restaurantes que fazem pratos varados de bacalhau. Dos 12 estabelecimentos fiscalizados, sete foram autuados. Em metade dos estabelecimentos vistoriados, os agentes identificaram a venda de outras espécies de pescado anunciadas "
+  },
+  {
+   "id": "n-4f12260bb0",
+   "titulo": "Série 'Orçamento Fácil' retorna com vídeo que explica créditos adicionais",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/18/serie-orcamento-facil-retorna-com-video-que-explica-creditos-adicionais",
+   "data": "2026-12-18T11:35:00+00:00",
+   "fonte": "senado",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "A Agência Senado publica nesta sexta-feira (18) um novo vídeo da série Orçamento Fácil, que explica conceitos do Orçamento federal. A nova edição fala sobre os créditos adicionais, que permitem ao Executivo manobrar o Orçamento na direção das necessidades que surgem de última hora. Os créditos adicionais se dividem em três tipos: Suplementar: reforça uma despesa que já estava prevista na Lei Orçamentária Anual (LOA). Depende de autorização prévia em lei; Especial: inclui na Lei Orçamentária Anual (LOA) uma nova despesa, que não estava prevista originalmente. Depende da aprovação do Congresso N"
+  },
+  {
+   "id": "n-1ada5f2245",
+   "titulo": "Vídeo: Orçamento de 2027: confira os principais pontos",
+   "url": "https://www12.senado.leg.br/noticias/videos/2026/12/orcamento-de-2027-confira-os-principais-pontos",
+   "data": "2026-12-18T11:33:00+00:00",
+   "fonte": "senado",
+   "nos": [
+    "congresso"
+   ],
+   "pessoas": [],
+   "resumo": "O Congresso Nacional aprovou, na Nesta quinta (17), na quinta-feira (17), o Orçamento para 2027. Entre os destaques do PLN 24/2026, está o valor de R$ 2,2 trilhões para o refinanciamento da dívida pública. Para emendas parlamentares, serão destinados R$ 69 bilhões. Já para a saúde serão cerca de R$ 283 bilhões."
+  },
+  {
+   "id": "n-eb3c27fa60",
+   "titulo": "Pai e dois filhos morrem em desabamento de casa em São Paulo",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/pai-e-dois-filhos-morrem-em-desabamento-de-casa-em-sao-paulo",
+   "data": "2026-12-18T11:20+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "O desabamento de uma casa na madrugada desta sexta-feira (18), na zona leste de São Paulo, matou um homem – policial militar – de 45 anos e seus dois filhos, de 3 e 5 anos. Mais duas pessoas que também moravam na residência – uma mulher de 39 anos e um adolescente de 15 – sobreviveram. Eles estão estáveis e tiveram ferimentos leves. Notícias relacionadas: Casa desaba em Barra do Piraí, no Rio, e deixa uma pessoa morta. São Paulo tem mais de 2,1 mil pessoas desalojadas pelas chuvas. Ambos foram retirados conscientes dos escombros e encaminhados ao pronto socorro do Hospital Santa Marcelina, no "
+  },
+  {
+   "id": "n-63533facfb",
+   "titulo": "Crea-RJ fiscaliza preparativos do réveillon na Praia de Copacabana",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/crea-rj-fiscaliza-preparativos-do-reveillon-na-praia-de-copacabana",
+   "data": "2026-12-18T10:28+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "O Conselho Regional de Engenharia e Agronomia do Rio de Janeiro (Crea-RJ) fiscaliza a montagem da estrutura para o réveillon de 2027 na Praia de Copacabana. A ação tem caráter preventivo e de orientação, com a finalidade de identificar as atividades em execução, checar as empresas contratadas e verificar a regularidade das atribuições técnicas por meio da exigência da Anotação de Responsabilidade Técnica (ART) e da certidão de registro. Na área do evento, a fiscalização acompanha múltiplas modalidades da engenharia — como tratamento de água e esgoto, engenharia elétrica, civil, mecânica, sonor"
+  },
+  {
+   "id": "n-feafd87c69",
+   "titulo": "Empresas têm até esta sexta para pagar segunda parcela do 13º",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/empresas-tem-ate-esta-sexta-para-pagar-segunda-parcela-do-13o",
+   "data": "2026-12-18T10:02+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Empresas e órgãos públicos têm até esta sexta-feira (18) para pagar a segunda parcela do décimo terceiro salário de 2026 a 99,7 milhões de trabalhadores com direito ao benefício. A gratificação natalina pode ser antecipada, mas não deve ultrapassar o prazo previsto na legislação. Pela legislação, a segunda parcela do décimo terceiro deve ser depositada até 20 de dezembro, com todos os descontos de contribuição previdenciária e de Imposto de Renda. Neste ano, porém, o prazo final cai no domingo. Por isso, o pagamento deve ser antecipado para esta sexta, último dia útil anterior. Notícias relaci"
+  },
+  {
+   "id": "n-d228d74f88",
+   "titulo": "LDO é aprovada com meta de superávit de R$ 73,2 bilhões",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/ldo-e-aprovada-com-meta-de-superavit-de-r-73-2-bilhoes",
+   "data": "2026-12-18T02:55:00+00:00",
+   "fonte": "senado",
+   "nos": [
+    "congresso"
+   ],
+   "pessoas": [
+    "carlos-gomes"
+   ],
+   "resumo": "O Congresso Nacional aprovou na noite desta quinta-feira (17) o projeto da Lei de Diretrizes Orçamentárias para 2027 (LDO – PLN 2/2026), com previsão de despesas de R$ 7,5 trilhões para o ano de 2027. O governo federal terá como meta um superávit primário de R$ 73,2 bilhões em 2027, o equivalente a 0,5% do produto interno bruto (PIB). Relatado pelo senador Eduardo Gomes (PL-TO), o projeto foi aprovado na Comissão Mista de Orçamento (CMO) no dia 9 de dezembro e recebeu novas alterações no Plenário nesta quinta. O texto segue agora para sanção presidencial. A aprovação da LDO foi seguida da vota"
+  },
+  {
+   "id": "n-fb74ba3af9",
+   "titulo": "Congresso Nacional aprova Orçamento 2027",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-nacional-aprova-orcamento-2027",
+   "data": "2026-12-18T02:39:00+00:00",
+   "fonte": "senado",
+   "nos": [
+    "congresso"
+   ],
+   "pessoas": [
+    "bruno-moretti",
+    "eduardo-braga"
+   ],
+   "resumo": "O Congresso Nacional aprovou o projeto da Lei Orçamentária Anual, a LOA 2027, com despesas de R$ 7,5 trilhões e previsão de que as receitas superem as despesas em R$ 108,5 bilhões (bem acima da meta fiscal de R$ 73,2 bilhões positivos). O texto que segue para sanção da Presidência da República é o substitutivo apresentado pelo relator do projeto (PLN 24/2026), o senador Eduardo Braga (MDB-AM). Ele declarou que entregou um Orçamento equilibrado e responsável, e que trabalhou em sintonia com o Ministério do Planejamento. — Naquela reunião [com o ministro Bruno Moretti] nós estabelecemos os princ"
+  },
+  {
+   "id": "n-2387bda72e",
+   "titulo": "Congresso aprova os projetos da LDO e do Orçamento de 2027",
+   "url": "https://www.camara.leg.br/noticias/1331308-congresso-aprova-os-projetos-da-ldo-e-do-orcamento-de-2027",
+   "data": "2026-12-18T02:18+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Textos seguirão para sanção presidencial"
+  },
+  {
+   "id": "n-1be4942bed",
+   "titulo": "Áudio: Derrubado veto ao Programa Contrato de Primeiro Emprego",
+   "url": "https://www12.senado.leg.br/noticias/audios/2026/12/derrubado-veto-ao-programa-contrato-de-primeiro-emprego",
+   "data": "2026-12-18T02:12:00+00:00",
+   "fonte": "senado",
+   "nos": [
+    "congresso"
+   ],
+   "pessoas": [
+    "luiz-inacio-lula-da-silva"
+   ],
+   "resumo": "O Congresso Nacional analisou, nesta quinta-feira (17), uma pauta com quase 40 vetos presidenciais. Por acordo entre governo e oposição, foram derrubados seis vetos totais e vários vetos parciais do presidente Lula. Entre os projetos que vão virar lei, estão o PL 5.228/2019, que cria o Programa Contrato de Primeiro Emprego, com redução de encargos para a contratação de jovens sem experiência profissional, e o PL 1.469/2020, que fixa em 35 anos a idade máxima para ingresso nas polícias militares e nos corpos de bombeiros. Para carreiras com especialização, o limite será de 40 anos. Os dispositi"
+  },
+  {
+   "id": "n-8d45ad5043",
+   "titulo": "Congresso torna permanente comissão de combate à violência contra a mulher",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-torna-permanente-comissao-de-combate-a-violencia-contra-a-mulher",
+   "data": "2026-12-18T02:08:00+00:00",
+   "fonte": "senado",
+   "nos": [
+    "congresso"
+   ],
+   "pessoas": [],
+   "resumo": "O Congresso Nacional aprovou nesta quinta-feira (17) a continuidade dos trabalhos da Comissão Permanente Mista de Combate à Violência contra a Mulher (CMCVM), que encerrarias suas atividades em janeiro de 2027. O projeto de resolução do Congresso Nacional que garante essa continuidade (PRN 1/2026) segue para promulgação. Apesar de ter sido instituída como comissão permanente, a Resolução do Congresso Nacional 1/2014 estabeleceu que suas atividades seriam realizadas ao longo de três legislaturas consecutivas. Com a aprovação do PRN 1/2026, fica garantido o funcionamento contínuo do colegiado, s"
+  },
+  {
+   "id": "n-0dcf54070e",
+   "titulo": "Congresso terá comissão sobre segurança cibernética e inteligência artificial",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-tera-comissao-sobre-seguranca-cibernetica-e-inteligencia-artificial",
+   "data": "2026-12-18T02:05:00+00:00",
+   "fonte": "senado",
+   "nos": [
+    "congresso"
+   ],
+   "pessoas": [
+    "carlos-gomes",
+    "laercio-oliveira"
+   ],
+   "resumo": "O Congresso Nacional aprovou nesta quinta-feira (17) a criação da Comissão Mista Permanente para Proteção de Dados, Inteligência Artificial e Segurança Cibernética (CMCIBER). A nova comissão deve ser responsável por elaborar e analisar propostas, fiscalizar políticas públicas e acompanhar os avanços tecnológicos nessas áreas. O texto segue para promulgação. O projeto de resolução do Congresso (PRN 1/2024) foi proposto pelo senador Eduardo Gomes (PL-TO) e outros parlamentares. A matéria recebeu parecer favorável do senador Laércio Oliveira (PP-SE) na forma de um texto alternativo. Para o relato"
+  },
+  {
+   "id": "n-eb0811b270",
+   "titulo": "Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes",
+   "data": "2026-12-18T01:41+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "congresso"
+   ],
+   "pessoas": [],
+   "resumo": "O Congresso Nacional aprovou na noite desta quinta-feira (17), em sessão conjunta, o Projeto de Lei Orçamentária Anual (PLOA) de 2027 (PLN 24/26). A proposta será encaminhada à sanção presidencial. O texto prevê despesas de R$ 7,5 trilhões e fixa o salário mínimo no valor atualizado de R$ 1.743. Notícias relacionadas: Ajuste fiscal eleva previsão de receitas no Orçamento em R$ 15,1 bi . CMO aprova Orçamento de 2027; texto será votado ainda hoje no plenário. O orçamento do próximo ano destina R$ 57,4 bilhões para emendas parlamentares. A proposta já leva em conta as medidas de ajuste fiscal, ap"
+  },
+  {
+   "id": "n-d2090a80ff",
+   "titulo": "Congresso rejeita vetos a 18 projetos, que serão convertidos em norma legal",
+   "url": "https://www.camara.leg.br/noticias/1331009-congresso-rejeita-vetos-a-18-projetos-que-serao-convertidos-em-norma-legal",
+   "data": "2026-12-18T00:54+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Vai se tornar lei, por exemplo, o projeto que diminui o recolhimento do FGTS e da Previdência por quem contratar jovens em primeiro emprego"
+  },
+  {
+   "id": "n-5f5caff88b",
+   "titulo": "Fux manda restabelecer validade de diplomação de Deltan Dallagnol",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-manda-restabelecer-validade-de-diplomacao-de-deltan-dallagnol",
+   "data": "2026-12-18T00:34+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "stf",
+    "tse"
+   ],
+   "pessoas": [],
+   "resumo": "O ministro do Supremo Tribunal Federal (STF) Luiz Fux determinou que o Tribunal Regional Eleitoral (TRE) do Paraná restabeleça a validade da diplomação do senador eleito do Paraná Deltan Dallagnol. Na decisão, Fux afirma que a decisão do também ministro Flávio Dino suspendendo a diplomação não tem validade porque contraria uma medida cautelar anterior e viola o princípio de juíz natural. Notícias relacionadas: TSE suspende diplomação de Deltan Dallagnol . Dino pede explicações ao TRE do Paraná sobre diplomação de Dallagnol. Diante disso, Luiz Fux determina que o TRE-PR revalide a diplomação de"
+  },
+  {
+   "id": "n-4d9d79b09f",
+   "titulo": "Mortes de bebês por vírus sincicial cai 38% entre 2025 e 2026",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mortes-de-bebes-por-virus-sincicial-cai-38-entre-2025-e-2026",
+   "data": "2026-12-18T00:15+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "ms"
+   ],
+   "pessoas": [],
+   "resumo": "As mortes de bebês menores de seis meses associadas ao vírus sincicial respiratório (VSR) caiu 38,6% entre 2025 e 2026. De acordo com o Ministério da Saúde, até a semana epidemiológica 47 de 2026, o país registrou 113 mortes de bebês pelo vírus no Sistema Único de Saúde (SUS). Em 2025, no mesmo período, o número de óbitos chegou a 184. Os casos graves da doença também caíram de 21.068 em 2025 para 11.766 em 2026. Uma redução de 44,2%. Notícias relacionadas: Campanha alerta sobre imunização contra vírus que causa bronquiolite. Brasil vacina mais de 1 milhão de gestantes contra VSR em bebês. A r"
+  },
+  {
+   "id": "n-c0fe85c883",
+   "titulo": "Câmara pode votar na segunda-feira projeto que regulamenta a inteligência artificial",
+   "url": "https://www.camara.leg.br/noticias/1331185-camara-pode-votar-na-segunda-feira-projeto-que-regulamenta-a-inteligencia-artificial",
+   "data": "2026-12-18T00:15+00:00",
+   "fonte": "camara",
+   "nos": [
+    "congresso"
+   ],
+   "pessoas": [
+    "davi-alcolumbre"
+   ],
+   "resumo": "Vinicius Loures/Câmara dos Deputados Parlamentares na sessão conjunta do Congresso Nacional nesta quinta-feira (17) A votação do marco legal da inteligência artificial ( Projeto de Lei 2338/23 ) na Câmara dos Deputados deve ficar para a próxima segunda-feira (21), de acordo com o presidente da Mesa do Congresso Nacional, senador Davi Alcolumbre. O texto estava na pauta da Câmara nesta quinta-feira (17). Porém, Alcolumbre sugeriu adiar para sexta-feira (18) as votações tanto da Câmara como do Senado por causa do prolongamento da sessão do Congresso que analisou vetos e projetos orçamentários. D"
+  },
+  {
+   "id": "n-940f5a05da",
+   "titulo": "Congresso derruba 18 vetos e restabelece reajustes de servidores",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-derruba-18-vetos-e-restabelece-reajustes-de-servidores",
+   "data": "2026-12-17T23:31+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "tcu",
+    "mpu",
+    "congresso"
+   ],
+   "pessoas": [],
+   "resumo": "A sessão do Congresso Nacional desta quinta-feira (17) manteve 23 e derrubou 18 vetos presidenciais, dos quais seis foram integrais. Os textos restabelecidos seguem para promulgação. Os parlamentares devem votar ainda hoje o Orçamento de 2027, aprovado mais cedo na Comissão Mista de Orçamento . Notícias relacionadas: CMO aprova Orçamento de 2027; texto será votado ainda hoje no plenário. O Congresso Nacional derrubou quatro vetos presidenciais a reajustes salariais e benefícios de servidores do Judiciário, do Ministério Público da União, do Senado e do Tribunal de Contas da União (TCU). Com a "
+  },
+  {
+   "id": "n-f5b3b46592",
+   "titulo": "Finep premia pesquisadores das empresas e da academia",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/finep-premia-pesquisadores-das-empresas-e-da-academia",
+   "data": "2026-12-17T23:26+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "finep"
+   ],
+   "pessoas": [],
+   "resumo": "Um sistema portátil de monitoramento antidrones que utiliza inteligência artificial para detectar e classificar ameaças aéreas, criado pela Embraer, foi uma das 10 iniciativas vitoriosas no Prêmio Finep de Inovação. O reconhecimento foi anunciado nesta quinta (17), em cerimônia em Brasília. Ao celebrar o reconhecimento, o diretor de Desenvolvimento Tecnológico da Embraer, Maurílio Albanese Novaes Júnior, disse que o resultado é fruto direto da parceria com o fomento público. No caso da Embraer, na categoria “Tecnologias de Interesse para Soberania e Defesa Nacional’ . Maurílio Albanese destaca"
+  },
+  {
+   "id": "n-1f7b894cc0",
+   "titulo": "Dino pede explicações ao TRE do Paraná sobre diplomação de Dallagnol",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-explicacoes-ao-tre-do-parana-sobre-diplomacao-de-dallagnol",
+   "data": "2026-12-17T22:59+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "stf",
+    "tse"
+   ],
+   "pessoas": [],
+   "resumo": "O ministro do Supremo Tribunal Federal Flávio Dino deu um prazo de 24 horas para que o Tribunal Regional Eleitoral (TRE) do Paraná explique porque diplomou o ex-procurador e senador eleito do estado Deltan Dallagnol. No documento, o ministro afirmou que o TRE-PR foi informado nesta quinta-feira, antes da diplomação, sobre a decisão da Primeira Turma do Supremo que, por unanimidade, confirmou a decisão do próprio Flávio Dino suspendendo a diplomação do senador eleito. Notícias relacionadas: TSE suspende diplomação de Deltan Dallagnol . Gilmar pede sessão urgente para limitar decisões individuai"
+  },
+  {
+   "id": "n-9a5bd7dd3e",
+   "titulo": "Lula destaca papel das Forças Armadas na defesa da democracia",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-destaca-papel-das-forcas-armadas-na-defesa-da-democracia",
+   "data": "2026-12-17T22:53+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [
+    "luiz-inacio-lula-da-silva",
+    "marcio-fernando-elias-rosa"
+   ],
+   "resumo": "O presidente da República Luiz Inácio Lula da Silva participou nesta quinta-feira (17) da cerimônia de apresentação, em Brasília, dos novos oficiais generais das Forças Armadas do Brasil. Em seu discurso, Lula disse que as Forças Armadas são indispensáveis para a defesa do país e destacou o papel de preservação da soberania nacional, da paz e da democracia. Notícias relacionadas: Governo anuncia Márcio Fernando Elias Rosa para ministro da Defesa. “As Forças Armadas cumprem papel fundamental na manutenção da soberania, na defesa territorial e sobretudo na afirmação de que somos uma nação voltad"
+  },
+  {
+   "id": "n-0cb1dc353e",
+   "titulo": "Operação da PF e do MPRJ mira núcleo financeiro de milícia no Rio",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/operacao-da-pf-e-do-mprj-mira-nucleo-financeiro-de-milicia-no-rio",
+   "data": "2026-12-17T22:21+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "pf",
+    "stm"
+   ],
+   "pessoas": [],
+   "resumo": "A Polícia Federal e o Ministério Público do Rio de Janeiro (MPRJ) deflagraram nesta quinta-feira (17) a Operação Casta, para desarticular o núcleo financeiro de uma milícia que atua na zona oeste do Rio de Janeiro. O Grupo de Atuação Especializada de Combate ao Crime Organizado do Ministério Público do Estado do Rio de Janeiro (Gaeco) denunciou nove integrantes da milícia Tropa do Mais pelos crimes de lavagem de dinheiro e favorecimento ao domínio social estruturado. Notícias relacionadas: STM mantém penas de militares por furto de armas do Exército em SP. Moraes inicia revisão de penas de con"
+  },
+  {
+   "id": "n-5024def99e",
+   "titulo": "Mpox: entenda sintomas, transmissão, vacinação e tratamento",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mpox-entenda-sintomas-transmissao-vacinacao-e-tratamento",
+   "data": "2026-12-17T22:11+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "ms"
+   ],
+   "pessoas": [],
+   "resumo": "O aumento do número de casos de mpox no Brasil em 2026 despertou alerta. Apesar de estar sob controle, a doença vitimou cinco pessoas no Rio de Janeiro e em São Paulo e obrigou autoridades a reforçarem ações de vigilância. De acordo com o Ministério da Saúde, são 3 mil casos confirmados neste ano, além das cinco mortes. O número ainda é bem menor do que o registrado em 2022, quando o país teve um pico de contaminação, com 10,6 mil casos e 14 óbitos. Este ano, as unidades da Federação com mais diagnósticos confirmados são São Paulo (972), Rio de Janeiro (865), Ceará (428), Minas Gerais (133) e "
+  },
+  {
+   "id": "n-deb3207c7f",
+   "titulo": "TSE suspende diplomação de Deltan Dallagnol",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tse-suspende-diplomacao-de-deltan-dallagnol",
+   "data": "2026-12-17T21:54+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "tse"
+   ],
+   "pessoas": [],
+   "resumo": "O ministro Floriano de Azevedo Marques, do Tribunal Superior Eleitoral (TSE), tornou sem efeito a diplomação do ex-procurador e senador eleito pelo Paraná Deltan Dallagnol (Novo) e dos suplentes Wilson Picler (PL) e Markenson Marques dos Santos (Novo). O ministro atendeu a um pedido das coligações Paraná Para Todos e Federação Brasil da Esperança. Dallagnol foi diplomado nesta quinta-feira (17) pelo Tribunal Regional Eleitoral (TRE) do Paraná. No mesmo dia, porém, o TSE já havia formado maioria para negar o registro de candidatura do ex-procurador. O julgamento, no entanto, foi adiado após um "
+  },
+  {
+   "id": "n-e6754e6070",
+   "titulo": "Estudantes da Uerj denunciam racismo em grupo de WhatsApp",
+   "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/estudantes-da-uerj-denunciam-racismo-em-grupo-de-whatsapp",
+   "data": "2026-12-17T21:19+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "A Universidade do Estado do Rio de Janeiro (Uerj) abriu um processo de apuração sobre comentários racistas publicados em um grupo de WhatsApp criado para acolher calouros da Faculdade de Direito. Em nota divulgada nesta quinta-feira (17), a universidade afirmou que \"o teor das colocações dos estudantes é absolutamente inaceitável\" . As mensagens foram enviadas há cerca de seis meses, mas vieram a público recentemente após terem sido denunciadas por universitários. Notícias relacionadas: Câmara aprova protocolo nacional para combater racismo nas escolas. Presença de negros na pós-graduação cheg"
+  },
+  {
+   "id": "n-239f23a9e1",
+   "titulo": "Gilmar pede sessão urgente para limitar decisões individuais no STF",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/gilmar-pede-sess%C3%A3o-urgente-para-limitar-decisoes-individuais-no-stf",
+   "data": "2026-12-17T21:16+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "stf"
+   ],
+   "pessoas": [
+    "edson-fachin"
+   ],
+   "resumo": "O ministro do Supremo Tribunal Federal (STF) Gilmar Mendes apresentou nesta quinta-feira (17) uma questão de ordem para definir os limites de atuação dos ministros da Corte. O objetivo é evitar que os magistrados suspendam ou modifiquem, individualmente, decisões de outros ministros. Em seu pedido, Gilmar Mendes solicita ao presidente do STF, Edson Fachin, que convoque uma sessão extraordinária do plenário com urgência para analisar a proposta. Notícias relacionadas: Fux manda TRE do Paraná diplomar Deltan Dallagnol como senador . Dino suspende diplomação de Deltan Dallagnol como senador pelo "
+  },
+  {
+   "id": "n-e3f1650350",
+   "titulo": "Conselho do FGTS eleva limite e reduz juros do Minha Casa, Minha Vida",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/conselho-do-fgts-eleva-limite-e-reduz-juros-do-minha-casa-minha-vida",
+   "data": "2026-12-17T21:11+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "mte"
+   ],
+   "pessoas": [],
+   "resumo": "O Conselho Curador do Fundo de Garantia por Tempo de Serviço (FGTS) aprovou nesta quinta-feira (17) o aumento dos limites de financiamento imobiliário do Minha Casa, Minha Vida para as Faixas 1 e 2, de acordo com o porte e a classificação dos municípios. A decisão foi tomada em reunião extraordinária. O conselho também reduziu os juros para a Faixa 3 e para a modalidade Classe Média. Notícias relacionadas: Brasil criou 5,6 milhões de empregos com carteira desde 2023, diz MTE. Escala 5x2: veja o que muda a partir desta quarta-feira. Minha Casa, Minha Vida soma 2,9 milhões de moradias contratada"
+  },
+  {
+   "id": "n-7e877fed73",
+   "titulo": "Comissão aprova projeto de lei que estabelece controle na venda de ácidos no país",
+   "url": "https://www.camara.leg.br/noticias/1331034-comissao-aprova-projeto-de-lei-que-estabelece-controle-na-venda-de-acidos-no-pais",
+   "data": "2026-12-17T20:44+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Proposta poderá seguir para o Senado, a menos que haja recurso para que seja votado também pelo Plenário da Câmara"
+  },
+  {
+   "id": "n-eee3f62b66",
+   "titulo": "Inframerica mantém Aeroporto de Brasília em leilão sem concorrentes",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inframerica-mantem-aeroporto-de-brasilia-em-leilao-sem-concorrentes",
+   "data": "2026-12-17T20:00+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Sem concorrentes, a Inframerica foi a empresa vencedora do leilão de repactuação do contrato de concessão do Aeroporto Internacional de Brasília. A seleção foi realizada na tarde desta quinta-feira (17), na sede da B3, no centro da capital paulista. A Inframerica já opera o Aeroporto Internacional de Brasília desde 2012, quando o terminal foi concedido à iniciativa privada. A empresa foi a única a disputar o certame e ofereceu uma alíquota de contribuição variável de 30,07% . Notícias relacionadas: População pode opinar sobre plano de aeroportos para próximos 30 anos. Guia orienta passageiros "
+  },
+  {
+   "id": "n-44c0ac15ed",
+   "titulo": "BRB continuará público após acordo para enfrentar crise, diz Celina",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brb-continuara-publico-apos-acordo-para-enfrentar-crise-diz-celina",
+   "data": "2026-12-17T19:48+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "stf"
+   ],
+   "pessoas": [],
+   "resumo": "O Banco de Brasília (BRB) continuará sob controle público e não será privatizado, segundo a governadora do Distrito Federal, Celina Leão. O anúncio foi feito nesta quinta-feira (17), após uma rodada de negociações com o governo federal para construir uma solução para a crise financeira da instituição, agravada pelas operações envolvendo o Banco Master . O acordo, que prevê a reorganização de parte dos ativos e passivos do banco, será submetido à análise do ministro Luiz Fux, do Supremo Tribunal Federal (STF). Notícias relacionadas: Fazenda defende limitar verbas indenizatórias a 20% acima do t"
+  },
+  {
+   "id": "n-5d0b4aefb7",
+   "titulo": "Congresso inicia sessão para votar vetos e leis orçamentárias; acompanhe",
+   "url": "https://www.camara.leg.br/noticias/1331001-congresso-inicia-sessao-para-votar-vetos-e-leis-orcamentarias-acompanhe",
+   "data": "2026-12-17T19:47+00:00",
+   "fonte": "camara",
+   "nos": [
+    "congresso"
+   ],
+   "pessoas": [],
+   "resumo": "Kayo Magalhães / Câmara dos Deputados Sessão conjunta do Congresso Nacional O Congresso Nacional iniciou sessão conjunta para a votação de vetos presidenciais, leis de abertura de créditos orçamentários, a Lei de Diretrizes Orçamentárias (LDO) e a lei orçamentária. Assista à sessão ao vivo Mais informações a seguir"
+  },
+  {
+   "id": "n-0cf00b8b30",
+   "titulo": "Comissão externa aprova relatório com propostas de combate à pirataria e ao crime organizado",
+   "url": "https://www.camara.leg.br/noticias/1331151-comissao-externa-aprova-relatorio-com-propostas-de-combate-a-pirataria-e-ao-crime-organizado",
+   "data": "2026-12-17T19:46+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [
+    "julio-lopes"
+   ],
+   "resumo": "Documento do relator Julio Lopes sugere criação de agência antimáfia e pacote com sete projetos para asfixiar financeiramente o crime organizado"
+  },
+  {
+   "id": "n-b94562afff",
+   "titulo": "Comissão aprova projeto que cria Marco da Economia Digital no Brasil",
+   "url": "https://www.camara.leg.br/noticias/1330924-comissao-aprova-projeto-que-cria-marco-da-economia-digital-no-brasil",
+   "data": "2026-12-17T19:39+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Proposta segue em análise na Câmara"
+  },
+  {
+   "id": "n-a5a0b0b5df",
+   "titulo": "Saúde distribuirá 25 mil doses da vacina contra mpox a partir de sexta",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-distribuira-25-mil-doses-da-vacina-contra-mpox-partir-de-sexta",
+   "data": "2026-12-17T19:30+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "ms"
+   ],
+   "pessoas": [],
+   "resumo": "O Ministério da Saúde vai distribuir mais 25 mil doses da vacina contra a mpox. Em um primeiro momento, serão encaminhadas 13.120 doses para 18 estados, a partir desta sexta-feira (18). As doses serão distribuídas de acordo com o número de casos confirmados em cada unidade da Federação. São Paulo e Rio de Janeiro vão receber 3 mil doses cada, e o Ceará, 1,5 mil . Os três estados concentram 73,75% dos diagnósticos no país em 2026. Notícias relacionadas: São Paulo confirma segunda morte por mpox em 2026. Brasil chega a quase 3 mil casos de mpox em 2026. Ministério da Saúde recebe 25 mil doses de"
+  },
+  {
+   "id": "n-127b958207",
+   "titulo": "Nova maquete do Congresso substitui a que foi quebrada no 8 de janeiro na Câmara",
+   "url": "https://www.camara.leg.br/noticias/1331108-nova-maquete-do-congresso-substitui-a-que-foi-quebrada-no-8-de-janeiro-na-camara",
+   "data": "2026-12-17T19:29+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Também foi inaugurada a exposição Monumentais, sobre a construção de Brasília"
+  },
+  {
+   "id": "n-0d635d7875",
+   "titulo": "Comissão aprova acesso gratuito de entregadores de aplicativos a agua potável e sanitários",
+   "url": "https://www.camara.leg.br/noticias/1331051-comissao-aprova-acesso-gratuito-de-entregadores-de-aplicativos-a-agua-potavel-e-sanitarios",
+   "data": "2026-12-17T19:25+00:00",
+   "fonte": "camara",
+   "nos": [
+    "senado"
+   ],
+   "pessoas": [],
+   "resumo": "O projeto de lei poderá seguir para o Senado Federal"
+  },
+  {
+   "id": "n-8d9a069f71",
+   "titulo": "CMO aprova Orçamento de 2027; texto será votado ainda hoje no plenário",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/cmo-aprova-orcamento-de-2027-texto-sera-votado-ainda-hoje-no-plenario",
+   "data": "2026-12-17T19:18+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "congresso"
+   ],
+   "pessoas": [],
+   "resumo": "A Comissão Mista de Orçamento do Congresso Nacional (CMO) aprovou nesta quinta-feira (17) o relatório do Orçamento de 2027 (PLN 24/26), que prevê despesas de R$ 7,5 trilhões. O relatório final foi aprovado no começo da tarde e deve ser votado ainda hoje pelo Congresso Nacional. Notícias relacionadas: Ajuste fiscal eleva previsão de receitas no Orçamento em R$ 15,1 bi . Durigan estima impacto de R$ 100 bi de aumento do teto do Simples. O texto estabelece o salário mínimo no valor R$ 1.741 , mas o valor definitivo será fixado por decreto presidencial. >> Siga o canal da Agência Brasil no WhatsAp"
+  },
+  {
+   "id": "n-e4fe9ef467",
+   "titulo": "Fazenda defende limitar verbas indenizatórias a 20% acima do teto",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fazenda-defende-limitar-verbas-indenizatorias-20-acima-do-teto",
+   "data": "2026-12-17T19:07+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [
+    "dario-carnevalli-durigan"
+   ],
+   "resumo": "O ministro da Fazenda, Dario Durigan, propôs estabelecer um limite adicional de 20% sobre o teto constitucional para restringir os pagamentos de verbas indenizatórias a servidores públicos e autoridades dos Três Poderes. Chamada por ele de “regra de segunda ordem”, a medida busca impedir que benefícios e penduricalhos sejam utilizados para elevar os salários acima do limite previsto na Constituição . Pela sugestão do ministro, apenas rendimentos como férias e diárias de viagens, de natureza indenizatória, ficariam acima do teto. Notícias relacionadas: Durigan elogia decisão da OMC sobre tarifa"
+  },
+  {
+   "id": "n-70c048e3d5",
+   "titulo": "Governo institucionaliza Força Nacional do SUS e premia cientistas",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-institucionaliza-forca-nacional-do-sus-e-premia-cientistas",
+   "data": "2026-12-17T18:50+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "congresso"
+   ],
+   "pessoas": [
+    "luiz-inacio-lula-da-silva"
+   ],
+   "resumo": "O presidente Luiz Inácio Lula da Silva sancionou, nesta quinta-feira (17), a lei que incorpora oficialmente a Força Nacional do SUS ao Sistema Único de Saúde. A iniciativa dá mais segurança jurídica ao programa de resposta a emergências sanitárias e desastres criado em 2011, por meio de decreto presidencial. Na prática, a nova legislação transforma o programa em uma ação permanente de Estado. Dessa forma, futuros governantes só poderão extinguir ou modificar o caráter da Força Nacional do SUS com a aprovação do Congresso Nacional. Notícias relacionadas: Médicos do SUS poderão usar receitas com"
+  },
+  {
+   "id": "n-cf854ad062",
+   "titulo": "Comissão Mista de Orçamento aprova Lei Orçamentária de 2027; texto será votado agora pelo Plenário do Congresso Nacional",
+   "url": "https://www.camara.leg.br/noticias/1331116-comissao-mista-de-orcamento-aprova-lei-orcamentaria-de-2027-texto-sera-votado-agora-pelo-plenario-do-congresso-nacional",
+   "data": "2026-12-17T18:36+00:00",
+   "fonte": "camara",
+   "nos": [
+    "congresso"
+   ],
+   "pessoas": [],
+   "resumo": "Proposta prevê despesas de R$ 7,5 trilhões e salário-mínimo de R$ 1.741"
+  },
+  {
+   "id": "n-555c4eeea3",
+   "titulo": "Programa Caminhos da Reportagem vence prêmio de TVs latinoamericanas",
+   "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/programa-caminhos-da-reportagem-vence-premio-de-tvs-latinoamericanas",
+   "data": "2026-12-17T18:20+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "ebc",
+    "ancine"
+   ],
+   "pessoas": [],
+   "resumo": "O programa Caminhos da Reportagem , da TV Brasil , venceu na noite de terça-feira (15) o Prêmio TAL 2026, na categoria Conteúdo com perspectiva de Gênero e Diversidade. O programa vencedor foi A Nova Roupa do Machismo , veiculado em março de 2026, e que já foi destaque em outras premiações . Anualmente, a Rede TAL premia os melhores conteúdos produzidos pelas emissoras públicas, educativas e culturais da América Latina. O grupo é composta hoje por 104 canais, de 20 países, entre eles a Empresa Brasil de Comunicação (EBC) . Notícias relacionadas: EBC e Ancine lançam edital para produções audiov"
+  },
+  {
+   "id": "n-8536e798d6",
+   "titulo": "Ministro da Fazenda prevê déficit de até R$ 60 bi nas contas de 2026",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ministro-da-fazenda-preve-deficit-de-ate-r-60-bi-nas-contas-de-2026",
+   "data": "2026-12-17T18:17+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [
+    "dario-carnevalli-durigan"
+   ],
+   "resumo": "Influenciadas pelos gastos com a guerra no Oriente Médio, as contas do governo federal devem encerrar 2026 com déficit primário de R$ 50 bilhões a R$ 60 bilhões, disse nesta quinta-feira (17) o ministro da Fazenda, Dario Durigan. A quantia equivale a 0,4% do Produto Interno Bruto (PIB, a soma dos bens e serviços produzidos). Em café da manhã de fim de ano com jornalistas, o ministro afirmou que as contas públicas poderiam fechar o ano no azul se não tivessem sido necessários os gastos extraordinários com subsídios aos combustíveis para conter os efeitos do conflito entre Estados Unidos e Irã ."
+  },
+  {
+   "id": "n-caf04be3f7",
+   "titulo": "STM mantém penas de militares por furto de armas do Exército em SP",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stm-mantem-penas-de-militares-por-furto-de-armas-do-exercito-em-sp",
+   "data": "2026-12-17T18:09+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "stm",
+    "tse"
+   ],
+   "pessoas": [],
+   "resumo": "O Superior Tribunal Militar (STM) decidiu manter a maior parte das condenações impostas a militares e civis envolvidos no desvio de 22 armas do Arsenal de Guerra de Barueri, na Grande São Paulo. Os crimes ocorreram em 7 de setembro de 2023, feriado da Independência do Brasil, quando a unidade militar estava sem expediente. Segundo a Justiça, as armas foram furtadas do local e repassadas a facções criminosas de São Paulo e do Rio de Janeiro. Notícias relacionadas: TSE: maioria vota contra candidatura de Dallagnol; Mendonça pede vista. Polícia de São Paulo faz operações contra lavagem de dinheir"
+  },
+  {
+   "id": "n-9691f7c5e2",
+   "titulo": "Durigan elogia decisão da OMC sobre tarifas dos EUA ao Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/durigan-elogia-decisao-da-omc-sobre-tarifas-dos-eua-ao-brasil",
+   "data": "2026-12-17T18:07+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [
+    "dario-carnevalli-durigan"
+   ],
+   "resumo": "O ministro da Fazenda, Dario Durigan, elogiou nesta quinta-feira (17) a decisão da Organização Mundial do Comércio (OMC) de abrir um painel para analisar as tarifas adicionais impostas pelos Estados Unidos a produtos brasileiros. Para o ministro, as sobretaxas têm motivação política, e a atuação da entidade é importante para preservar o diálogo e evitar uma escalada de conflitos comerciais. “É bastante indevido o que ocorreu desde 2025, com essas tarifas que têm cunho político e não sentido econômico”, afirmou Durigan em café da manhã de fim de ano com jornalistas, em Brasília. O ministro diss"
+  },
+  {
+   "id": "n-2f530f013e",
+   "titulo": "Comissão aprova projeto que federaliza trecho da rodovia TO-080 no Tocantins",
+   "url": "https://www.camara.leg.br/noticias/1331011-comissao-aprova-projeto-que-federaliza-trecho-da-rodovia-to-080-no-tocantins",
+   "data": "2026-12-17T17:03+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Texto poderá ir a sanção presidencial"
+  },
+  {
+   "id": "n-8ec5e537ba",
+   "titulo": "José Sarney está internado com pneumonia e insuficiência cardíaca",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/jose-sarney-esta-internado-com-pneumonia-e-insuficiencia-cardiaca",
+   "data": "2026-12-17T16:49+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "ms"
+   ],
+   "pessoas": [
+    "luiz-inacio-lula-da-silva"
+   ],
+   "resumo": "O ex-presidente da República, José Sarney, foi internado nesta quinta-feira (17), no UDI Hospital, em São Luís, com o diagnóstico de pneumonia e insuficiência cardíaca. A informação foi divulgada nas redes sociais, pela filha do político, Roseana Sarney. “Não vou dizer que ele está bem, que está melhor, mas vamos rezar para que tudo corra bem”, afirma Roseana. Notícias relacionadas: Lula anuncia que Padilha permanecerá à frente do Ministério da Saúde. Presença insatisfatória de agrotóxico em vegetais é a menor desde 2013. Médicos do SUS poderão usar receitas com desenhos a partir de janeiro. D"
+  },
+  {
+   "id": "n-26ba4aa8ff",
+   "titulo": "Lula anuncia que Padilha permanecerá à frente do Ministério da Saúde",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/lula-anuncia-que-padilha-permanecera-frente-do-ministerio-da-saude",
+   "data": "2026-12-17T16:39+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "ms"
+   ],
+   "pessoas": [
+    "luiz-inacio-lula-da-silva",
+    "marcio-fernando-elias-rosa",
+    "alexandre-rocha-santos-padilha"
+   ],
+   "resumo": "O presidente Luiz Inácio Lula da Silva confirmou, nesta quinta-feira (17), que Alexandre Padilha continuará no comando do Ministério da Saúde a partir de janeiro de 2027, quando ocorrerá a posse para seu quarto mandato presidencial. “Não preciso nem dizer que o Padilha vai continuar sendo ministro da Saúde”, declarou Lula durante a cerimônia de entrega da medalha do mérito Oswaldo Cruz a 137 personalidades e instituições que contribuem com a melhoria da saúde pública no Brasil. Notícias relacionadas: Governo anuncia Márcio Fernando Elias Rosa para ministro da Defesa. Veja a repercussão da esco"
+  },
   {
    "id": "n-87f295d841",
    "titulo": "Presença insatisfatória de agrotóxico em vegetais é a menor desde 2013",
@@ -50784,590 +51651,6 @@
    "nos": [],
    "pessoas": [],
    "resumo": "A agenda dos presidenciáveis nesta sexta-feira (18) incluiu debates ao vivo, sabatinas e entrevistas para veículos de comunicação, além de visitas a feiras, projeto social e encontro com representantes do setor industrial. >> Veja como foi o dia dos candidatos a presidente Wilson Grassi (Democrata) O candidato Wilson Grassi concedeu entrevista ao jornal O Tempo (MG). Notícias relacionadas: Aposentado ou pensionista que votar não precisará fazer Prova de Vida. Candidatos não poderão ser presos a partir deste sábado. Augusto Cury (Avante) O candidato Augusto Cury participou de debate de presiden"
-  },
-  {
-   "id": "n-ff37bbcbbc",
-   "titulo": "Audiência pública – Responsabilidade na destinação e aplicação de emendas parlamentares",
-   "url": "https://noticias.stf.jus.br/audiencia-publica-responsabilidade-na-fiscalizacao-e-destinacao-de-emendas-parlamentares/",
-   "data": "2026-09-18T22:26+00:00",
-   "fonte": "stf",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "https://portal.stf.jus.br/audienciaPublica/audienciaPublica.asp?tipo=prevista"
-  },
-  {
-   "id": "n-4eea0f167a",
-   "titulo": "Primeira Turma do STF mantém condenação de Eduardo Bolsonaro",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-09/primeira-turma-do-stf-mantem-condenacao-de-eduardo-bolsonaro",
-   "data": "2026-09-18T22:21+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "stf",
-    "tse"
-   ],
-   "pessoas": [],
-   "resumo": "A Primeira Turma do Supremo Tribunal Federal (STF) rejeitou por unanimidade o recurso do ex-deputado Eduardo Bolsonaro contra a condenação a quatro anos e dois meses anos de prisão no processo do tarifaço. O placar da votação foi de 4 votos a 0. Os votos foram proferidos pelos ministros Flávio Dino, Cristiano Zanin e Cármen Lúcia, além do relator, Alexandre de Moraes. Notícias relacionadas: STF condena Eduardo Bolsonaro a inelegibilidade e a 4 anos de prisão. TSE manda Eduardo Bolsonaro retirar posts de desinformação sobre urnas. O julgamento virtual do caso começou na semana passada e foi fin"
-  },
-  {
-   "id": "n-5f4700cc68",
-   "titulo": "Justiça aumenta indenização a estudantes vítimas de racismo na Uerj",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-09/justica-aumenta-indenizacao-estudantes-vitimas-de-racismo-na-uerj",
-   "data": "2026-09-18T22:08+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "A Justiça do Rio de Janeiro aumentou para R$ 35 mil o valor que a Uerj, a Universidade do Estado do Rio de Janeiro, terá que pagar de indenização individual a três estudantes, por danos morais decorrentes de discriminação racial. De acordo com elas, o crime foi praticado por fiscais em um processo seletivo para o programa de Serviço Social da Residência em Saúde da instituição de ensino. Notícias relacionadas: Luta contra o racismo marca a 12ª Marcha das Mulheres Negras no Rio. “Racismo foi reduzido a chamar alguém de macaco”, critica escritora . O caso aconteceu há dois anos. Na época a Justi"
-  },
-  {
-   "id": "n-546cb774f3",
-   "titulo": "Gilmar Mendes valida reajuste do Bolsa Família",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-09/gilmar-mendes-atende-ao-pedido-da-agu-e-valida-reajuste-do-bolsa-familia",
-   "data": "2026-09-18T22:00+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "agu",
-    "stf"
-   ],
-   "pessoas": [],
-   "resumo": "O ministro Gilmar Mendes, do Supremo Tribunal Federal (STF), decidiu nesta sexta-feira (18) reconhecer a validade do decreto que permite o reajuste para os benefícios do programa Bolsa Família. Mendes atendeu ao pedido da Advocacia-Geral da União (AGU). Notícias relacionadas: AGU pede que STF reconheça validade do reajuste do Bolsa Família. Para o ministro, o reajuste não afronta as regras eleitorais e representa medida legal para atualizar o piso familiar do programa. “A medida não importa criação de novo benefício, alteração dos critérios de elegibilidade ou ampliação do universo de benefici"
-  },
-  {
-   "id": "n-b080464fcf",
-   "titulo": "AGU pede que STF reconheça validade do reajuste do Bolsa Família",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-09/agu-pede-que-stf-reconheca-validade-do-reajuste-do-bolsa-familia",
-   "data": "2026-09-18T21:32+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "agu",
-    "stf"
-   ],
-   "pessoas": [],
-   "resumo": "A Advocacia-Geral da União (AGU) pediu ao Supremo Tribunal Federal (STF) o reconhecimento da legalidade do decreto que permite o reajuste para os benefícios do programa Bolsa Família. O reajuste foi anunciado nesta quinta-feira (17) pelo governo federal. O benefício pago pelo programa Bolsa Família será reajustado em 15%, a partir de 1° de outubro. Notícias relacionadas: Bolsa Família é reajustado em 15%; medida vale a partir de outubro. Mendonça rejeita ação contra reajuste do Bolsa Família . O valor mínimo do benefício ficará em R$ 691. Já o valor médio pago chegará a R$ 777. A atualização d"
-  },
-  {
-   "id": "n-eeb2c9b2ea",
-   "titulo": "Ex-vereador Milton Leite se entrega à polícia após operação contra PCC",
-   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-09/ex-vereador-milton-leite-se-entrega-policia-apos-operacao-contra-pcc",
-   "data": "2026-09-18T21:29+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "O ex-vereador e ex-presidente da Câmara Municipal de São Paulo, Milton Leite, do União Brasil, se entregou à polícia na tarde desta sexta-feira (18). Ele compareceu à Delegacia de Investigações Sobre Entorpecentes na cidade de Mogi das Cruzes, Região Metropolitana de São Paulo, acompanhado de um advogado. Leite foi um dos alvos, nesta quinta-feira (18), de uma operação da Polícia Civil e do Ministério Público de São Paulo que investigava a atuação do Primeiro Comando da Capital (PCC) no transporte coletivo paulistano. Ele teve sua prisão temporária decretada. Notícias relacionadas: Candidatos "
-  },
-  {
-   "id": "n-837ac53bfa",
-   "titulo": "Projeto cria protocolo para atendimento de pessoas LGBTQIA+ no SUS",
-   "url": "https://www.camara.leg.br/noticias/1303854-projeto-cria-protocolo-para-atendimento-de-pessoas-lgbtqia-no-sus",
-   "data": "2026-09-18T21:15+00:00",
-   "fonte": "camara",
-   "nos": [
-    "ms"
-   ],
-   "pessoas": [],
-   "resumo": "Geovana Albuquerque/Arquivo Agência Saúde. Projeto tem orientações específicas para o atendimento de pessoas trans, como respeito ao nome social O Projeto de Lei (PL) 3337/26 cria protocolo nacional para orientar o atendimento da população LGBTQIA+ no Sistema Único de Saúde (SUS). O objetivo do documento, a ser elaborado pelo Ministério da Saúde, é padronizar os fluxos de atendimento, incluindo a transferência entre a atenção primária, os serviços especializados e as unidades de referência. A proposta está em análise na Câmara dos Deputados. Alguns pontos do protocolo incluem: respeito à digni"
-  },
-  {
-   "id": "n-afeb8686f9",
-   "titulo": "Cartilha reúne orientações para a redação do Enem 2026",
-   "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-09/cartilha-reune-orientacoes-para-redacao-do-enem-2026",
-   "data": "2026-09-18T21:09+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "inep"
-   ],
-   "pessoas": [],
-   "resumo": "Os inscritos no Exame Nacional do Ensino Médio (Enem) 2026 já podem consultar a nova edição da cartilha A Redação do Enem 2026 – Cartilha do Participante , que foi disponibilizada nesta sexta-feira (18) para download, no site do Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep). Os participantes surdos ou com deficiência auditiva, com Transtorno do Espectro Autista (TEA) ou com dislexia também contam com versões do documento que trazem orientações específicas a estes públicos, no mesmo endereço eletrônico. Notícias relacionadas: Enem 2026: candidatos terão transport"
-  },
-  {
-   "id": "n-396221ae78",
-   "titulo": "Aposentado ou pensionista que votar não precisará fazer Prova de Vida",
-   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-09/aposentado-ou-pensionista-que-votar-nao-precisara-fazer-prova-de-vida",
-   "data": "2026-09-18T20:16+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "inss",
-    "mps"
-   ],
-   "pessoas": [],
-   "resumo": "Aposentados e pensionistas do Instituto Nacional do Seguro Social (INSS) que comparecerem para votar nas eleições de outubro não precisarão fazer a verificação da Prova de Vida neste ano. De acordo com o Ministério da Previdência Social, a verificação vai ocorrer de forma automática a partir do cruzamento das informações da Justiça Eleitoral com a base de dados do INSS. Notícias relacionadas: Teto de pensionista e aposentado do INSS sobe para R$ 8.475,55 em 2026. Aposentados e pensionistas do INSS podem consultar antecipação do 13º. A Prova de Vida é um procedimento anual cujo objetivo é ident"
-  },
-  {
-   "id": "n-297697308f",
-   "titulo": "Projeto cria quarentena de dez anos para tribunais e agências reguladoras",
-   "url": "https://www.camara.leg.br/noticias/1301324-projeto-cria-quarentena-de-dez-anos-para-tribunais-e-agencias-reguladoras",
-   "data": "2026-09-18T20:08+00:00",
-   "fonte": "camara",
-   "nos": [
-    "tst"
-   ],
-   "pessoas": [],
-   "resumo": "Divulgação/TST Quarentena afeta autoridades que tenham assumido cargos políticos ou decisórios O Projeto de Lei (PL) 2999/26 prevê quarentena de dez anos para a nomeação em tribunais superiores e em agências reguladoras, no caso de autoridades que tenham assumido cargos políticos ou decisórios. A proposta está em análise na Câmara dos Deputados. Nos tribunais, a medida atinge quem exerceu mandato eletivo, cargo de ministro de Estado, secretário estadual ou municipal, dirigente partidário ou cargo comissionado de direção superior. A restrição também alcança funções de assessoramento e coordenaç"
-  },
-  {
-   "id": "n-cc8dcc2664",
-   "titulo": "Lula rebate Trump ao falar sobre retomada de territórios no Rio",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-09/lula-rebate-trump-ao-falar-sobre-retomada-de-territorios-no-rio",
-   "data": "2026-09-18T19:33+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "mpf"
-   ],
-   "pessoas": [
-    "luiz-inacio-lula-da-silva"
-   ],
-   "resumo": "O presidente da República, Luiz Inácio Lula da Silva, rebateu nesta sexta-feira (18) o presidente dos Estados Unidos (EUA), Donald Trump , que classificou organizações criminosas brasileiras como terroristas e disse que o Brasil não consegue enfrentar as facções. A declaração de Lula ocorreu durante evento oficial no Rio de Janeiro, que reuniu a cúpula da segurança pública nas esferas federal, estadual e municipal. Notícias relacionadas: Rio: MPF vai à Justiça cobrar plano de redução da letalidade policial. Trump cita PCC e CV e diz que Brasil não conseguiu enfrentar facções. Operação combate "
-  },
-  {
-   "id": "n-e98ad925ef",
-   "titulo": "Rio: MPF vai à Justiça cobrar plano de redução da letalidade policial",
-   "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-09/rio-mpf-vai-justica-cobrar-plano-de-reducao-da-letalidade-policial",
-   "data": "2026-09-18T19:22+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "mpf"
-   ],
-   "pessoas": [],
-   "resumo": "O Ministério Público Federal (MPF) solicitou à Justiça Federal a concretização do plano para reduzir as mortes por intervenção policial no estado do Rio de Janeiro. O plano é uma determinação da Corte Interamericana de Direitos Humanos (CIDH) de 2017 e cabe ao governo e à União. Na ação, que tramita na 26ª Vara Federal Cível, o MPF pede que os órgãos comprovem de forma detalhada quais são as metas e as políticas de redução da letalidade policial implementadas. Na avaliação do MPF, diante do número recorde de pessoas mortas em ações policiais recentes, como a Operação Contenção, em outubro de 2"
-  },
-  {
-   "id": "n-660514b78b",
-   "titulo": "Nova Constituição e nova gestão: Senado moderno nasceu há 40 anos",
-   "url": "https://www12.senado.leg.br/noticias/infomaterias/2026/09/nova-constituicao-e-nova-gestao-senado-moderno-nasceu-ha-40-anos",
-   "data": "2026-09-18T19:06:00+00:00",
-   "fonte": "senado",
-   "nos": [],
-   "pessoas": [],
-   "resumo": ""
-  },
-  {
-   "id": "n-c939d3b78a",
-   "titulo": "Nova Constituição e nova gestão: Senado moderno nasceu há 80 anos",
-   "url": "https://www12.senado.leg.br/noticias/infomaterias/2026/09/nova-constituicao-e-nova-gestao-senado-moderno-nasceu-ha-80-anos",
-   "data": "2026-09-18T19:06:00+00:00",
-   "fonte": "senado",
-   "nos": [],
-   "pessoas": [],
-   "resumo": ""
-  },
-  {
-   "id": "n-415c410c80",
-   "titulo": "Eleições: Quem fica e quem sai do Senado",
-   "url": "https://www12.senado.leg.br/noticias/infomaterias/2026/09/eleicoes-quem-fica-e-quem-sai-do-senado",
-   "data": "2026-09-18T19:05:00+00:00",
-   "fonte": "senado",
-   "nos": [],
-   "pessoas": [],
-   "resumo": ""
-  },
-  {
-   "id": "n-356807e016",
-   "titulo": "Projeto prevê ações para combate à evasão de mães do ensino superior",
-   "url": "https://www.camara.leg.br/noticias/1303518-projeto-preve-acoes-para-combate-a-evasao-de-maes-do-ensino-superior",
-   "data": "2026-09-18T18:44+00:00",
-   "fonte": "camara",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "O texto determina que as instituições de ensino superior assegurem flexibilização da jornada acadêmica"
-  },
-  {
-   "id": "n-88c8249c0b",
-   "titulo": "Lei proíbe prisão de candidatos e eleitores durante período de votação",
-   "url": "https://www12.senado.leg.br/noticias/materias/2026/09/18/lei-proibe-prisao-de-candidatos-e-eleitores-durante-periodo-eleitoral",
-   "data": "2026-09-18T18:01:00+00:00",
-   "fonte": "senado",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "A legislação oferece uma espécie de \"imunidade\" para candidatos e eleitores, para que não sejam presos durante as votações. Mas há exceções. Veja a seguir como isso funciona. Os candidatos que concorrem nas eleições de 4 de outubro (1º turno) não podem ser detidos ou presos a partir deste sábado (19). Isso vale até 6 de outubro. A prisão nesse período só pode acontecer em caso de flagrante delito. A proteção está prevista no artigo 236 do Código Eleitoral: os candidatos não podem ser presos a partir de 15 dias antes da eleição até 48 horas depois da votação. A medida também vale para o segundo"
-  },
-  {
-   "id": "n-805fb8465d",
-   "titulo": "Projeto cria regras para gratuidade de justiça a produtores rurais",
-   "url": "https://www.camara.leg.br/noticias/1303762-projeto-cria-regras-para-gratuidade-de-justica-a-produtores-rurais",
-   "data": "2026-09-18T17:34+00:00",
-   "fonte": "camara",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Depositphotos Medida valerá para demandas relacionadas a crédito O Projeto de Lei 1917/26 estabelece critérios específicos para a concessão do benefício da gratuidade da justiça a produtores rurais. A medida valerá para demandas judiciais sobre prorrogação de crédito rural, renegociação de dívidas, revisão de contratos e financiamentos agropecuários. Conforme o texto em análise na Câmara dos Deputados, as dívidas podem ter sido contraídas com bancos, fornecedores, cooperativas, concessionárias e outros agentes da cadeia produtiva, incluindo as Cédulas de Produto Rural (CPR). Autor da proposta,"
-  },
-  {
-   "id": "n-c94ac50451",
-   "titulo": "STJ mantém condenação da ex-deputada Flordelis a 50 anos de prisão",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-09/stj-mantem-condenacao-da-ex-deputada-flordelis-50-anos-de-prisao",
-   "data": "2026-09-18T17:02+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "stj"
-   ],
-   "pessoas": [],
-   "resumo": "A Sexta Turma do Superior Tribunal de Justiça (STJ) manteve, por unanimidade, a condenação da ex-deputada Flordelis a 50 anos de prisão pela morte do pastor Anderson do Carmo de Souza, em 2019, quando ele era seu marido. A Corte concordou com decisão do Tribunal de Justiça do Rio de Janeiro , que, em 2022, já havia mantido a condenação da ex-deputada a 50 anos de prisão. Notícias relacionadas: Justiça mantém condenação de 50 anos a ex-deputada Flordelis. Em 2022, Flordelis dos Santos de Souza foi condenada pelo Tribunal do Júri pelos crimes de homicídio triplamente qualificado consumado, homic"
-  },
-  {
-   "id": "n-98128e8f8d",
-   "titulo": "Projeto institui programa de combate ao desperdício de medicamentos no SUS",
-   "url": "https://www.camara.leg.br/noticias/1304303-projeto-institui-programa-de-combate-ao-desperdicio-de-medicamentos-no-sus",
-   "data": "2026-09-18T16:50+00:00",
-   "fonte": "camara",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Texto está em análise na Câmara dos Deputados"
-  },
-  {
-   "id": "n-ebce963e84",
-   "titulo": "Projeto define critérios para a limpeza de pastagens em áreas rurais consolidadas",
-   "url": "https://www.camara.leg.br/noticias/1302729-projeto-define-criterios-para-a-limpeza-de-pastagens-em-areas-rurais-consolidadas",
-   "data": "2026-09-18T16:15+00:00",
-   "fonte": "camara",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Jaelson Lucas/Agência de Notícias do Paraná Limpeza para pasto poderá ser feita por autodeclaração O Projeto de Lei 3002/26 estabelece regras para a limpeza de pastagens em áreas rurais consolidadas, disciplina a autodeclaração ambiental de produtores rurais e fixa limites para a atuação de órgãos ambientais. O projeto define limpeza de pastagem como o manejo da vegetação secundária em área previamente ocupada por atividades agrícolas, ou seja, sem desmatamento nem supressão de vegetação nativa. A limpeza de pastagens poderá ser realizada sem autorização ambiental prévia nas seguintes situaçõe"
-  },
-  {
-   "id": "n-4500ada8f9",
-   "titulo": "Projeto anistia famílias que não vacinaram crianças contra Covid-19",
-   "url": "https://www.camara.leg.br/noticias/1303510-projeto-anistia-familias-que-nao-vacinaram-criancas-contra-covid-19",
-   "data": "2026-09-18T16:07+00:00",
-   "fonte": "camara",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Texto está em análise na Câmara dos Deputados"
-  },
-  {
-   "id": "n-6f5de63367",
-   "titulo": "Áudio: Há 80 anos, Constituição de 1946 marcou retomada democrática no Brasil",
-   "url": "https://www12.senado.leg.br/noticias/audios/2026/09/ha-80-anos-constituicao-de-1946-marcou-retomada-democratica-no-brasil",
-   "data": "2026-09-18T15:44:00+00:00",
-   "fonte": "senado",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "A Constituição de 1946 completa 80 anos de promulgação nesta sexta-feira (18). Elaborada após o fim do Estado Novo, ela marcou a retomada democrática no país — que seria interrompida com o golpe de 1964. Ouça o áudio com a entrevista do consultor legislativo do Senado Gilberto Guerzoni."
-  },
-  {
-   "id": "n-013aac1306",
-   "titulo": "Pessoas com deficiência vivem em piores condições de moradia, diz IBGE",
-   "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-09/pessoas-com-deficiencia-vivem-em-piores-condicoes-de-moradia-diz-ibge",
-   "data": "2026-09-18T15:33+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "ibge"
-   ],
-   "pessoas": [],
-   "resumo": "Dados do Censo 2022, divulgados nesta sexta-feira (18) pelo Instituto Brasileiro de Geografia e Estatística (IBGE), mostram que as pessoas com deficiência vivem em moradias com menos estrutura do que aquelas sem deficiência. Um dos aspectos relevantes é o acesso ao esgotamento sanitário. Apenas 59,8% das pessoas com deficiência vivem em residências com fossas ou ligação à rede coletora de esgoto. Entre aqueles que não têm deficiência, o índice é de 63,1%. Notícias relacionadas: Analfabetismo entre jovens e adultos com deficiência é 12 vezes maior. Renda de PCDs equivale a 70% do rendimento de "
-  },
-  {
-   "id": "n-1fab7c87df",
-   "titulo": "Saúde qualifica assistência para prevenir progressão de doença renal",
-   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-09/saude-qualifica-assistencia-para-prevenir-progressao-de-doenca-renal",
-   "data": "2026-09-18T15:26+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "ms"
-   ],
-   "pessoas": [],
-   "resumo": "O Ministério da Saúde ampliou e qualificou o cuidado especializado a pessoas com doença renal crônica via Sistema Único de Saúde (SUS) , com o objetivo de garantir assistência em tempo adequado, evitar a progressão da doença e reduzir casos graves. Em nota, a pasta informou ter criado, no âmbito do programa Agora Tem Especialistas , uma nova organização do cuidado, que reúne consultas, exames e procedimentos em conjuntos integrados, com valores até 360% superiores aos pagos anteriormente. Notícias relacionadas: Estudo alerta para subdiagnóstico da doença renal crônica no Brasil. Na preparação "
-  },
-  {
-   "id": "n-f24c8ccf18",
-   "titulo": "Áudio: CAS vota projeto da vacina contra herpes-zóster em turno suplementar",
-   "url": "https://www12.senado.leg.br/noticias/audios/2026/09/cas-vota-projeto-da-vacina-contra-herpes-zoster-em-turno-suplementar",
-   "data": "2026-09-18T15:15:00+00:00",
-   "fonte": "senado",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "A Comissão de Assuntos Sociais do Senado aprovou, em 1º de setembro, mudanças no PL 4.426/2025, que prevê a inclusão da vacina contra o herpes-zóster no calendário do SUS. O texto amplia a vacinação gratuita para pessoas a partir dos 50 anos e para maiores de 18 anos com imunossupressão ou outra condição que comprometa o sistema imunológico. Como a proposta foi alterada, o texto ainda terá que passar por uma nova votação na Comissão de Assuntos Sociais antes de seguir para as próximas etapas."
-  },
-  {
-   "id": "n-1ffded0b32",
-   "titulo": "Renda de PCDs equivale a 70% do rendimento de pessoas sem deficiência",
-   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-09/renda-de-pcds-equivale-70-do-rendimento-de-pessoas-sem-deficiencia",
-   "data": "2026-09-18T15:15+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "ibge"
-   ],
-   "pessoas": [],
-   "resumo": "O rendimento médio do trabalhador com deficiência (R$ 2.053) representava cerca de 70% do rendimento médio daqueles sem deficiência (R$ 2.890), segundo dados do Censo 2022, do Instituto Brasileiro de Geografia e Estatística (IBGE), divulgados nesta sexta-feira (18). “Em todos os grupos de atividades econômicas, as pessoas com deficiência recebiam menos do que as pessoas sem deficiência. Além disso elas também estavam mais concentradas nas atividades que remuneravam menos, que são serviços domésticos, agropecuária e alojamento e alimentação”, explica o pesquisador do IBGE João Hallak Neto. Notí"
-  },
-  {
-   "id": "n-8747908870",
-   "titulo": "Áudio: Urna eletrônica registra cada voto de forma individual",
-   "url": "https://www12.senado.leg.br/noticias/audios/2026/09/urna-eletronica-registra-cada-voto-de-forma-individual",
-   "data": "2026-09-18T15:11:00+00:00",
-   "fonte": "senado",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "As urnas eletrônicas registram cada voto de forma individual. Ou seja, a decisão para algum cargo, como de deputado ou deputada federal, não influencia o voto para presidente da República, por exemplo, já que são todos contabilizados de maneira independente. Neste ano, os cidadãos vão escolher presidente, governadores, senadores e deputados federais, estaduais ou distritais."
-  },
-  {
-   "id": "n-718b0be103",
-   "titulo": "Candidatos não poderão ser presos a partir deste sábado",
-   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-09/candidatos-nao-poderao-ser-presos-partir-deste-sabado",
-   "data": "2026-09-18T15:10+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "tse"
-   ],
-   "pessoas": [],
-   "resumo": "Candidatas e candidatos que disputam as eleições 2026 não poderão ser presos ou detidos a partir deste sábado (19). A medida é prevista pelo Código Eleitoral, para os 15 dias que antecedem o primeiro turno, marcado para 4 de outubro. Ela valerá até 48 horas após o encerramento da votação. Notícias relacionadas: Justiça Eleitoral rejeita cerca de 1,2 mil registros de candidatura. TRE-RJ distribui mais de 1 milhão de colas eleitorais para dia do voto. TSE vai enviar alertas no e-Título com orientações para eleições. Durante o período de vigência da regra, prisões ou detenções só poderão ocorrer "
-  },
-  {
-   "id": "n-4a506c90d9",
-   "titulo": "Áudio: Parlamentares apresentam 37 emendas à medida provisória que barateia diesel",
-   "url": "https://www12.senado.leg.br/noticias/audios/2026/09/parlamentares-apresentam-37-emendas-a-medida-provisoria-que-barateia-diesel",
-   "data": "2026-09-18T15:07:00+00:00",
-   "fonte": "senado",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Senadores e deputados federais apresentaram 37 emendas à nova medida provisória que estende subsídio para baratear o óleo diesel de caminhões e outros veículos rodoviários (MP 1.391/2026). Ouça o áudio."
-  },
-  {
-   "id": "n-3415a0f509",
-   "titulo": "Áudio: Presos provisórios votam pela última vez em 2026",
-   "url": "https://www12.senado.leg.br/noticias/audios/2026/09/presos-provisorios-votam-pela-ultima-vez-em-2026",
-   "data": "2026-09-18T15:06:00+00:00",
-   "fonte": "senado",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Presos que ainda não foram condenados poderão votar pela última vez nas eleições de 2026. A partir das próximas eleições, passará a valer a mudança no Código Eleitoral feita pela Lei Antifacção, que entre outras medidas proíbe o alistamento tanto de presos condenados quanto de provisórios. Mas, na prática, o exercício da cidadania dos presos temporários, que representam quase 50% da população carcerária no Brasil, nunca foi simples."
-  },
-  {
-   "id": "n-e83f149d3e",
-   "titulo": "Defesa de Daniel Vorcaro pede revogação de prisão preventiva a Fachin",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-09/defesa-de-daniel-vorcaro-pede-revogacao-de-prisao-preventiva-fachin",
-   "data": "2026-09-18T15:06+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "stf"
-   ],
-   "pessoas": [
-    "edson-fachin"
-   ],
-   "resumo": "A defesa do ex-banqueiro Daniel Vorcaro pediu ao presidente do Supremo Tribunal Federal (STF), Edson Fachin, a revogacão da prisão preventiva do dono do antigo banco Master, que é investigado por corrupção de agentes públicos e fraudes financeiras bilionárias. No pedido, a defesa argumenta que as investigações do caso Master foram paralisadas devido ao pedido de vista do ministro Flávio Dino na sessão plenária da última terça-feira (15), quando os ministros deveriam ter analisado a eventual abertura de investigação contra o também ministro Alexandre de Moraes. Notícias relacionadas: Dino manda"
-  },
-  {
-   "id": "n-aadd9165a4",
-   "titulo": "Áudio: Justiça Eleitoral prepara urnas para eleições de 2026",
-   "url": "https://www12.senado.leg.br/noticias/audios/2026/09/justica-eleitoral-prepara-urnas-para-eleicoes-de-2026",
-   "data": "2026-09-18T15:05:00+00:00",
-   "fonte": "senado",
-   "nos": [
-    "tse"
-   ],
-   "pessoas": [],
-   "resumo": "Com mais de 99% dos pedidos de candidatura julgados pela Justiça Eleitoral, os tribunais regionais já podem lacrar o sistema das urnas eletrônicas. O TSE realizou cerimônia para carregar os dados dos 13 candidatos à Presidência, com a presença das entidades fiscalizadoras. Os TREs também deverão, na sequência, realizar cerimônias similares para todos os cargos que serão disputados nas eleições de 2026."
-  },
-  {
-   "id": "n-8feb8396a7",
-   "titulo": "Analfabetismo entre jovens e adultos com deficiência é 12 vezes maior",
-   "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-09/analfabetismo-entre-jovens-e-adultos-com-deficiencia-e-12-vezes-maior",
-   "data": "2026-09-18T15:03+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "ibge"
-   ],
-   "pessoas": [],
-   "resumo": "A taxa de analfabetismo entre as pessoas com deficiência, de 15 a 29 anos, era 12,2% em 2022, ou seja, 12 vezes maior do que aquela registrada entre os sem deficiência nesta faixa etária (1%). Os dados, do Censo Demográfico de 2022, foram divulgados nesta sexta-feira (18), pelo Instituto Brasileiro de Geografia e Estatística (IBGE). “Sabe-se que, historicamente, elas têm uma taxa de analfabetismo mais elevada do que as pessoas sem deficiência. Parte dessa diferença decorre da maior concentração de pessoas com deficiência entre os idosos, gerações menos escolarizadas do que as gerações atuais. "
-  },
-  {
-   "id": "n-8861083c9a",
-   "titulo": "Estudo aponta esgotamento emocional e burnout de médicos de UTI",
-   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-09/estudo-aponta-esgotamento-emocional-e-burnout-de-medicos-de-uti",
-   "data": "2026-09-18T14:49+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Quase metade (48,5%) dos médicos que trabalham em unidades de terapia intensiva (UTIs) no Brasil apresenta nível elevado de esgotamento mental e emocional. Além disso, 46,4% desses profissionais relatam baixo grau de satisfação com suas atividades. Os dados fazem parte do Inquérito Nacional sobre a Força de Trabalho Médica das UTIs Brasileiras , conduzido pela Associação de Medicina Intensiva Brasileira (Amib) em parceria com o Conselho Federal de Medicina (CFM). Notícias relacionadas: Saúde estende atuação de 676 médicos especialistas no SUS. Governo identifica 97 médicos falsos de IA no Yout"
-  },
-  {
-   "id": "n-e43672c36a",
-   "titulo": "Pix terá novas regras para fraudes, cobrança híbrida e contas-salário",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/pix-tera-novas-regras-para-fraudes-cobranca-hibrida-e-contas-salario",
-   "data": "2026-09-18T14:47+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "caixa"
-   ],
-   "pessoas": [],
-   "resumo": "O Banco Central anunciou mudanças no regulamento do Pix para ampliar funcionalidades, reforçar a segurança e aperfeiçoar a participação de instituições no sistema. Entre as principais novidades, está a autorização para que o Pix Automático seja usado em contas-salário a partir de julho de 2027. O BC também regulamentou a chamada cobrança híbrida, que reúne boleto e QR Code do Pix no mesmo documento. A finalidade é evitar pagamentos indevidos ou em duplicidade. As regras passam a valer em fevereiro do ano que vem. Notícias relacionadas: Caixa passa a oferecer modalidade de Pix parcelado. BC pro"
-  },
-  {
-   "id": "n-ccdd59e147",
-   "titulo": "Eleições 2026: especialistas analisam desafios em educação, segurança, saúde mental, agronegócio e meio ambiente",
-   "url": "https://www.camara.leg.br/noticias/1305384-eleicoes-2026-especialistas-analisam-desafios-em-educacao-seguranca-saude-mental-agronegocio-e-meio-ambiente",
-   "data": "2026-09-18T13:45+00:00",
-   "fonte": "camara",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Série da Rádio Câmara reúne entrevistas sobre políticas públicas prioritárias para os próximos anos"
-  },
-  {
-   "id": "n-a9b5343933",
-   "titulo": "SUS vai ofertar canetas emagrecedoras para pacientes com obesidade",
-   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-09/sus-vai-ofertar-canetas-emagrecedoras-para-pacientes-com-obesidade",
-   "data": "2026-09-18T12:36+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "ghc",
-    "ms"
-   ],
-   "pessoas": [],
-   "resumo": "Medicamentos da classe dos agonistas do receptor GLP 1, popularmente conhecidos como canetas emagrecedoras, serão distribuídos via Sistema Único de Saúde (SUS) para pacientes com obesidade. A oferta, de acordo com o Ministério da Saúde, será feita com base em estudos e na definição de um protocolo clínico. Em nota, a pasta avaliou como positivos os primeiros resultados observados em pacientes com obesidade do Grupo Hospitalar Conceição, da rede pública de Porto Alegre, selecionados desde junho para fazer uso da semaglutida, um dos princípios ativos das canetas emagrecedoras. Notícias relaciona"
-  },
-  {
-   "id": "n-21f66329a2",
-   "titulo": "Confira a agenda dos presidenciáveis nesta sexta-feira (18)",
-   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-09/confira-agenda-dos-presidenciaveis-nesta-sexta-feira-18",
-   "data": "2026-09-18T12:29+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "A agenda dos presidenciáveis nesta sexta-feira (18) inclui debates ao vivo, sabatinas e entrevistas para veículos de comunicação. Também estão previstas visitas a feira e bairro, além de encontro com representantes do setor industrial e em projeto social. Augusto Cury (Avante) Participa de debate ao vivo no YouTube do Metrópoles Notícias relacionadas: Justiça Eleitoral rejeita cerca de 1,2 mil registros de candidatura. TRE-RJ distribui mais de 1 milhão de colas eleitorais para dia do voto. Clariana Barão (DC) Em Caruaru (PE), participa da feira de artesanato e visita o bairro Alto do Moura Edm"
-  },
-  {
-   "id": "n-e32fba36df",
-   "titulo": "Após semana em greve, empregados dos Correios têm dissídio na segunda",
-   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-09/apos-semana-em-greve-empregados-dos-correios-tem-dissidio-na-segunda",
-   "data": "2026-09-18T12:15+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "correios",
-    "tst"
-   ],
-   "pessoas": [],
-   "resumo": "A greve dos funcionários dos Correios ultrapassou uma semana em todo o país. O julgamento do dissídio coletivo está marcado para segunda-feira (21), às 13h30. O principal impasse está na mudança do plano de saúde. Os trabalhadores contestam a intenção da empresa de migrar sua condição de mantenedora para patrocinadora do CorreiosSaúde. Notícias relacionadas: Greve nos Correios: TST determina manutenção de 80% do efetivo. Trabalhadores dos Correios estão em greve por tempo indeterminado. De acordo com a categoria, essa alteração pode elevar de forma abusiva custos e mensalidades cobrados de fun"
-  },
-  {
-   "id": "n-253095df49",
-   "titulo": "Vídeo: Instituição Fiscal estima déficit em 2027",
-   "url": "https://www12.senado.leg.br/noticias/videos/2026/09/instituicao-fiscal-estima-deficit-em-2027",
-   "data": "2026-09-18T11:56:00+00:00",
-   "fonte": "senado",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Instituição Fiscal Independente (IFI) do Senado estima déficit nas contas públicas de 2027."
-  },
-  {
-   "id": "n-7fc1cb9f8e",
-   "titulo": "RJ vai criar 5 mil vagas no sistema penitenciário em três anos",
-   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-09/rj-vai-criar-5-mil-vagas-no-sistema-penitenciario-em-tres-anos",
-   "data": "2026-09-18T11:46+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Acordo entre as áreas de Justiça e segurança pública do Rio pretende criar, em três anos, 5.180 vagas no sistema penitenciário do estado do Rio. Com o pacto, que tem vigência de 11 anos, o Estado ficará encarregado de executar um plano estruturado para criação de, no mínimo, 5.180 novas vagas no sistema prisional ao longo de três anos, de 2026 a 2028. Serão 2.180 vagas em 2026, com acréscimo de módulos em unidades já existentes, 1.500 vagas em 2027 e 1.500 vagas em 2028. Notícias relacionadas: PF faz ação para combater entrada clandestina de eletrônicos no Brasil. Operação combate infiltração "
-  },
-  {
-   "id": "n-db86e5df5f",
-   "titulo": "Projeto cria incentivos para a abate de gado jovem de alta qualidade",
-   "url": "https://www.camara.leg.br/noticias/1303237-projeto-cria-incentivos-para-a-abate-de-gado-jovem-de-alta-qualidade",
-   "data": "2026-09-18T11:35+00:00",
-   "fonte": "camara",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Segundo o autor, objetivo é incentivar a produção eficiente e com menor impacto ecológico"
-  },
-  {
-   "id": "n-8ada3037b7",
-   "titulo": "Lula propõe criar Ministério da Segurança e aumento real do mínimo",
-   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-09/lula-propoe-criar-ministerio-da-seguranca-e-aumento-real-do-minimo",
-   "data": "2026-09-18T11:00+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [
-    "luiz-inacio-lula-da-silva"
-   ],
-   "resumo": "Na busca pela reeleição, o candidato do PT à Presidência da República, Luiz Inácio Lula da Silva, baseia parte de seu plano de governo nos feitos da gestão atual. Muitas propostas visam dar continuidade a políticas adotadas nos últimos quatro anos ou aprofundá-las, com mais investimentos ou alcance . >> Veja a íntegra do documento: Plano de governo Luiz Inácio Lula da Silva Notícias relacionadas: Pelo PT, Lula busca reeleição com foco em pautas sociais. A Agência Brasil publica até domingo (20) matérias com os programas de governo de todos os candidatos à Presidência nas eleições deste ano. Os"
-  },
-  {
-   "id": "n-7070eb1574",
-   "titulo": "Leonardo Avalanche quer reduzir impostos e zerar fila do SUS",
-   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-09/leonardo-avalanche-quer-reduzir-impostos-e-zerar-fila-do-sus",
-   "data": "2026-09-18T10:45+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "O programa de Leonardo Avalanche, do PRTB, para o cargo de presidente da República propõe o que chama de reconstrução nacional, com a promessa de transformar o Brasil em uma “economia mais dinâmica, produtiva e voltada ao empreendedorismo.” O plano propõe, entre outros pontos, reduzir impostos e zerar a fila do Sistema Único de Saúde. >> Veja a íntegra do documento: Plano de governo Leonardo Avalanche Notícias relacionadas: PRTB troca Marçal por Leonardo Avalanche na disputa à presidência. A Agência Brasil publica até domingo (20) matérias com os programas de governo de todos os candidatos à P"
-  },
-  {
-   "id": "n-25a8c2175e",
-   "titulo": "Flávio Bolsonaro propõe enxugar Estado e endurecer ações de segurança",
-   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-09/flavio-bolsonaro-propoe-enxugar-estado-e-endurecer-acoes-de-seguranca",
-   "data": "2026-09-18T10:15+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [
-    "flavio-bolsonaro"
-   ],
-   "resumo": "O candidato a presidente da República Flávio Bolsonaro (PL) apresentou um plano de governo marcado por propostas de enxugar o Estado, digitalizar a economia, retomar desestatizações, além de enfrentar o crime por meio do aumento de penas e do encarceramento. >> Veja a íntegra do documento: Plano de governo Flávio Bolsonaro Notícias relacionadas: Filho mais velho de Bolsonaro, Flávio disputa a Presidência pelo PL. A Agência Brasil publica até domingo (20) matérias com os programas de governo de todos os candidatos à Presidência nas eleições deste ano. Os textos serão liberados seguindo a ordem "
-  },
-  {
-   "id": "n-a612e57f95",
-   "titulo": "PND 2026: candidato deve responder questionário até sábado",
-   "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-09/pnd-2026-candidato-deve-responder-questionario-ate-sabado",
-   "data": "2026-09-18T10:07+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Todos os inscritos na Prova Nacional Docente (PND) 2026 devem preencher, até as 23h59 deste sábado (19), no horário de Brasília, um questionário que reúne informações sobre o perfil do participante e o contexto de sua formação acadêmica. O preenchimento é obrigatório para que o participante possa visualizar o local onde realizará a prova neste domingo (20), entre 13h30 e 19h. Notícias relacionadas: PND 2026 tem adesão de 2.007 municípios e 23 estados. PND 2026: participantes farão prova neste domingo em todo o país. Os candidatos estarão distribuídos em salas de aplicação em mais de 800 municí"
-  },
-  {
-   "id": "n-23f1ad6b4f",
-   "titulo": "Instituto faz comparativo de 228 indicadores dos estados brasileiros",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/instituto-faz-comparativo-de-228-indicadores-dos-estados-brasileiros",
-   "data": "2026-09-18T02:05+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Uma iniciativa do Instituto Mobilidade e Desenvolvimento Social (IMDS), lançada nesta quinta-feira (17), reúne dados comparativos de todas as 27 unidades da federação brasileira baseados em 228 indicadores. Os dados são distribuídos em 12 temas: ambiente de negócios; assistência social; atividade econômica; distribuição de renda e pobreza; educação; situação fiscal; habitação; meio ambiente; mercado de trabalho; mobilidade social; saúde e segurança. Em educação, a iniciativa, chamada IMDS – Eleições: Panorama Estadual , por exemplo, mostra que no estado do Ceará, o percentual de alunos do 2º a"
-  },
-  {
-   "id": "n-4568674209",
-   "titulo": "Plataforma reúne 228 indicadores para comparar estados brasileiros",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/plataforma-reune-228-indicadores-para-comparar-estados-brasileiros",
-   "data": "2026-09-18T02:05+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Uma iniciativa do Instituto Mobilidade e Desenvolvimento Social (IMDS), lançada nesta quinta-feira (17), reúne dados comparativos de todas as 27 unidades da federação brasileira baseados em 228 indicadores. Os dados são distribuídos em 12 temas: ambiente de negócios; assistência social; atividade econômica; distribuição de renda e pobreza; educação; situação fiscal; habitação; meio ambiente; mercado de trabalho; mobilidade social; saúde e segurança. Em educação, a iniciativa, chamada IMDS – Eleições: Panorama Estadual , por exemplo, mostra que no estado do Ceará, o percentual de alunos do 2º a"
-  },
-  {
-   "id": "n-9256a8ab40",
-   "titulo": "Brasil bate Colômbia e segue 100% no Sul-Americano masculino de vôlei",
-   "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-09/brasil-bate-colombia-e-segue-100-no-sul-americano-masculino-de-volei",
-   "data": "2026-09-18T01:05+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "A caminhada da seleção masculina de vôlei no Campeonato Sul-Americano, disputado no Rio de Janeiro, segue sem percalços. Nesta quinta-feira (17), os brasileiros chegaram à terceira vitória em três partidas, ao superarem a Colômbia por 3 sets a 0, parciais de 25/23, 25/14 e 25/16, após uma hora e 18 minutos de jogo no Maracanãzinho. Notícias relacionadas: Brasil vence Chile na estreia pelo Sul-Americano de vôlei masculino. Brasil vence a terceira e lidera Sul-Americano feminino de vôlei. O Brasil lidera a competição com os mesmos nove pontos da Argentina, mas fica a frente por ainda não ter ced"
-  },
-  {
-   "id": "n-0296f60914",
-   "titulo": "Bolão de Presidente Venceslau (SP) leva R$ 101 milhões na Mega-Sena",
-   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-09/bolao-de-presidente-venceslau-sp-leva-r-101-milhoes-na-mega-sena",
-   "data": "2026-09-18T00:53+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Um bolão com nove cotas feito em Presidente Venceslau (SP) acertou as seis dezenas do Concurso 3.059 da Mega-Sena sorteadas nesta quinta-feira (17). Os ganhadores receberão o prêmio de R$ 101.970.706,13. O bolão foi feito na lotérica Cantinho da Sorte e apostou sete números. Os números sorteados são: 01 - 02 - 07 - 18 - 33 - 35 98 apostas acertaram cinco dezenas e irão receber R$ 31.664,29 cada 6.697 apostas acertaram quatro dezenas e irão receber R$ 763,77 cada Apostas Para o próximo concurso, no domingo (20), o prêmio principal está estimado em R$ 28 milhões. As apostas podem ser feitas até "
-  },
-  {
-   "id": "n-fd33088cfd",
-   "titulo": "SP Open: após revés, Naná Silva dá volta por cima e avança nas duplas",
-   "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-09/sp-open-apos-reves-nana-silva-da-volta-por-cima-e-avanca-nas-duplas",
-   "data": "2026-09-18T00:36+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "O Brasil não tem mais representantes no torneio de simples do SP Open, principal competição de tênis feminino no país, que ocorre no Parque Villa-Lobos, na zona oeste de São Paulo. A paulista Nauhany Silva, a Naná, foi eliminada nas oitavas de final da chave individual no início da tarde desta quinta-feira (17). Horas depois, veio a redenção, ao lado da conterrânea Victória Barros, também 16 anos, com a classificação às quartas de final nas duplas. Notícias relacionadas: Tiantsoa Rakotomanga fica com título de simples do SP Open. Luisa Stefani e Timea Babos conquistam título de duplas no SP Op"
-  },
-  {
-   "id": "n-d1be78b7ff",
-   "titulo": "Veja como foi a quinta-feira (17) dos candidatos a presidente",
-   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-09/veja-como-foi-quinta-feira-17-dos-candidatos-presidente",
-   "data": "2026-09-18T00:17+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "A agenda dos presidenciáveis nesta quinta-feira (17) incluiu caminhadas, carreatas e visitas a feiras e instituições. >> Veja como foi o dia dos candidatos a presidente Samara Martins (UP) A candidata Samara Martins fez uma caminhada pela região central de São Paulo. Notícias relacionadas: Justiça Eleitoral rejeita cerca de 1,2 mil registros de candidatura. Pesquisa aponta que solidão e exaustão ampliam abstenção nas urnas. TRE-RJ distribui mais de 1 milhão de colas eleitorais para dia do voto. Wilson Grassi (Democrata) O candidato Wilson Grassi esteve na sede da Associação Brasileira dos Fabr"
   }
  ]
 }
