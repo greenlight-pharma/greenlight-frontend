@@ -1,6 +1,6 @@
 {
  "meta": {
-  "gerado_em": "2026-12-19T15:28+00:00",
+  "gerado_em": "2026-12-20T15:39+00:00",
   "gerado_por": "scripts/governo/agentes/agente_noticias.py",
   "janela_dias": 90,
   "fontes": [
@@ -31,8 +31,8 @@
    }
   ],
   "total_artigos": 4477,
-  "artigos_com_no": 1700,
-  "novos_nesta_rodada": 79,
+  "artigos_com_no": 1704,
+  "novos_nesta_rodada": 43,
   "artigos_por_fonte": {
    "agenciabrasil": 2564,
    "camara": 981,
@@ -45,22 +45,22 @@
  },
  "resumo": [
   {
-   "texto": "O Congresso Nacional aprovou a Lei Orçamentária Anual de 2027, com despesas de R$ 7,5 trilhões e cerca de R$ 69 bilhões em emendas parlamentares, valor criticado pelo presidente Lula.",
-   "artigo_id": "n-fb74ba3af9",
-   "no_id": "congresso"
+   "texto": "O Ministério da Fazenda informou que acolheu pedido de confederações empresariais e proporá ao Supremo Tribunal Federal acordo para adiar em 60 dias o cronograma de implementação da reforma tributária, previsto para 1º de janeiro de 2027.",
+   "artigo_id": "n-c536ab2ce4",
+   "no_id": "mf"
   },
   {
-   "texto": "O Supremo Tribunal Federal decidiu, por 7 votos a 3, manter o início da cobrança dos novos tributos da reforma tributária em 1º de janeiro de 2027.",
-   "artigo_id": "n-bf55488c6d",
+   "texto": "O presidente do Conselho Nacional de Justiça e do Supremo Tribunal Federal, Edson Fachin, criou a Câmara de Conformidade de Precatórios, órgão que resolverá controvérsias sobre esses pagamentos e poderá suspendê-los em alguns casos.",
+   "artigo_id": "n-4f02e69ac5",
+   "no_id": "cnj"
+  },
+  {
+   "texto": "O presidente do Supremo Tribunal Federal, Edson Fachin, enviou aos demais ministros proposta de primeiro código de conduta da Corte, elaborada pela ministra Cármen Lúcia.",
+   "artigo_id": "n-c19bf49b58",
    "no_id": "stf"
   },
   {
-   "texto": "O ministro Luiz Fux, do Supremo Tribunal Federal, homologou o acordo entre o Governo do Distrito Federal e a União para reestruturar o Banco de Brasília.",
-   "artigo_id": "n-c5c82b2e6a",
-   "no_id": "stf"
-  },
-  {
-   "texto": "A Advocacia-Geral da União ajuizou ação civil pública contra Meta e TikTok pela veiculação de anúncios pagos de sites de apostas após a proibição da atividade.",
+   "texto": "A Advocacia-Geral da União moveu ação civil pública contra Meta e TikTok pela veiculação de anúncios pagos de sites de apostas após a proibição da atividade.",
    "artigo_id": "n-5a95bc6596",
    "no_id": "agu"
   }
@@ -75,15 +75,15 @@
    },
    {
     "id": "tse",
-    "artigos": 245,
-    "peso": 107.56635132209745,
-    "ultima": "2026-12-18T13:41+00:00"
+    "artigos": 244,
+    "peso": 107.2171313532987,
+    "ultima": "2026-12-19T17:51+00:00"
    },
    {
     "id": "stf",
-    "artigos": 248,
-    "peso": 93.26413897000343,
-    "ultima": "2026-12-18T21:42+00:00"
+    "artigos": 253,
+    "peso": 95.01023881399719,
+    "ultima": "2026-12-19T20:54+00:00"
    },
    {
     "id": "camara",
@@ -99,14 +99,14 @@
    },
    {
     "id": "mec",
-    "artigos": 87,
-    "peso": 38.84500120315791,
-    "ultima": "2026-12-18T22:57+00:00"
+    "artigos": 89,
+    "peso": 39.54344114075541,
+    "ultima": "2026-12-20T11:32+00:00"
    },
    {
     "id": "caixa",
-    "artigos": 94,
-    "peso": 33.447554606409625,
+    "artigos": 93,
+    "peso": 33.098334637610876,
     "ultima": "2026-12-16T18:54+00:00"
    },
    {
@@ -140,34 +140,34 @@
     "ultima": "2026-12-19T11:09+00:00"
    },
    {
+    "id": "mf",
+    "artigos": 38,
+    "peso": 17.559146181413432,
+    "ultima": "2026-12-19T21:20+00:00"
+   },
+   {
     "id": "petrobras",
     "artigos": 47,
     "peso": 17.034216072868254,
     "ultima": "2026-12-18T22:20+00:00"
    },
    {
-    "id": "mf",
-    "artigos": 36,
-    "peso": 16.860706243815926,
-    "ultima": "2026-12-16T02:27:00+00:00"
-   },
-   {
     "id": "agu",
-    "artigos": 46,
-    "peso": 16.064118564742575,
-    "ultima": "2026-12-19T14:41+00:00"
-   },
-   {
-    "id": "inep",
-    "artigos": 41,
-    "peso": 14.938896260075742,
-    "ultima": "2026-12-16T19:08:00+00:00"
+    "artigos": 47,
+    "peso": 16.413338533541328,
+    "ultima": "2026-12-19T20:26+00:00"
    },
    {
     "id": "senado",
     "artigos": 28,
     "peso": 14.849858306258847,
     "ultima": "2026-12-18T12:32+00:00"
+   },
+   {
+    "id": "inep",
+    "artigos": 40,
+    "peso": 14.58967629127699,
+    "ultima": "2026-12-16T19:08:00+00:00"
    },
    {
     "id": "inss",
@@ -200,16 +200,16 @@
     "ultima": "2026-12-19T14:41+00:00"
    },
    {
+    "id": "cnj",
+    "artigos": 21,
+    "peso": 7.333619344773792,
+    "ultima": "2026-12-19T20:54+00:00"
+   },
+   {
     "id": "inmet",
     "artigos": 21,
     "peso": 7.333619344773792,
     "ultima": "2026-12-19T14:15+00:00"
-   },
-   {
-    "id": "cnj",
-    "artigos": 20,
-    "peso": 6.98439937597504,
-    "ultima": "2026-12-15T19:28+00:00"
    },
    {
     "id": "mte",
@@ -242,10 +242,10 @@
     "ultima": "2026-12-09T23:16+00:00"
    },
    {
-    "id": "cvm",
+    "id": "aeronautica",
     "artigos": 11,
-    "peso": 5.083174735440123,
-    "ultima": "2026-12-01T18:49:00+00:00"
+    "peso": 5.083174735440122,
+    "ultima": "2026-12-15T23:44+00:00"
    }
   ],
   "pessoas": [
@@ -261,8 +261,8 @@
     "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Foto_oficial_de_Luiz_In%C3%A1cio_Lula_da_Silva_%28estreita%29.jpg?width=160",
     "foto_fonte": "https://www.wikidata.org/wiki/Q37181",
     "artigos": 375,
-    "peso": 161.9339779064744,
-    "ultima": "2026-12-19T01:59+00:00"
+    "peso": 161.93397790647444,
+    "ultima": "2026-12-20T14:48+00:00"
    },
    {
     "id": "davi-alcolumbre",
@@ -365,9 +365,9 @@
     "uf": null,
     "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Luiz_Edson_Fachin-12-05.2015.jpg?width=160",
     "foto_fonte": "https://www.wikidata.org/wiki/Q10320705",
-    "artigos": 62,
-    "peso": 22.89339314417648,
-    "ultima": "2026-12-18T15:59+00:00"
+    "artigos": 63,
+    "peso": 23.242613112975228,
+    "ultima": "2026-12-19T20:54+00:00"
    },
    {
     "id": "astronauta-marcos-pontes",
@@ -612,6 +612,205 @@
   ]
  },
  "artigos": [
+  {
+   "id": "n-f66c7032e4",
+   "titulo": "Lula comemora nova escala 5x2 e admite possíveis dificuldades pontuais",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-comemora-nova-escala-5x2-e-admite-possiveis-dificuldades-pontuais",
+   "data": "2026-12-20T14:48+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [
+    "luiz-inacio-lula-da-silva"
+   ],
+   "resumo": "O presidente Luiz Inácio Lula da Silva comemorou neste domingo (20) a entrada em vigor da escala 5x2, que substitui o antigo modelo de seis dias de trabalho semanais por um de folga, e admitiu que a mudança pode provocar dificuldades pontuais em alguns setores. A mudança começou a valer na última quarta-feira (16). “Sei que vai haver problemas em algumas categorias, mas, qualquer problema que tiver, o Ministério do Trabalho e os sindicatos estão preparados para sentar com os empresários e encontrar a solução. Não tem problema que não tenha solução\", declarou Lula neste domingo (20), durante um"
+  },
+  {
+   "id": "n-1bbd9cb63f",
+   "titulo": "Uso do termo “tia” cresce apesar de lei que reconhece professores",
+   "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/uso-do-termo-tia-cresce-apesar-de-lei-que-reconhece-professores",
+   "data": "2026-12-20T14:41+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Cheia de planos e empolgada com o primeiro emprego como professora da educação infantil, Maria* trocou o sorriso por uma expressão de decepção no primeiro dia de aula, no ano passado. A diretora, desde o começo, a chama de “tia” ou “bonitinha”. “Falou que eu iria brincar muito com minha turminha. Eu esperava que a escola me visse como professora”, lamenta. Notícias relacionadas: Doutor Cria quer ser professor e ajudar mais pessoas “das quebradas” . Professores fazem ato em Brasília contra redução de disciplinas. Como ela considera o trabalho muito gratificante, nunca reclamou do tratamento da "
+  },
+  {
+   "id": "n-6e55cb4a2d",
+   "titulo": "Sonoridades de Brasília embalam programa Meu Pedaço do Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/sonoridades-de-brasilia-embalam-programa-meu-pedaco-do-brasil",
+   "data": "2026-12-20T14:16+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "O sétimo programa inédito da nova temporada de Meu Pedaço do Brasil , que vai ao ar neste domingo (20), às 18h30, na TV Brasil , mostra que Brasília ainda vibra ao som do rock dos anos 1980, mas aprendeu a cultuar outros ritmos. Choro, forró, funk, piseiro e música eletrônica completam a playlist no episódio Brasília Musical . Notícias relacionadas: TV Brasil passa a exibir Caminhos da Reportagem aos sábados. Seleção TV Brasil 2027 é lançado em Salvador com R$ 70 milhões do FSA. Caminhos da Reportagem, da TV Brasil, vence prêmio FEAC de Jornalismo. A produção documental apresentada por Bruno B"
+  },
+  {
+   "id": "n-23c7a0fe25",
+   "titulo": "Espetáculo natalino no Recife ressalta elementos da cultura nordestina",
+   "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/espetaculo-natalino-no-recife-ressalta-elementos-da-cultura-nordestina",
+   "data": "2026-12-20T13:21+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Sem Papai Noel, renas, culto à neve ou outros elementos da cultura estrangeira, o espetáculo Baile do Menino Deus: Uma brincadeira de Natal será encenado de 23 a 25 de dezembro, recheado de nordestinidade. As apresentações ocorrem a céu aberto, sempre a partir das 20h, no Marco Zero, no Centro do Recife. O acesso é gratuito. O público pode conferir a atração também pelo Youtube . Notícias relacionadas: Réveillon da Paulista terá shows de Joelma, Alcione, Péricles e Jão. Seleção TV Brasil 2027 é lançado em Salvador com R$ 70 milhões do FSA. Ocupação Luiz Gonzaga é aberta ao público nesta quinta"
+  },
+  {
+   "id": "n-46331d2d2c",
+   "titulo": "Presente de Natal: vencedores do Jabuti compartilham dicas de livros",
+   "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/presente-de-natal-vencedores-do-jabuti-compartilham-dicas-de-livros",
+   "data": "2026-12-20T11:32+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "mec"
+   ],
+   "pessoas": [],
+   "resumo": "Com a chegada das festas de fim de ano, os livros ganham espaço entre as opções de presentes para o Natal e para confraternizações de amigo secreto. Com tantos títulos nas prateleiras e nas livrarias online, é difícil saber por onde começar e acertar na escolha para cada perfil de leitor. Para ajudar nessa seleção, a Agência Brasil convidou autores brasileiros vencedores do Prêmio Jabuti 2026 para abrir suas estantes e compartilhar suas indicações de leituras. Notícias relacionadas: MEC Livros libera retrospectiva para usuário rever leituras do ano. Encontro no Rio debate futuro da literatura "
+  },
+  {
+   "id": "n-b115262f96",
+   "titulo": "Conversa com o Autor encerra 2026 com especial poético na Rádio MEC",
+   "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/conversa-com-o-autor-encerra-2026-com-especial-poetico-na-radio-mec",
+   "data": "2026-12-20T11:01+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "mec"
+   ],
+   "pessoas": [],
+   "resumo": "Um especial poético preparado como presente de fim de ano para os ouvintes marca o último episódio da temporada de 2026 do Conversa com o Autor . Na edição que a Rádio MEC leva ao ar neste domingo (20), às 12h30, a apresentadora Katy Navarro comanda uma seleção de leituras para festejar o Natal, o Ano Novo e as 36 edições com autores e autoras brasileiras que passaram pelo programa ao longo do ano. A homenagem ganha forma por meio de versos de grandes nomes da literatura nacional, como Mário Quintana, Cora Coralina, Graça Graúna, Márcia Kambeba, Conceição Evaristo, Solano Trindade, Manoel de B"
+  },
+  {
+   "id": "n-db6a4f0ea1",
+   "titulo": "Setor produtivo elogia adiamento da reforma tributária pelo governo",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
+   "data": "2026-12-19T21:20+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "mf"
+   ],
+   "pessoas": [],
+   "resumo": "As entidades representativas dos principais setores da economia elogiaram o governo neste sábado (19) por aceitar o adiamento da implementação da reforma tributária. Mais cedo, o Ministério da Fazenda informou que concordou em postergar o cronograma de implementação em 60 dias . “Um gesto responsável e de atenção às reivindicações do setor produtivo”, disseram em nota conjunta as confederações nacionais da Indústria (CNI), do Comércio de Bens, Serviços e Turismo (CNC), da Agricultura e Pecuária do Brasil (CNA) e do Transporte (CNT) . Notícias relacionadas: Governo aceita aumentar período de te"
+  },
+  {
+   "id": "n-009f097462",
+   "titulo": "Avião monomotor com propaganda cai no mar e piloto se salva no Rio",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/aviao-monomotor-com-propaganda-cai-no-mar-e-piloto-se-salva-no-rio",
+   "data": "2026-12-19T21:06+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Um avião monomotor caiu no mar no início da tarde deste sábado (19) perto do Forte de Copacabana, na orla da zona sul do Rio de Janeiro. A aeronave voava na região com anúncios publicitários direcionados aos banhistas e frequentadores das praias. O Corpo de Bombeiros informou que foi acionado pouco depois das 12h para atender à ocorrência, que foi nas proximidades da Praia do Diabo, no Arpoador. Notícias relacionadas: Crea-RJ fiscaliza preparativos do réveillon na Praia de Copacabana. Oscar do Turismo: Rio é eleito melhor destino de praia sul-americano. Acesso às praias do Rio terá controle e "
+  },
+  {
+   "id": "n-4f02e69ac5",
+   "titulo": "Fachin cria colegiado com poder de suspender pagamento de precatórios",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios",
+   "data": "2026-12-19T20:54+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "cnj",
+    "stf"
+   ],
+   "pessoas": [
+    "edson-fachin"
+   ],
+   "resumo": "O presidente do Conselho Nacional de Justiça (CNJ) e do Supremo Tribunal Federal (STF), ministro Edson Fachin, criou nesta sexta-feira (18) a Câmara de Conformidade de Precatórios, novo órgão que resolverá controvérsias a respeito desses pagamentos. Em alguns casos, o novo colegiado terá o poder para suspender a inclusão no orçamento ou o desembolso de um precatório, que sairá da fila cronológica de quitação . Notícias relacionadas: CNJ e BC assinam acordo para disciplinar pagamento de precatórios. Dino defende investigação sobre precatórios pagos irregularmente . Ajuste fiscal eleva previsão "
+  },
+  {
+   "id": "n-c536ab2ce4",
+   "titulo": "Governo aceita aumentar período de testes da reforma tributária",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
+   "data": "2026-12-19T20:26+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "agu",
+    "stf",
+    "mf"
+   ],
+   "pessoas": [],
+   "resumo": "O Ministério da Fazenda informou neste sábado (19) que acolheu o pedido das confederações nacionais representativas de todos os setores econômicos do país para propor ao Supremo Tribunal Federal (STF) um acordo nos processos que questionam o início da reforma tributária, marcado para 1º de janeiro de 2027. A decisão foi tomada em conjunto com a Advocacia-Geral da União e o Comitê Gestor do Imposto sobre Bens e Serviços (IBS), representante dos estados. Notícias relacionadas: STF mantém início da reforma tributária em janeiro de 2027. Reforma tributária: Senado aprova CBS de 10,5% para 2027. Er"
+  },
+  {
+   "id": "n-3fceb1e0cb",
+   "titulo": "Brasil deve registrar menor número de casos de malária em 48 anos",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-deve-registrar-menor-numero-de-casos-de-malaria-em-48-anos",
+   "data": "2026-12-19T19:51+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "O Brasil deve encerrar 2026 com o menor número de casos de malária dos últimos 48 anos, segundo balanço apresentado durante a Reunião Nacional de Malária, realizada em Brasília nos dias 17 e 18 de dezembro. Até 8 de dezembro, foram contabilizados cerca de 95,6 mil casos. O número indica a possibilidade de o país fechar o ano com menos de 100 mil notificações. Em 2025, o país registrou aproximadamente 118 mil casos, uma queda de 15% em relação ao ano anterior e o menor número dos últimos 47 anos. Caso a tendência de redução continue, o Brasil poderá alcançar a eliminação da doença até 2035. Not"
+  },
+  {
+   "id": "n-60c5903a77",
+   "titulo": "STF condena ex-assessor de Moraes a 11 anos de prisão",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-condena-ex-assessor-de-moraes-11-anos-de-prisao",
+   "data": "2026-12-19T17:51+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "tse",
+    "stf"
+   ],
+   "pessoas": [],
+   "resumo": "A Primeira Turma do Supremo Tribunal Federal (STF) decidiu condenar Eduardo Tagliaferro, ex-assessor do Tribunal Superior Eleitoral (TSE), a 11 anos e 4 meses de prisão, no processo que apura o vazamento de informações judiciais sigilosas. O ex-assessor foi condenado por quatro crimes: violação de sigilo funcional, coação no curso do processo, obstrução de investigações sobre organização criminosa e tentativa de abolição do Estado Democrático de Direito. Notícias relacionadas: Moraes revoga prisão de ex-chefe da Polícia Civil do Rio. Dosimetria já reduziu penas de 107 condenados por atos golpi"
+  },
+  {
+   "id": "n-d8c7ff2655",
+   "titulo": "Brasil adere à Carta Internacional de Dados Abertos",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/brasil-adere-carta-internacional-de-dados-abertos",
+   "data": "2026-12-19T17:31+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "O Brasil aderiu à Carta Internacional de Dados Abertos, iniciativa voltada à ampliação do acesso a registros governamentais e ao fortalecimento das ações de transparência pública. Com a adesão, o país passa a ser o 30º integrante formal de uma comunidade de nações e especialistas que trabalham para melhorar a disponibilidade, o acesso, a qualidade e o reúso de dados, abrindo espaço para projetos de colaboração internacional entre governos e sociedade civil. Segundo a Secretaria de Comunicação da Presidência da República, a decisão reforça o compromisso do governo federal de avançar na Política"
+  },
+  {
+   "id": "n-9cb70a2d27",
+   "titulo": "Moraes revoga prisão de ex-chefe da Polícia Civil do Rio",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-revoga-prisao-de-ex-chefe-da-policia-civil-do-rio",
+   "data": "2026-12-19T17:08+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "stf"
+   ],
+   "pessoas": [],
+   "resumo": "O delegado Marcos Vinicius Amim, ex-secretário de Polícia Civil do Rio de Janeiro, teve a prisão revogada por decisão do ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF). Ele deixou a Cadeia Pública Constantino Cokotós, em Niterói, na Região Metropolitana do Rio, neste sábado (19) pela manhã. O alvará de soltura foi expedido na sexta-feira (18), convertendo a prisão preventiva em liberdade provisória com medidas cautelares, como o uso de tornozeleira eletrônica. Notícias relacionadas: STF fará audiência para discutir reparação a vítimas de Brumadinho. Dosimetria já reduziu penas"
+  },
+  {
+   "id": "n-aeb2a82e70",
+   "titulo": "Dosimetria já reduziu penas de 107 condenados por atos golpistas",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dosimetria-ja-reduziu-penas-de-107-condenados-por-atos-golpistas",
+   "data": "2026-12-19T16:35+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "stf"
+   ],
+   "pessoas": [],
+   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), despachou neste sábado (19) a revisão das penas de mais 40 condenados pelos atos golpistas de 8 de janeiro de 2023, quando apoiadores do ex-presidente Jair Bolsonaro invadiram e depredaram as sedes dos Três Poderes, em Brasília. Somados aos 30 processos despachados na sexta-feira (18) e aos 37 na quinta-feira (17), chegam a 107 as penas revisadas para baixo por Moraes . A análise é feita com prioridade para condenados presos e aqueles com as menores penas, informou o gabinete do ministro. Todas as decisões podem ser encontradas"
+  },
+  {
+   "id": "n-eef9d63afc",
+   "titulo": "STF fará audiência para discutir reparação a vítimas de Brumadinho",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-voltara-ao-caso-brumadinho-no-dia-em-que-o-desatre-fara-8-anos",
+   "data": "2026-12-19T16:16+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "stf",
+    "stj"
+   ],
+   "pessoas": [],
+   "resumo": "O ministro Gilmar Mendes, do Supremo Tribunal Federal (STF), marcou uma audiência sobre a reparação às vítimas do rompimento de barragens de rejeitos da Vale, em Brumadinho (MG), para 25 de janeiro, quando o crime ambiental completa oito anos. Um dos maiores desastres ambientais do país, o colapso das barragens do Córrego do Feijão é também considerado o maior acidente de trabalho já registrado no Brasil. De acordo com os números oficiais, 272 pessoas morreram, incluindo dois bebês e duas grávidas . Notícias relacionadas: Brumadinho: STJ autoriza retomada de ação contra ex-presidente da Vale. "
+  },
+  {
+   "id": "n-38d494ff1b",
+   "titulo": "Moraes concede prisão domiciliar humanitária a Rodrigo Bacellar",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-concede-prisao-domiciliar-humanitaria-rodrigo-bacellar",
+   "data": "2026-12-19T15:34+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "stf"
+   ],
+   "pessoas": [],
+   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), autorizou que o ex-presidente da Assembleia Legislativa do Rio de Janeiro (Alerj) Rodrigo Bacellar (União Brasil) passe a cumprir prisão domiciliar humanitária. A decisão considera a necessidade de acompanhamento médico regular após uma cirurgia bariátrica. Segundo relatório de uma junta médica apresentado no processo, Bacellar precisa monitorar regularmente os níveis de eletrólitos, vitaminas e lipídios no sangue, além de receber acompanhamento nas áreas de endocrinologia, cirurgia bariátrica e psiquiatria. Para Moraes, o esta"
+  },
   {
    "id": "n-255c4355a6",
    "titulo": "Turistas estrangeiros gastaram recorde de R$ 55,5 bi no Brasil em 2026",
@@ -51842,194 +52041,6 @@
    ],
    "pessoas": [],
    "resumo": "O Exército brasileiro coordena, esta semana, exercício, com o objetivo de preparar o país para o enfrentamento de ataques cibernéticos . O simulado é promovido pelo Comando de Defesa Cibernética da força, em parceria com a Marinha e a Força Aérea Brasileira (FAB) . A ação ocorre, entre esta segunda (21) e sexta-feira (25), simultaneamente em Brasília e em outras seis cidades: Rio de Janeiro; Manaus; Belém; Recife; São Paulo; Curitiba. Notícias relacionadas: Rússia relata ataques cibernéticos ao sistema eleitoral. Analistas veem risco de ação cibernética de EUA e bigtechs em eleições. É a oitav"
-  },
-  {
-   "id": "n-9a1ee09883",
-   "titulo": "Veja como foi o fim de semana dos candidatos a presidente",
-   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-09/veja-como-foi-o-fim-de-semana-dos-candidatos-presidente-0",
-   "data": "2026-09-20T21:15+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Neste final de semana, os candidatos à Presidência da República visitaram os estados de São Paulo, Minas Gerais, Rio de Janeiro e Santa Catarina, onde participaram de atos de campanha, caminhadas e entrevistas. Entre os temas abordados estiveram as prioridades para a saúde, mudanças no sistema prisional, o combate ao crime organizado, direitos do trabalhador, empreendedorismo e a proibição das bets. >> Veja como foi o fim de semana dos presidenciáveis: Augusto Cury (Avante) Notícias relacionadas: Candidatos não poderão ser presos a partir deste sábado. Justiça Eleitoral rejeita cerca de 1,2 mi"
-  },
-  {
-   "id": "n-02a1d33c7c",
-   "titulo": "Mulher de Moraes nega vínculo pessoal com Vorcaro em viagem de jatinho",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-09/mulher-de-moraes-nega-vinculo-em-viagem-de-jatinho-ligado-vorcaro",
-   "data": "2026-09-20T17:04+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "stf",
-    "cvm"
-   ],
-   "pessoas": [],
-   "resumo": "O escritório de advocacia Barci de Moraes afirmou neste domingo (20) que não há vínculos pessoais nas contratações de viagens de táxi aéreo para os profissionais da banca. A manifestação foi divulgada após a coluna do jornalista Lauro Jardim, de O Globo , publicar um vídeo que mostra o desembarque do ministro do Supremo Tribunal Federal (STF) Alexandre de Moares e sua esposa, Viviane Barci, sócia do escritório, no aeroporto Santos Dumond, no Rio de Janeiro, em 22 de agosto de 2025. Notícias relacionadas: Dino cita Master e determina revisão de regras da CVM. Defesa de Daniel Vorcaro pede revog"
-  },
-  {
-   "id": "n-0f491ffad1",
-   "titulo": "Fragmentação de dados dificulta prevenção de feminicídios",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-09/fragmentacao-de-dados-dificulta-prevencao-de-feminicidios",
-   "data": "2026-09-20T15:10+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Ameaças, agressões e descumprimentos de medidas protetivas frequentemente aparecem antes de um feminicídio. No entanto, especialistas avaliam que a fragmentação dos serviços de atendimento a vítimas de violência faz com que oportunidades de intervenção sejam perdidas e que sinais conhecidos pelo Estado acabem, em muitos casos, em mortes que poderiam ter sido evitadas. Para a promotora Silvia Chakian, do Ministério Público de São Paulo (MP-SP), as diferentes instituições que trabalham no combate à violência e no atendimento às vítimas precisam atuar de forma integrada, como acontece, por exempl"
-  },
-  {
-   "id": "n-63248a47e9",
-   "titulo": "Mega-Sena acumula e pagará R$ 32 milhões na terça; confira dezenas",
-   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-09/mega-sena-acumula-e-pagara-r-32-milhoes-na-terca-confira-dezenas",
-   "data": "2026-09-20T14:55+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "caixa"
-   ],
-   "pessoas": [],
-   "resumo": "Ninguém acertou as seis dezenas da Mega-Sena do Concurso 3060 que foram sorteadas na manhã de hoje (20) no Espaço da Sorte, na capital paulista. Os números foram: 06-15-23-36-37-38. Segundo a Caixa, 54 apostas acertaram cinco dezenas e devem receber um prêmio de R$ 32.111,66. Outras 3.075 apostas acertaram quatro números e vão receber R$ 929,52. Como não houve ganhador, o prêmio ficou acumulado para o próximo sorteio, que ocorrerá na próxima terça-feira (22). A estimativa da Caixa é de que o próximo sorteio pague um prêmio de R$ 32 milhões."
-  },
-  {
-   "id": "n-4a69bd3199",
-   "titulo": "Dino cita Master e determina revisão de regras da CVM",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-09/dino-cita-master-e-determina-revisao-de-regras-da-cvm",
-   "data": "2026-09-20T14:35+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "cvm",
-    "stf"
-   ],
-   "pessoas": [],
-   "resumo": "O ministro Flávio Dino, do Supremo Tribunal Federal (STF), determinou neste domingo (20) que o governo federal promova a avaliação técnica e reapreciação das regras normativas da Comissão de Valores Mobiliários (CVM), órgão responsável pela fiscalização do mercado de capitais. O prazo para cumprimento da decisão é de 90 dias. A CVM é uma autarquia federal que regula, fiscaliza e desenvolve o mercado de capitais no país. Notícias relacionadas: CVM multa Vorcaro em R$ 20 milhões por fraude em fundo imobiliário. Dino determina plano emergencial de reestruturação da CVM. Senadores cobram CVM por s"
-  },
-  {
-   "id": "n-f471410548",
-   "titulo": "Cinco pessoas morrem em acidente com ônibus no interior de SP",
-   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-09/cinco-pessoas-morrem-em-acidente-com-onibus-no-interior-de-sp",
-   "data": "2026-09-20T14:07+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Um acidente envolvendo um ônibus provocou a morte de pelo menos cinco pessoas na manhã de hoje (20) na Rodovia Doutor Avelino Júnior (SP-052), na cidade de Cruzeiro, no interior paulista. Segundo informações preliminares do Corpo de Bombeiros, o ônibus transportava 48 pessoas e caiu em uma ribanceira . O acidente ocorreu por volta das 5h15 da manhã de hoje. Notícias relacionadas: CNH vencida entre junho e setembro tem validade extra até dezembro. Inmet prevê final de semana de chuvas nas regiões Sul e Sudeste. Por meio de nota publicada em suas redes sociais, a prefeitura de Cruzeiro informou "
-  },
-  {
-   "id": "n-48d7a05953",
-   "titulo": "TSE suspende campanha de Deltan ao Senado pelo Paraná",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-09/tse-suspende-campanha-de-deltan-ao-senado-pelo-parana",
-   "data": "2026-09-20T13:45+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "tse"
-   ],
-   "pessoas": [],
-   "resumo": "O ministro Floriano de Azevedo Marques, do Tribunal Superior Eleitoral (TSE), decidiu suspender a campanha eleitoral do candidato ao Senado pelo Paraná Deltan Dallagnol (Novo). Pela decisão liminar, proferida na noite deste sábado (19), os atos de campanha devem ser suspensos até decisão final do tribunal. Notícias relacionadas: Candidatos não poderão ser presos a partir deste sábado. Justiça Eleitoral rejeita cerca de 1,2 mil registros de candidatura. Dallagnol divulga sigilo fiscal de Zanin, que pede responsabilização. As aparições do candidato no horário eleitoral gratuito no rádio e na TV "
-  },
-  {
-   "id": "n-5d09e4e55a",
-   "titulo": "Filme cearense Feito Pipa representa Brasil na disputa pelo Oscar",
-   "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-09/filme-cearense-feito-pipa-representa-brasil-na-disputa-pelo-oscar",
-   "data": "2026-09-20T13:30+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Um menino de 11 anos que vive com a avó no interior do Ceará enfrenta a doença da cuidadora e o medo de ser obrigado a morar com o pai. Essa é a história de Feito Pipa , filme dirigido por Allan Deberton que vai representar o Brasil na disputa por uma indicação ao prêmio de Melhor Filme Internacional no Oscar de 2027. O longa é protagonizado por Yuri Gomes, que interpreta o menino Gugu, e Teca Pereira, que vive a avó Dilma. Nas redes sociais, Yuri comemorou a escolha do filme para representar o Brasil. “Estou imensamente feliz em saber que Feito Pipa foi o filme escolhido para representar o ci"
-  },
-  {
-   "id": "n-a8fddbe627",
-   "titulo": "Após dias de chuva, Rio tem fim de semana com tempo mais firme e calor",
-   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-09/apos-dias-de-chuva-rio-tem-fim-de-semana-com-tempo-mais-firme-e-calor",
-   "data": "2026-09-20T13:25+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Depois de ter chovido em 13 dos primeiros 15 dias de setembro, o final de semana dos cariocas e fluminense é de céu parcialmente nublado, com o sol aparecendo e a temperatura máxima prevista para este domingo (20) 32º C neste domingo (20) . No sábado, o sol apareceu e muita gente aproveitou para passar o dia na praia, com a máxima atingindo os 29º C. De acordo com o Sistema Alerta Rio, neste domingo (20), o céu irá variar entre parcialmente nublado a nublado e há previsão de chuva fraca durante a noite. Os ventos estarão entre moderados a ocasionalmente fortes (de 18,5km/h a 51,9km/h), princip"
-  },
-  {
-   "id": "n-5c1de0039e",
-   "titulo": "Produções com artistas negros ganham espaço, mas desigualdade resiste",
-   "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-09/producoes-com-artistas-negros-ganham-espaco-mas-desigualdade-resiste",
-   "data": "2026-09-20T12:59+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Além do filme Feito Pipa , do diretor Allan Deberton, escolhido para representar o Brasil na busca por uma indicação ao Oscar no ano que vem, outros dois longas de narrativas negras faziam parte da lista de seis obras pré-selecionadas. Os outros dois filmes da lista eram Vicentina Pede Desculpas , de Gabriel Martins, e Nosso Segredo , de Grace Passô, ambos diretores negros. Notícias relacionadas: Filme Feito Pipa é escolhido para representar Brasil no Oscar 2027. Festival de Brasília do Cinema Brasileiro começa nesta sexta-feira. “São histórias que emocionam, desafiam convenções e conquistam e"
-  },
-  {
-   "id": "n-adc13bbcc2",
-   "titulo": "Rádio Nacional exibe Corinthians x Fluminense neste domingo",
-   "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-09/radio-nacional-exibe-corinthians-x-fluminense-neste-domingo",
-   "data": "2026-09-20T12:30+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "A Rádio Nacional leva ao ar, neste domingo (20), a partida válida pela 28ª rodada da Série A do Brasileirão 2026, entre Corinthians e Fluminense. As equipes duelam pelos três pontos cruciais no gramado da Neo Química Arena, em São Paulo (SP). A transmissão na emissora pública tem início às 15h30. Terminada a 27ª rodada, o Corinthians figura na 14ª posição da tabela, após ter perdido para o Flamengo por 2 a 1 no domingo (13). O Fluminense aparece em situação melhor, na 5ª colocação, mas perdeu a última partida contra o Atlético-MG por 3 a 1, no sábado (12). Notícias relacionadas: Brasil vence V"
-  },
-  {
-   "id": "n-030fbecc76",
-   "titulo": "Saiba como manifestar intenção de doar órgãos por meio de cartórios",
-   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-09/saiba-como-manifestar-intencao-de-doar-orgaos-por-meio-de-cartorios",
-   "data": "2026-09-20T12:20+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Mais de 32 mil brasileiros já utilizaram cartórios de notas para manifestar formalmente a intenção de doar órgãos, desde o lançamento da Autorização Eletrônica de Doação de Órgãos (Aedo), em 2024. O assunto ganha importância durante o Setembro Verde, mês dedicado à conscientização sobre a doação de órgãos, em um país onde mais de 49 mil pessoas aguardam atualmente por um transplante. Notícias relacionadas: Brasileirão terá campanha de conscientização sobre doação de órgãos. Taxa média de recusa de doação de órgãos pelos familiares é 45% . Segundo o Colégio Notarial do Brasil – Conselho Federal"
-  },
-  {
-   "id": "n-3b051abcb8",
-   "titulo": "ONU: Lula apoiará multilateralismo e reforma do Conselho de Segurança",
-   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-09/onu-lula-apoiara-multilateralismo-e-reforma-do-conselho-de-seguranca",
-   "data": "2026-09-20T11:50+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [
-    "luiz-inacio-lula-da-silva"
-   ],
-   "resumo": "O presidente Luiz Inácio Lula da Silva embarca neste domingo (20) para Nova York, nos Estados Unidos (EUA), onde participará da 81ª Assembleia Geral da Organização das Nações Unidas (ONU). No tradicional discurso de abertura na seção de alto nível da assembleia, o presidente deve ressaltar a importância do multilateralismo , uma das linhas centrais da política externa brasileira, em um cenário marcado pela multiplicação de conflitos internacionais. Notícias relacionadas: Lula rebate Trump ao falar sobre retomada de territórios no Rio. Lula também deverá defender a negociação como caminho para "
-  },
-  {
-   "id": "n-b1e822e902",
-   "titulo": "Wilson Grassi defende imposto único e mais rigor contra facções",
-   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-09/wilson-grassi-defende-imposto-unico-e-mais-rigor-contra-faccoes",
-   "data": "2026-09-20T11:30+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "tse"
-   ],
-   "pessoas": [],
-   "resumo": "O candidato à Presidência da República Wilson Grassi, do Partido Democrata, protocolou no Tribunal Superior Eleitoral (TSE) o programa de governo intitulado Brasil em Primeiro Lugar . O documento de 58 páginas é dividido em uma carta ao eleitor e 14 eixos de propostas, além de um cronograma de realização para os 100 primeiros dias de um eventual governo. >> Veja a íntegra do documento: Plano de governo Wilson Grassi Notícias relacionadas: Democrata tem veterinário Wilson Grassi na disputa presidencial. A Agência Brasil publicou matérias com os programas de governo de todos os candidatos à Pres"
-  },
-  {
-   "id": "n-f8ce9765d0",
-   "titulo": "Samara Martins propõe dobrar salário mínimo e instituir escala 4x3",
-   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-09/samara-martins-propoe-dobrar-salario-minimo-e-instituir-escala-4x3",
-   "data": "2026-09-20T11:15+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Sob o título Unidade Popular pelo Socialismo , o programa de governo da candidata a presidente Samara Martins, do partido Unidade Popular (UP), apresenta explicitamente um projeto de transformação estrutural do modelo econômico e político brasileiro. O objetivo declarado no documento é superar as desigualdades do capitalismo e construir uma sociedade socialista. >> Veja a íntegra do documento: Plano de governo Samara Martins Notícias relacionadas: Samara Martins é a candidata do Unidade Popular ao pleito presidencial. A Agência Brasil publicou matérias com os programas de governo de todos os c"
-  },
-  {
-   "id": "n-caf1ee2518",
-   "titulo": "Mais de 625 mil pessoas fazem a Prova Nacional Docente neste domingo",
-   "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-09/mais-de-625-mil-pessoas-fazem-prova-nacional-docente-neste-domingo",
-   "data": "2026-09-20T11:06+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "inep"
-   ],
-   "pessoas": [
-    "da-vitoria"
-   ],
-   "resumo": "Mais de 625 mil estudantes concluintes e formados em licenciatura de todo o país farão, neste domingo (20), a Prova Nacional Docente (PND). O resultado do exame pode ser usado em processos de seleção de professores por entes federativos que optarem por adotar a nota da PND. Para os alunos concluintes, a PND é considerada a avaliação teórica obrigatória do Exame Nacional de Desempenho dos Estudantes (Enade) das Licenciaturas, que, por sua vez, é um pré-requisito para a obtenção do diploma do curso de graduação. Notícias relacionadas: Inep muda locais de exame da PND em União da Vitória (PR). PN"
-  },
-  {
-   "id": "n-f54fae3366",
-   "titulo": "Zema propõe saída do Brics e redução de supersalários e de impostos",
-   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-09/zema-propoe-saida-do-brics-e-reducao-de-supersalarios-e-de-impostos",
-   "data": "2026-09-20T11:00+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "O programa de governo do candidato do partido Novo à Presidência da República, Romeu Zema, está dividido em 15 temas. Entre as medidas propostas pelo candidato estão a eliminação de supersalários para os agentes públicos, a redução das taxas de juros e de impostos sobre operações financeiras e a criação de um regime alternativo à Consolidação das Leis do Trabalho (CLT). >> Veja a íntegra do documento: Plano de governo Romeu Zema Notícias relacionadas: Mineiro Romeu Zema concorrerá à Presidência pelo Novo. A Agência Brasil publicou matérias com os programas de governo de todos os candidatos à P"
   }
  ]
 }
