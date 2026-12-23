@@ -1,6 +1,6 @@
 {
  "meta": {
-  "gerado_em": "2026-12-22T17:30+00:00",
+  "gerado_em": "2026-12-23T17:16+00:00",
   "gerado_por": "scripts/governo/agentes/agente_noticias.py",
   "janela_dias": 90,
   "fontes": [
@@ -30,222 +30,222 @@
     "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/RSS"
    }
   ],
-  "total_artigos": 4526,
-  "artigos_com_no": 1717,
-  "novos_nesta_rodada": 79,
+  "total_artigos": 4533,
+  "artigos_com_no": 1712,
+  "novos_nesta_rodada": 81,
   "artigos_por_fonte": {
-   "agenciabrasil": 2571,
-   "camara": 1007,
-   "senado": 939,
+   "camara": 1023,
+   "agenciabrasil": 2565,
+   "senado": 937,
    "stf": 5,
-   "planalto": 4
+   "planalto": 3
   },
   "ordem": "peso igual por fonte; contagem real de matérias",
   "resumo_por": "claude"
  },
  "resumo": [
   {
-   "texto": "O presidente Lula anunciou Audo Faleiro para o Ministério das Relações Exteriores e a permanência de Esther Dweck na Gestão e Inovação, Luiz Marinho no Trabalho e Margareth Portela na Saúde a partir de 5 de janeiro de 2027.",
-   "artigo_id": "n-720ffc97bf",
-   "no_id": "mre"
-  },
-  {
-   "texto": "O ministro Dias Toffoli, do Supremo Tribunal Federal, homologou acordo que adia de 1º de janeiro para 1º de março de 2027 o início da cobrança dos novos tributos da reforma tributária; após pedido de destaque de Flávio Dino, o caso irá ao plenário físico.",
-   "artigo_id": "n-7207e5b7c8",
-   "no_id": "stf"
-  },
-  {
-   "texto": "O Supremo Tribunal Federal aprovou, por unanimidade, súmula vinculante que exige demonstração de impacto orçamentário e compensação em propostas que ampliem gastos ou benefícios fiscais em todas as esferas.",
+   "texto": "O Supremo Tribunal Federal aprovou, por unanimidade, súmula vinculante que exige demonstração de impacto orçamentário e compensação para propostas que aumentem gastos ou benefícios fiscais.",
    "artigo_id": "n-9ea6f63bd2",
    "no_id": "stf"
   },
   {
-   "texto": "O governo federal editou Medida Provisória com plano de emergência para garantir a disponibilidade de depósitos judiciais, de órgãos públicos e de precatórios mantidos no Banco de Brasília.",
-   "artigo_id": "n-b851e244e3",
-   "no_id": "mf"
+   "texto": "O ministro Flávio Dino pediu destaque e levou ao plenário físico do Supremo Tribunal Federal o julgamento sobre o adiamento da cobrança dos tributos da reforma tributária para 1º de março de 2027.",
+   "artigo_id": "n-baf2567599",
+   "no_id": "stf"
+  },
+  {
+   "texto": "O Ministério das Relações Exteriores confirmou a indicação da embaixadora Vanessa Dolce de Faria para o cargo de secretária-geral do Itamaraty.",
+   "artigo_id": "n-7757584076",
+   "no_id": "mre"
+  },
+  {
+   "texto": "A Presidência da República editou medida provisória que autoriza a Caixa Econômica Federal a emprestar R$ 3 bilhões ao Banco de Brasília, texto que será analisado pelo Congresso Nacional.",
+   "artigo_id": "n-cf791aad90",
+   "no_id": "caixa"
   }
  ],
  "ranking": {
   "orgaos": [
    {
     "id": "congresso",
-    "artigos": 164,
-    "peso": 121.91513497176176,
-    "ultima": "2026-12-22T15:51:00+00:00"
+    "artigos": 167,
+    "peso": 124.86971051096924,
+    "ultima": "2026-12-23T14:46+00:00"
    },
    {
     "id": "tse",
-    "artigos": 243,
-    "peso": 107.19432046550752,
+    "artigos": 242,
+    "peso": 107.15474318318257,
     "ultima": "2026-12-21T23:32+00:00"
    },
    {
     "id": "stf",
-    "artigos": 264,
-    "peso": 99.48522531850394,
-    "ultima": "2026-12-22T14:59+00:00"
+    "artigos": 262,
+    "peso": 99.11512265726715,
+    "ultima": "2026-12-22T23:39+00:00"
    },
    {
     "id": "camara",
-    "artigos": 136,
-    "peso": 91.94148446111284,
-    "ultima": "2026-12-22T14:39+00:00"
+    "artigos": 138,
+    "peso": 94.219964924763,
+    "ultima": "2026-12-23T15:17:00+00:00"
    },
    {
     "id": "pf",
-    "artigos": 118,
-    "peso": 47.339296987870696,
+    "artigos": 117,
+    "peso": 47.08804647995096,
     "ultima": "2026-12-22T12:21+00:00"
    },
    {
     "id": "mec",
-    "artigos": 88,
-    "peso": 39.289659959981456,
+    "artigos": 86,
+    "peso": 38.054743649163264,
     "ultima": "2026-12-21T12:59+00:00"
    },
    {
-    "id": "anvisa",
-    "artigos": 84,
-    "peso": 33.85825930164788,
-    "ultima": "2026-12-21T20:35+00:00"
+    "id": "caixa",
+    "artigos": 93,
+    "peso": 34.099088667952316,
+    "ultima": "2026-12-23T14:40+00:00"
    },
    {
-    "id": "caixa",
-    "artigos": 92,
-    "peso": 33.00336637575908,
-    "ultima": "2026-12-21T16:41+00:00"
+    "id": "anvisa",
+    "artigos": 83,
+    "peso": 33.63511443140043,
+    "ultima": "2026-12-22T20:16+00:00"
    },
    {
     "id": "ms",
-    "artigos": 60,
-    "peso": 25.95514438880712,
-    "ultima": "2026-12-21T19:02:00+00:00"
+    "artigos": 61,
+    "peso": 27.00608045253684,
+    "ultima": "2026-12-22T19:02:00+00:00"
    },
    {
     "id": "ibge",
     "artigos": 66,
-    "peso": 23.84926291407104,
-    "ultima": "2026-12-21T21:01+00:00"
+    "peso": 23.94182503573054,
+    "ultima": "2026-12-23T13:36+00:00"
    },
    {
     "id": "tcu",
-    "artigos": 36,
-    "peso": 23.55933969327096,
+    "artigos": 35,
+    "peso": 23.26198546647721,
     "ultima": "2026-12-18T12:06:00+00:00"
    },
    {
     "id": "ebc",
     "artigos": 54,
-    "peso": 19.01236872812136,
+    "peso": 19.086315789473677,
     "ultima": "2026-12-19T11:09+00:00"
    },
    {
     "id": "mf",
     "artigos": 39,
-    "peso": 17.949522081503876,
+    "peso": 18.001962544818422,
     "ultima": "2026-12-20T20:19+00:00"
    },
    {
     "id": "petrobras",
-    "artigos": 46,
-    "peso": 16.80764486661871,
-    "ultima": "2026-12-18T22:20+00:00"
-   },
-   {
-    "id": "agu",
     "artigos": 45,
-    "peso": 15.843640606767808,
-    "ultima": "2026-12-21T18:54+00:00"
+    "peso": 16.519368895379674,
+    "ultima": "2026-12-18T22:20+00:00"
    },
    {
     "id": "senado",
     "artigos": 29,
-    "peso": 15.678613609826517,
+    "peso": 15.577725643532096,
     "ultima": "2026-12-21T13:53+00:00"
+   },
+   {
+    "id": "agu",
+    "artigos": 44,
+    "peso": 15.551812865497071,
+    "ultima": "2026-12-21T18:54+00:00"
    },
    {
     "id": "inep",
     "artigos": 41,
-    "peso": 15.047240354755623,
+    "peso": 15.105567725789031,
     "ultima": "2026-12-21T18:40+00:00"
    },
    {
     "id": "inss",
     "artigos": 33,
-    "peso": 14.548093338935367,
+    "peso": 14.571710294377624,
     "ultima": "2026-12-18T12:19+00:00"
    },
    {
     "id": "prf",
-    "artigos": 17,
-    "peso": 8.302875543495194,
-    "ultima": "2026-12-17T15:50+00:00"
-   },
-   {
-    "id": "aneel",
-    "artigos": 18,
-    "peso": 8.108129701765751,
-    "ultima": "2026-12-11T21:16+00:00"
-   },
-   {
-    "id": "anp",
-    "artigos": 14,
-    "peso": 7.923652807231856,
-    "ultima": "2026-12-09T17:04+00:00"
+    "artigos": 19,
+    "peso": 9.009300463325431,
+    "ultima": "2026-12-23T15:09+00:00"
    },
    {
     "id": "inmet",
     "artigos": 22,
-    "peso": 7.745779852197586,
+    "peso": 7.775906432748543,
     "ultima": "2026-12-22T15:19+00:00"
    },
    {
-    "id": "cnj",
-    "artigos": 21,
-    "peso": 7.393698949824969,
-    "ultima": "2026-12-19T20:54+00:00"
+    "id": "aneel",
+    "artigos": 17,
+    "peso": 7.769633162130118,
+    "ultima": "2026-12-11T21:16+00:00"
    },
    {
     "id": "mpf",
     "artigos": 21,
-    "peso": 7.393698949824969,
+    "peso": 7.4224561403508815,
     "ultima": "2026-12-19T14:41+00:00"
    },
    {
+    "id": "anp",
+    "artigos": 12,
+    "peso": 7.230593175111699,
+    "ultima": "2026-12-09T17:04+00:00"
+   },
+   {
     "id": "mte",
+    "artigos": 20,
+    "peso": 7.06900584795322,
+    "ultima": "2026-12-23T14:40+00:00"
+   },
+   {
+    "id": "cnj",
     "artigos": 19,
-    "peso": 6.689537145079734,
-    "ultima": "2026-12-17T21:11+00:00"
+    "peso": 6.715555555555559,
+    "ultima": "2026-12-19T20:54+00:00"
    },
    {
     "id": "cmn",
     "artigos": 19,
-    "peso": 6.689537145079734,
+    "peso": 6.715555555555559,
     "ultima": "2026-12-11T21:32+00:00"
    },
    {
     "id": "bndes",
     "artigos": 13,
-    "peso": 5.670705219048149,
+    "peso": 5.660387233969578,
     "ultima": "2026-12-15T18:53+00:00"
    },
    {
     "id": "anatel",
     "artigos": 12,
-    "peso": 5.383720930051759,
+    "peso": 5.388275962656868,
     "ultima": "2026-12-13T15:01+00:00"
    },
    {
     "id": "midr",
     "artigos": 8,
-    "peso": 5.264340648894091,
+    "peso": 5.28402528912106,
     "ultima": "2026-12-09T23:16+00:00"
    },
    {
-    "id": "dpu",
-    "artigos": 9,
-    "peso": 4.8743049670359655,
-    "ultima": "2026-12-16T19:29+00:00"
+    "id": "stj",
+    "artigos": 13,
+    "peso": 5.127620517569585,
+    "ultima": "2026-12-23T12:50+00:00"
    }
   ],
   "pessoas": [
@@ -260,9 +260,9 @@
     "uf": null,
     "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Foto_oficial_de_Luiz_In%C3%A1cio_Lula_da_Silva_%28estreita%29.jpg?width=160",
     "foto_fonte": "https://www.wikidata.org/wiki/Q37181",
-    "artigos": 383,
-    "peso": 166.49776419454776,
-    "ultima": "2026-12-22T15:43+00:00"
+    "artigos": 385,
+    "peso": 167.64989840678342,
+    "ultima": "2026-12-23T15:56+00:00"
    },
    {
     "id": "davi-alcolumbre",
@@ -276,8 +276,8 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador3830.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/3830",
     "artigos": 76,
-    "peso": 60.7654701455981,
-    "ultima": "2026-12-18T14:21:00+00:00"
+    "peso": 62.15499891200906,
+    "ultima": "2026-12-23T13:39:00+00:00"
    },
    {
     "id": "flavio-bolsonaro",
@@ -291,7 +291,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5894.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5894",
     "artigos": 137,
-    "peso": 56.6718174029923,
+    "peso": 56.857492341098784,
     "ultima": "2026-12-22T12:21+00:00"
    },
    {
@@ -305,9 +305,9 @@
     "uf": "DF",
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador6335.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/6335",
-    "artigos": 38,
-    "peso": 36.632161874334415,
-    "ultima": "2026-12-18T16:20:00+00:00"
+    "artigos": 40,
+    "peso": 38.70224119530417,
+    "ultima": "2026-12-23T12:36:00+00:00"
    },
    {
     "id": "paulo-paim",
@@ -321,7 +321,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador825.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/825",
     "artigos": 36,
-    "peso": 33.48030663967603,
+    "peso": 33.603805600803874,
     "ultima": "2026-12-18T16:08:00+00:00"
    },
    {
@@ -336,7 +336,7 @@
     "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Nunes_Marques%2C_February_2025_%28cropped%29.jpg?width=160",
     "foto_fonte": "https://www.wikidata.org/wiki/Q99831978",
     "artigos": 69,
-    "peso": 30.959642582595542,
+    "peso": 31.061894266688004,
     "ultima": "2026-12-11T13:58+00:00"
    },
    {
@@ -351,7 +351,7 @@
     "foto": "https://www.camara.leg.br/internet/deputado/bandep/160674.jpg",
     "foto_fonte": "https://www.camara.leg.br/deputados/160674",
     "artigos": 39,
-    "peso": 28.339230219443,
+    "peso": 28.124530156418302,
     "ultima": "2026-12-22T01:10+00:00"
    },
    {
@@ -366,7 +366,7 @@
     "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Luiz_Edson_Fachin-12-05.2015.jpg?width=160",
     "foto_fonte": "https://www.wikidata.org/wiki/Q10320705",
     "artigos": 68,
-    "peso": 25.165348076294556,
+    "peso": 25.262831358010807,
     "ultima": "2026-12-22T00:41+00:00"
    },
    {
@@ -380,9 +380,9 @@
     "uf": "PR",
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador345.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/345",
-    "artigos": 18,
-    "peso": 17.352076677316305,
-    "ultima": "2026-12-22T15:40:00+00:00"
+    "artigos": 19,
+    "peso": 18.383564567769486,
+    "ultima": "2026-12-23T14:09:00+00:00"
    },
    {
     "id": "izalci-lucas",
@@ -396,7 +396,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador4770.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/4770",
     "artigos": 18,
-    "peso": 17.352076677316305,
+    "peso": 17.41600853788688,
     "ultima": "2026-12-22T15:25:00+00:00"
    },
    {
@@ -410,8 +410,8 @@
     "uf": "SP",
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador6009.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/6009",
-    "artigos": 18,
-    "peso": 17.352076677316305,
+    "artigos": 17,
+    "peso": 16.448452508004276,
     "ultima": "2026-12-16T19:24:00+00:00"
    },
    {
@@ -426,7 +426,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5977.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5977",
     "artigos": 15,
-    "peso": 14.460063897763586,
+    "peso": 14.513340448239067,
     "ultima": "2026-12-16T19:28:00+00:00"
    },
    {
@@ -441,7 +441,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador22.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/22",
     "artigos": 14,
-    "peso": 13.49605963791268,
+    "peso": 13.545784418356462,
     "ultima": "2026-12-18T16:21:00+00:00"
    },
    {
@@ -456,7 +456,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5982.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5982",
     "artigos": 13,
-    "peso": 12.532055378061774,
+    "peso": 12.578228388473857,
     "ultima": "2026-12-17T04:11:00+00:00"
    },
    {
@@ -471,7 +471,7 @@
     "foto": null,
     "foto_fonte": null,
     "artigos": 33,
-    "peso": 12.230593135774678,
+    "peso": 12.277965386607748,
     "ultima": "2026-12-17T19:07+00:00"
    },
    {
@@ -486,7 +486,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5985.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5985",
     "artigos": 12,
-    "peso": 11.568051118210867,
+    "peso": 11.610672358591252,
     "ultima": "2026-12-11T20:37:00+00:00"
    },
    {
@@ -501,7 +501,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador4994.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/4994",
     "artigos": 13,
-    "peso": 10.631188692250678,
+    "peso": 10.654572154934073,
     "ultima": "2026-12-18T02:39:00+00:00"
    },
    {
@@ -516,7 +516,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5012.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5012",
     "artigos": 11,
-    "peso": 10.604046858359961,
+    "peso": 10.643116328708647,
     "ultima": "2026-12-16T02:05:00+00:00"
    },
    {
@@ -531,23 +531,23 @@
     "foto": "https://www.camara.leg.br/internet/deputado/bandep/74856.jpg",
     "foto_fonte": "https://www.camara.leg.br/deputados/74856",
     "artigos": 11,
-    "peso": 10.343660404855047,
+    "peso": 10.317760244368845,
     "ultima": "2026-12-15T22:08+00:00"
    },
    {
-    "id": "mara-gabrilli",
-    "nome": "Mara Gabrilli",
-    "nome_completo": "Mara Cristina Gabrilli",
-    "cargo": "Senadora, SP",
+    "id": "soraya-thronicke",
+    "nome": "Soraya Thronicke",
+    "nome_completo": "Soraya Vieira Thronicke",
+    "cargo": "Senadora, MS",
     "no_id": "senado",
     "poder": "legislativo",
-    "partido": "PSD",
-    "uf": "SP",
-    "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5376.jpg",
-    "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5376",
+    "partido": "PSB",
+    "uf": "MS",
+    "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5988.jpg",
+    "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5988",
     "artigos": 10,
-    "peso": 9.640042598509055,
-    "ultima": "2026-12-10T20:19:00+00:00"
+    "peso": 9.675560298826042,
+    "ultima": "2026-12-23T15:32:00+00:00"
    },
    {
     "id": "eduardo-girao",
@@ -561,7 +561,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5976.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5976",
     "artigos": 9,
-    "peso": 8.676038338658149,
+    "peso": 8.708004268943437,
     "ultima": "2026-12-22T15:32:00+00:00"
    },
    {
@@ -576,23 +576,8 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador475.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/475",
     "artigos": 9,
-    "peso": 8.676038338658149,
+    "peso": 8.708004268943437,
     "ultima": "2026-12-21T15:49:00+00:00"
-   },
-   {
-    "id": "soraya-thronicke",
-    "nome": "Soraya Thronicke",
-    "nome_completo": "Soraya Vieira Thronicke",
-    "cargo": "Senadora, MS",
-    "no_id": "senado",
-    "poder": "legislativo",
-    "partido": "PSB",
-    "uf": "MS",
-    "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5988.jpg",
-    "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5988",
-    "artigos": 9,
-    "peso": 8.676038338658149,
-    "ultima": "2026-12-18T19:15:00+00:00"
    },
    {
     "id": "carlos-gomes",
@@ -606,12 +591,635 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador3777.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/3777",
     "artigos": 9,
-    "peso": 8.676038338658149,
+    "peso": 8.708004268943437,
     "ultima": "2026-12-18T02:55:00+00:00"
+   },
+   {
+    "id": "mara-gabrilli",
+    "nome": "Mara Gabrilli",
+    "nome_completo": "Mara Cristina Gabrilli",
+    "cargo": "Senadora, SP",
+    "no_id": "senado",
+    "poder": "legislativo",
+    "partido": "PSD",
+    "uf": "SP",
+    "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5376.jpg",
+    "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5376",
+    "artigos": 9,
+    "peso": 8.708004268943437,
+    "ultima": "2026-12-10T20:19:00+00:00"
    }
   ]
  },
  "artigos": [
+  {
+   "id": "n-d22a9a22b2",
+   "titulo": "Projeto confirma período de auxílio-doença como tempo de contribuição para a Previdência",
+   "url": "https://www.camara.leg.br/noticias/1308172-projeto-confirma-periodo-de-auxilio-doenca-como-tempo-de-contribuicao-para-a-previdencia",
+   "data": "2026-12-23T17:03+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Texto está em análise na Câmara"
+  },
+  {
+   "id": "n-b8c65e57f8",
+   "titulo": "Planalto afirma que segurança para a posse de Lula está garantida",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/planalto-afirma-que-seguranca-para-a-posse-de-lula-esta-garantida",
+   "data": "2026-12-23T15:56+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [
+    "luiz-inacio-lula-da-silva"
+   ],
+   "resumo": "O Palácio do Planalto afirmou que as forças de segurança estão preparadas para assegurar a proteção da população, das autoridades e das delegações nacionais e internacionais que estarão em Brasília nos próximos dias para a posse do presidente Luiz Inácio Lula da Silva, marcada para o dia 5 de janeiro. A manifestação ocorreu após a deflagração da Operação Anti Impetum, da Polícia Civil do Distrito Federal, contra 15 suspeitos de planejar ataques na capital federal. Em nota, o governo disse que a operação demonstra a efetividade do trabalho integrado das instituições na identificação antecipada "
+  },
+  {
+   "id": "n-00384a543f",
+   "titulo": "Sobe para dois número de mortos em desabamento na Grande SP",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sobe-para-dois-numero-de-mortos-em-desabamento-na-grande-sp",
+   "data": "2026-12-23T15:49+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "O Corpo de Bombeiros encontrou o corpo de uma segunda vítima do desabamento de uma casa de três andares, ocorrido na madrugada desta quarta-feira (23) em Franco da Rocha, na Grande São Paulo. De acordo com os bombeiros, as vítimas são duas mulheres. Elas seriam a mãe e a avó da adolescente de 17 anos que foi resgatada, com vida, mais cedo. Com a ajuda de cães farejadores, os bombeiros prosseguem com as buscas pelo pai da jovem, que ainda estaria sob os escombros. Notícias relacionadas: Casa de três andares desaba na Grande São Paulo. Bombeiros confirmam morte em imóvel que desabou na Grande SP"
+  },
+  {
+   "id": "n-ecfa1040bf",
+   "titulo": "Áudio: Igualdade salarial no esporte é tema de projeto no Senado",
+   "url": "https://www12.senado.leg.br/noticias/audios/2026/12/igualdade-salarial-no-esporte-e-tema-de-projeto-no-senado",
+   "data": "2026-12-23T15:32:00+00:00",
+   "fonte": "senado",
+   "nos": [],
+   "pessoas": [
+    "soraya-thronicke"
+   ],
+   "resumo": "O Senado recebeu um projeto que prevê igualdade salarial entre atletas mulheres e homens em todas as modalidades esportivas. O PL 6.559/2026, da senadora Soraya Thronicke (PSB-MS), também condiciona o acesso de organizações esportivas a recursos públicos federais, inclusive provenientes das loterias e das apostas esportivas, à adoção de medidas de igualdade entre as categorias feminina e masculina. O texto altera a Lei Geral do Esporte e outras normas relacionadas ao financiamento esportivo."
+  },
+  {
+   "id": "n-8a4b1c57d1",
+   "titulo": "Áudio: Projeto aumenta pena para crimes cometidos com uso de máscara",
+   "url": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-aumenta-pena-para-crimes-cometidos-com-uso-de-mascara",
+   "data": "2026-12-23T15:17:00+00:00",
+   "fonte": "senado",
+   "nos": [
+    "camara"
+   ],
+   "pessoas": [],
+   "resumo": "Um projeto de lei aprovado pela Câmara dos Deputados (PL 6147/2026) cria uma nova circunstância que aumenta a punição de crimes com emprego de violência ou grave ameaça ou se o crime for cometido com acessórios para dificultar a identificação, como capacete, balaclava e máscara. O projeto será encaminhado para as comissões do Senado."
+  },
+  {
+   "id": "n-c3588f8e87",
+   "titulo": "Inmetro: um em cada 5 produtos de Natal fiscalizados estão irregulares",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/inmetro-um-em-cada-5-produtos-de-natal-fiscalizados-estao-irregulares",
+   "data": "2026-12-23T15:09+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "inmetro",
+    "prf"
+   ],
+   "pessoas": [],
+   "resumo": "O Instituto Nacional de Metrologia, Qualidade e Tecnologia (Inmetro) fiscalizou 1.153.049 produtos durante a Operação Natal Seguro 2026. Ao todo, toram identificados 205.211 itens com irregularidade, o equivalente a 17,8% do que foi vistoriado em todo o país. Notícias relacionadas: Polícia Rodoviária Federal inicia Operação Natal nesta quinta-feira. Superlua na antevéspera de Natal será a maior desde fevereiro de 2019. A ação foi realizada durante o mês de novembro, em parceria com órgãos que integram a Rede Brasileira de Metrologia Legal e Qualidade do Inmetro. O objetivo é garantir que o con"
+  },
+  {
+   "id": "n-aad16162ee",
+   "titulo": "Paraguai declara catástrofe climática em todo o país",
+   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/paraguai-declara-catastrofe-climatica-em-todo-o-pais",
+   "data": "2026-12-23T14:48+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "O presidente do Paraguai, Pedro Alliana, declarou nesta quarta-feira (23) uma catástrofe climática em todo o país. A medida que, segundo ele, permitirá ao governo mobilizar as Forças Armadas para auxiliar nos trabalhos de retirada e resgate em meio a inundações generalizadas. O El Niño mais intenso já registrado está provocando fortes chuvas em grande parte da América do Sul e causou graves inundações no Paraguai. Notícias relacionadas: Verão sob efeito do El Niño terá calor excessivo e chuvas extremas. Segundo o relatório atualizado da Administração Nacional de Navegação e Portos, o rio Parag"
+  },
+  {
+   "id": "n-df9d843d79",
+   "titulo": "Consultoria da Câmara divulga Raio X do Orçamento de 2027",
+   "url": "https://www.camara.leg.br/noticias/1332457-consultoria-da-camara-divulga-raio-x-do-orcamento-de-2027",
+   "data": "2026-12-23T14:46+00:00",
+   "fonte": "camara",
+   "nos": [
+    "congresso"
+   ],
+   "pessoas": [],
+   "resumo": "Vinicius Loures / Câmara dos Deputados Parlamentares na sessão conjunta do Congresso Nacional A Consultoria de Orçamento da Câmara dos Deputados divulgou o Raio X do Orçamento de 2027 (PLN 24/26) com números atualizados após a aprovação pelo Congresso Nacional em 17 de dezembro . As receitas de impostos e contribuições somam R$ 3,4 trilhões, mas R$ 612,7 bilhões serão transferidos para estados e municípios. O cálculo das despesas obrigatórias do Orçamento ficou em 89,4% do total de R$ 2,8 trilhões disponíveis, que é a diferença entre as receitas e as transferências. As despesas que podem ser c"
+  },
+  {
+   "id": "n-b309e837be",
+   "titulo": "MTE: 240 mil pessoas ainda não sacaram o abono salarial de 2026",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mte-240-mil-pessoas-ainda-nao-sacaram-o-abono-salarial-de-2026",
+   "data": "2026-12-23T14:40+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "mte",
+    "caixa",
+    "anac"
+   ],
+   "pessoas": [],
+   "resumo": "Cerca de 240 mil pessoas deixaram de sacar o abono salarial de 2026, informou o Ministério do Trabalho e Emprego (MTE). Segundo a pasta, 239.683 pagamentos ainda estão pendentes de saque, totalizando aproximadamente R$ 263,3 milhões. Os trabalhadores têm até o dia 30 de dezembro de 2026 para retirar os valores. Os saques podem ser feitos nas agências da Caixa Econômica Federal e do Banco do Brasil. Notícias relacionadas: Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%. Anac amplia presença de fiscais em 19 aeroportos do país. Rio espera receber 1,1 milhão de turistas nas próxi"
+  },
+  {
+   "id": "n-75e52802ab",
+   "titulo": "Prefeito do Rio sanciona taxa do turismo na cidade",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prefeito-do-rio-sanciona-taxa-do-turismo-na-cidade-0",
+   "data": "2026-12-23T14:34+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Os visitantes que forem ao Rio de Janeiro na Semana Santa deverão pagar a cobrança diária de turismo da cidade, de até R$ 20. O prefeito do Rio, Eduardo Cavaliere, sancionou, sem vetos, a lei que institui a Taxa de Promoção e Fomento ao Turismo (TPFT). Publicada no Diário Oficial do Município nesta quarta-feira (23), a lei tem prazo mínimo de 90 dias para entrar em vigor. Notícias relacionadas: Oscar do Turismo: Rio é eleito melhor destino de praia sul-americano. Câmara do Rio aprova taxa para turistas que se hospedarem na cidade. “Esta lei entra em vigor na data de sua publicação, produzindo "
+  },
+  {
+   "id": "n-611686b102",
+   "titulo": "Áudio: Plenário do Senado vai analisar reforço da educação inclusiva nas escolas",
+   "url": "https://www12.senado.leg.br/noticias/audios/2026/12/plenario-do-senado-vai-analisar-reforco-da-educacao-inclusiva-nas-escolas",
+   "data": "2026-12-23T14:09:00+00:00",
+   "fonte": "senado",
+   "nos": [],
+   "pessoas": [
+    "flavio-arns"
+   ],
+   "resumo": "A Comissão de Educação e Cultura (CE) aprovou projeto que reforça a educação inclusiva no planejamento das escolas. O PL 365/2026, do senador Romário (sem partido-RJ), recebeu parecer favorável do relator, Flávio Arns (PSB-PR). A proposta altera a Lei de Diretrizes e Bases da Educação (LDB) e determina a previsão de atendimento educacional especializado (AEE), além de adaptações de currículos, métodos, materiais e avaliações no projeto pedagógico das escolas. Agora a proposta segue para análise do Plenário do Senado."
+  },
+  {
+   "id": "n-849abbbd7b",
+   "titulo": "Retrospectiva 2026: Câmara aprovou tributação das big techs e novas regras de concorrência no mercado digital",
+   "url": "https://www.camara.leg.br/noticias/1332208-retrospectiva-2026-camara-aprovou-tributacao-das-big-techs-e-novas-regras-de-concorrencia-no-mercado-digital",
+   "data": "2026-12-23T14:00+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Na área de direito digital, também foi aprovado limites ao uso de tecnologias de reconhecimento facial para proteger os direitos individuais"
+  },
+  {
+   "id": "n-82ac2a7bd5",
+   "titulo": "Áudio: CSP aprova isenção de taxas para aeronaves estaduais e municipais",
+   "url": "https://www12.senado.leg.br/noticias/audios/2026/12/csp-aprova-isencao-de-taxas-para-aeronaves-estaduais-e-municipais",
+   "data": "2026-12-23T13:55:00+00:00",
+   "fonte": "senado",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "A Comissão de Segurança Pública (CSP) aprovou, na terça-feira (15), projeto de lei que isenta aeronaves civis de uso público de taxas de pouso, decolagem e uso de infraestrutura pública em missões oficiais de segurança pública, saúde e defesa civil. O PL 3.846/2025 busca dar a polícias, bombeiros e serviços de saúde dos estados e municípios o mesmo tratamento já garantido às aeronaves federais e militares."
+  },
+  {
+   "id": "n-40d0bb1517",
+   "titulo": "Retrospectiva 2026: Câmara aprova PEC da Segurança, Lei Antifacção e aumenta penas",
+   "url": "https://www.camara.leg.br/noticias/1332196-retrospectiva-2026-camara-aprova-pec-da-seguranca-lei-antifaccao-e-aumenta-penas",
+   "data": "2026-12-23T13:55+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Na área de legislação penal, Câmara também votou projetos sobre crimes sexuais, desaparecimento forçado, golpe do falso advogado, fraude em curatela e drones em presídios"
+  },
+  {
+   "id": "n-c7ad0ed335",
+   "titulo": "Bombeiros confirmam morte em imóvel que desabou na Grande SP",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/bombeiros-confirmam-morte-em-imovel-que-desabou-na-grande-sp",
+   "data": "2026-12-23T13:49+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "O Corpo de Bombeiros localizou o corpo de uma mulher no imóvel de três andares que desabou em Franco da Rocha, na Grande São Paulo, na madrugada desta quarta-feira (23). Os bombeiros continuam buscando mais duas pessoas que estão desaparecidas. Mais cedo, uma adolescente foi resgatada com vida dos escombros . Mais três pessoas estariam no imóvel no momento do desabamento: o pai, a mãe e a avó da jovem. Notícias relacionadas: Casa de três andares desaba na Grande São Paulo. Por enquanto, os bombeiros não sabem dizer se o corpo encontrado é da mãe ou da avó. Neste momento, eles tentam retirar os"
+  },
+  {
+   "id": "n-86b05ee804",
+   "titulo": "Polícia Rodoviária Federal inicia Operação Natal nesta quinta-feira",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-rodoviaria-federal-inicia-operacao-natal-nesta-quinta-feira",
+   "data": "2026-12-23T13:42+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "prf"
+   ],
+   "pessoas": [],
+   "resumo": "A Polícia Rodoviária Federal (PRF) inicia à zero hora desta quinta-feira (24) a Operação Natal, nas rodovias federais do país. Com reforço do efetivo de policiais e maior fiscalização, a ação vai até o dia 27 de dezembro. Durante o período, os policiais atuarão em pontos estratégicos das rodovias, equipados com viaturas, etilômetros para identificar o consumo de álcool pelos motoristas, além de radares portáteis. Notícias relacionadas: Ministério da Segurança Pública fica com PF e PRF; Abin vai para o MJ. Este ano, a operação tem como foco a segurança da viagem em família. Além de identificar "
+  },
+  {
+   "id": "n-657e0501e6",
+   "titulo": "Decreto suspende resolução sobre aborto de criança vítima de violência sexual",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/23/decreto-suspende-resolucao-sobre-aborto-de-crianca-vitima-de-violencia-sexual",
+   "data": "2026-12-23T13:39:00+00:00",
+   "fonte": "senado",
+   "nos": [],
+   "pessoas": [
+    "davi-alcolumbre"
+   ],
+   "resumo": "O atendimento de crianças e adolescentes vítimas de violência sexual deixa de seguir as regras estabelecidas em resolução do Conselho Nacional dos Direitos da Criança e do Adolescente (Conanda). A suspensão integral da norma foi determinada pelo Decreto Legislativo 105, de 2026, promulgado pelo presidente do Senado, Davi Alcolumbre (União-AP), e publicado nesta quarta-feira (23) no Diário Oficial da União. O decreto susta a Resolução 258, de 2024, que estabelece diretrizes para o atendimento de crianças e adolescentes vítimas de violência sexual. A norma trata de procedimentos para situações p"
+  },
+  {
+   "id": "n-0e5e899468",
+   "titulo": "Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro",
+   "data": "2026-12-23T13:36+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "ibge",
+    "anac"
+   ],
+   "pessoas": [],
+   "resumo": "A prévia da inflação oficial em dezembro ficou em 0,67%, o que representa aceleração em relação ao mês anterior, quando marcou 0,22%. O resultado levou o Índice Nacional de Preços ao Consumidor Amplo 15 (IPCA-15) a fechar o ano em 5,08%. Os dados foram divulgados nesta quarta-feira (23) pelo Instituto Brasileiro de Geografia e Estatística (IBGE). Notícias relacionadas: Anac amplia presença de fiscais em 19 aeroportos do país. BC comunica exposição de dados de 471 mil chaves Pix. Celina envia à Câmara projeto para executar reestruturação do BRB. O resultado de dezembro veio abaixo da mediana da"
+  },
+  {
+   "id": "n-ed73968660",
+   "titulo": "2026: um ano de avanços trabalhistas e novas oportunidades para os brasileiros",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/23/2026-um-ano-de-avancos-trabalhistas-e-novas-oportunidades-para-os-brasileiros",
+   "data": "2026-12-23T13:20:00+00:00",
+   "fonte": "senado",
+   "nos": [
+    "congresso"
+   ],
+   "pessoas": [],
+   "resumo": "Mudanças importantes no cenário trabalhista brasileiro marcaram 2026. Medidas que durante décadas estiveram no centro das reivindicações de diferentes categorias profissionais foram aprovadas pelo Congresso Nacional e começaram a se transformar em direitos. Entre os principais destaques estão o fim da escala 6x1, a ampliação gradual da licença-paternidade e a criação de novas oportunidades para os microempreendedores individuais (MEIs). As mudanças não se limitam aos trabalhadores com carteira assinada. As medidas ampliam direitos relacionados à convivência familiar, à proteção social e às con"
+  },
+  {
+   "id": "n-330fbf50dd",
+   "titulo": "Retrospectiva 2026: Câmara aprovou cancelamento simplificado de assinaturas e medidas contra a obsolescência programada",
+   "url": "https://www.camara.leg.br/noticias/1332210-retrospectiva-2026-camara-aprovou-cancelamento-simplificado-de-assinaturas-e-medidas-contra-a-obsolescencia-programada",
+   "data": "2026-12-23T13:18+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Deputados também aprovaram regras para a venda, a transferência e a conversão de milhas em dinheiro"
+  },
+  {
+   "id": "n-0e128ca036",
+   "titulo": "Retrospectiva 2026: Câmara aprova novas regras para frete, transporte público, aviação e Código de Trânsito",
+   "url": "https://www.camara.leg.br/noticias/1332191-retrospectiva-2026-camara-aprova-novas-regras-para-frete-transporte-publico-aviacao-e-codigo-de-transito",
+   "data": "2026-12-23T13:15+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Medidas nas áreas de trânsito e transportes vão do piso mínimo do frete e financiamento da mobilidade a voos na Amazônia, assistência em acidentes aéreos e direção aos 16 anos"
+  },
+  {
+   "id": "n-4410cb2d81",
+   "titulo": "Retrospectiva 2026: Câmara aprova acordo Mercosul-UE, ajuste fiscal, Gás do Povo e Desenrola 3.0",
+   "url": "https://www.camara.leg.br/noticias/1332186-retrospectiva-2026-camara-aprova-acordo-mercosul-ue-ajuste-fiscal-gas-do-povo-e-desenrola-3-0",
+   "data": "2026-12-23T13:13+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Balanço da economia reúne novas leis e projetos sobre MEIs, seguro à exportação, cacau no chocolate, farmácias em supermercados, reciclagem e combustíveis"
+  },
+  {
+   "id": "n-a70121b979",
+   "titulo": "Retrospectiva 2026: Câmara aprova novas regras para reajuste do piso dos professores da educação básica",
+   "url": "https://www.camara.leg.br/noticias/1332200-retrospectiva-2026-camara-aprova-novas-regras-para-reajuste-do-piso-dos-professores-da-educacao-basica",
+   "data": "2026-12-23T13:07+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Também foram aprovados projetos como o que estabelece passe livre para candidatos de baixa renda se deslocarem para as provas do Enem, o programa Escolas Resilientes e Sustentáveis e o \"Mais Cultura nas Escolas\""
+  },
+  {
+   "id": "n-79740bd4b8",
+   "titulo": "Retrospectiva 2026: Aprovado o fim da escala 6x1, com redução de jornada e sem diminuição do salário",
+   "url": "https://www.camara.leg.br/noticias/1332206-retrospectiva-2026-aprovado-o-fim-da-escala-6x1-com-reducao-de-jornada-e-sem-diminuicao-do-salario",
+   "data": "2026-12-23T13:06+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Na área de trabalho, também foi aprovado o Estatuto do Aprendiz, voltado para jovens de 14 a 24 anos e pessoas com deficiência"
+  },
+  {
+   "id": "n-c6bb490d66",
+   "titulo": "Forças Armadas dos EUA afirmam ter atacado embarcação no Caribe",
+   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/forcas-armadas-dos-eua-afirmam-ter-atacado-embarcacao-no-caribe",
+   "data": "2026-12-23T13:00+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "As Forças Armadas dos Estados Unidos (EUA) informaram, nessa terça-feira (22), que duas pessoas morreram em ataque a uma embarcação no Caribe. É o mais recente de uma série de ataques que, segundo Washington, têm como alvo “narcoterroristas”, mas que especialistas em direitos humanos condenam como execuções extrajudiciais. O Comando Sul dos EUA disse, na rede social X, que “executou um ataque letal e cinético contra uma embarcação veloz que operava ao longo de rotas estabelecidas de narcotráfico no Caribe”. Notícias relacionadas: Estados Unidos anunciam novo ataque contra embarcação no Pacífic"
+  },
+  {
+   "id": "n-b2c975c6c0",
+   "titulo": "Retrospectiva 2026: Câmara aprova lei que institui Plano Nacional de Cultura",
+   "url": "https://www.camara.leg.br/noticias/1332202-retrospectiva-2026-camara-aprova-lei-que-institui-plano-nacional-de-cultura",
+   "data": "2026-12-23T13:00+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Nova lei traça objetivos como a distribuição equilibrada de recursos e o fortalecimento da presença da cultura nas escolas, e tem vigência de dez anos"
+  },
+  {
+   "id": "n-76f065673b",
+   "titulo": "Retrospectiva 2026: Câmara aprova Política Nacional de Minerais Críticos e Estratégicos",
+   "url": "https://www.camara.leg.br/noticias/1332194-retrospectiva-2026-camara-aprova-politica-nacional-de-minerais-criticos-e-estrategicos",
+   "data": "2026-12-23T12:59+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Deputados aprovaram também proposta que cria sistema de rastreabilidade de venda do ouro para coibir o comércio ilegal"
+  },
+  {
+   "id": "n-d3c151b3fb",
+   "titulo": "Retrospectiva 2026: Câmara aprova regras para negociação das relações de trabalho no setor público",
+   "url": "https://www.camara.leg.br/noticias/1332181-retrospectiva-2026-camara-aprova-regras-para-negociacao-das-relacoes-de-trabalho-no-setor-publico",
+   "data": "2026-12-23T12:56+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Projeto enviado ao Senado trata de representação sindical e licença remunerada"
+  },
+  {
+   "id": "n-b089ff49b7",
+   "titulo": "Retrospectiva 2026: Câmara aprova lei de incentivo a fábricas de fertilizantes no Brasil",
+   "url": "https://www.camara.leg.br/noticias/1332204-retrospectiva-2026-camara-aprova-lei-de-incentivo-a-fabricas-de-fertilizantes-no-brasil",
+   "data": "2026-12-23T12:54+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Na área de agricultura, também foram aprovados a Política Nacional de Agroecologia e Produção Orgânica, a renegociação de dívidas de produtores afetados por desastres climáticos e a reformulação do seguro rural"
+  },
+  {
+   "id": "n-0dcd84c2be",
+   "titulo": "Retrospectiva 2026: Câmara aprova minirreforma eleitoral, nova agência de dados e filtro de relevância no STJ",
+   "url": "https://www.camara.leg.br/noticias/1332189-retrospectiva-2026-camara-aprova-minirreforma-eleitoral-nova-agencia-de-dados-e-filtro-de-relevancia-no-stj",
+   "data": "2026-12-23T12:50+00:00",
+   "fonte": "camara",
+   "nos": [
+    "stj"
+   ],
+   "pessoas": [],
+   "resumo": "Balanço da área política e administração inclui ainda projeto que impede condomínios de vetar locação a partidos; medidas sobre proteção de dados e recursos já viraram lei"
+  },
+  {
+   "id": "n-c58f868947",
+   "titulo": "Retrospectiva 2026: Câmara aprova projetos de combate à violência contra meninas e mulheres",
+   "url": "https://www.camara.leg.br/noticias/1332183-retrospectiva-2026-camara-aprova-projetos-de-combate-a-violencia-contra-meninas-e-mulheres",
+   "data": "2026-12-23T12:49+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Medidas incluem tornozeleira eletrônica, protocolo pós-estupro, homicídio vicário, spray de pimenta e revogação da lei de alienação parental"
+  },
+  {
+   "id": "n-0144f3e206",
+   "titulo": "Retrospectiva 2026: Câmara aprovou regras para a Copa do Mundo Feminina e mudanças na lei dos clubes-empresa",
+   "url": "https://www.camara.leg.br/noticias/1332198-retrospectiva-2026-camara-aprovou-regras-para-a-copa-do-mundo-feminina-e-mudancas-na-lei-dos-clubes-empresa",
+   "data": "2026-12-23T12:47+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Novas leis tratam da publicidade de bebidas alcoólicas durante o torneio e da responsabilidade dos clubes-empresa pelo pagamento de dívidas"
+  },
+  {
+   "id": "n-9da37ae208",
+   "titulo": "Retrospectiva 2026: Câmara aprovou exame obrigatório para novos médicos e direitos para pessoas com diabetes tipo 1",
+   "url": "https://www.camara.leg.br/noticias/1332175-retrospectiva-2026-camara-aprovou-exame-obrigatorio-para-novos-medicos-e-direitos-para-pessoas-com-diabetes-tipo-1",
+   "data": "2026-12-23T12:45+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Na área de saúde, deputados também aprovaram redução da jornada dos psicólogos e assistência a mães de bebês com deficiência ou doença crônica"
+  },
+  {
+   "id": "n-27fa490210",
+   "titulo": "Retrospectiva 2026: Câmara aprova propostas sobre pensão alimentícia, autismo, primeira infância e tarifa de água",
+   "url": "https://www.camara.leg.br/noticias/1332179-retrospectiva-2026-camara-aprova-propostas-sobre-pensao-alimenticia-autismo-primeira-infancia-e-tarifa-de-agua",
+   "data": "2026-12-23T12:44+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Balanço da área social reúne projetos enviados ao Senado e novas leis sobre TDAH, redução de jornada, comunidades terapêutica e seguro defeso"
+  },
+  {
+   "id": "n-c38c0ace8b",
+   "titulo": "Retrospectiva 2026: Câmara aprova projetos sobre Código Florestal, fiscalização ambiental e bioeconomia",
+   "url": "https://www.camara.leg.br/noticias/1332177-retrospectiva-2026-camara-aprova-projetos-sobre-codigo-florestal-fiscalizacao-ambiental-e-bioeconomia",
+   "data": "2026-12-23T12:38+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Textos enviados ao Senado na área de meio ambiente tratam ainda de desmatamento em APPs, limites da Flona do Jamanxim e proibição de microplásticos em cosméticos"
+  },
+  {
+   "id": "n-0794fe172a",
+   "titulo": "Áudio: Criação do Dia Nacional da Previdência Complementar vai à sanção",
+   "url": "https://www12.senado.leg.br/noticias/audios/2026/12/criacao-do-dia-nacional-da-previdencia-complementar-vai-a-sancao",
+   "data": "2026-12-23T12:36:00+00:00",
+   "fonte": "senado",
+   "nos": [],
+   "pessoas": [
+    "carlos-viana",
+    "damares-alves"
+   ],
+   "resumo": "Seguiu para sanção presidencial projeto que cria o Dia Nacional da Previdência Complementar, em 16 de abril. O PL 3.346/2025 foi aprovado pela Comissão de Assuntos Sociais, em votação final, na quarta-feira (9). A senadora Damares Alves (Republicanos-DF) leu o relatório do senador Carlos Viana (PSD-MG)."
+  },
+  {
+   "id": "n-a7049f9d94",
+   "titulo": "Operação busca 15 suspeitos de planejar ataques em Brasília",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-busca-15-suspeitos-de-planejar-ataques-em-brasilia",
+   "data": "2026-12-23T12:31+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [
+    "luiz-inacio-lula-da-silva"
+   ],
+   "resumo": "A Polícia Civil do Distrito Federal faz nesta quarta-feira (23) uma operação contra 15 suspeitos de se mobilizar e planejar ataques em período próximo à posse do presidente Luiz Inácio Lula da Silva, em janeiro de 2027. Os mandados da operação Anti Impetum estão sendo cumpridos em oito estados: Goiás, Rio de Janeiro, Santa Catarina, Pernambuco, São Paulo, Minas Gerais, Paraná e Mato Grosso. A Divisão de Prevenção e Combate ao Extremismo Violento (DPCEV) da Polícia Civil do DF investiga uma rede interestadual articulada por meio de grupos de mensagens e redes sociais, para ações violentas contr"
+  },
+  {
+   "id": "n-3940123f9d",
+   "titulo": "Superlua na antevéspera de Natal será a maior desde fevereiro de 2019",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/superlua-na-antevespera-de-natal-sera-maior-desde-fevereiro-de-2019",
+   "data": "2026-12-23T12:12+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "mcti"
+   ],
+   "pessoas": [],
+   "resumo": "Os observadores da Lua vão perceber nesta antevéspera de Natal (23) um fenômeno que o Observatório Nacional tem chamado de “presente de Natal”. A superlua na noite desta quarta-feira, que avançará para a madrugada da véspera de Natal (24), será a maior desde fevereiro de 2019, de acordo com a instituição, vinculada ao Ministério da Ciência, Tecnologia e Inovação (MCTI). Trajetória explica Notícias relacionadas: Entenda o solstício de verão, fenômeno que marca o início da estação. Nasa lança novo e poderoso Telescópio Espacial Nancy Roman da Flórida. O Observatório Nacional explica que a órbita"
+  },
+  {
+   "id": "n-cb9b21f113",
+   "titulo": "Comissão aprova projeto que criminaliza apologia à pedofilia com bonecos de aparência infantil",
+   "url": "https://www.camara.leg.br/noticias/1332394-comissao-aprova-projeto-que-criminaliza-apologia-a-pedofilia-com-bonecos-de-aparencia-infantil",
+   "data": "2026-12-23T12:11+00:00",
+   "fonte": "camara",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Texto segue em análise na Câmara dos Deputados"
+  },
+  {
+   "id": "n-9cfca111a5",
+   "titulo": "Polícia investiga morte durante abordagem da Guarda Civil de São Paulo",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-investiga-morte-durante-abordagem-da-guarda-civil-de-sao-paulo",
+   "data": "2026-12-23T11:28+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "A Polícia Civil de São Paulo investiga a morte de um homem de 38 anos, depois de uma abordagem da Guarda Civil Metropolitana (GCM), na capital paulista, nesta terça-feira (22). Carlos Antonio da Silva passou mal, depois que os agentes municipais usaram spray de pimenta contra ele. O Distrito Policial de Pinheiros (14ª DP) está tratando o caso como morte suspeita, uma vez que não há, neste momento, como estabelecer uma relação direta entre o uso da substância e o óbito de Carlos Antonio. Notícias relacionadas: Polícia Civil e Gaeco fazem operação contra PCC em São Paulo. Ouvidor da Polícia cobr"
+  },
+  {
+   "id": "n-33da239302",
+   "titulo": "Casa de três andares desaba na Grande São Paulo",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/casa-de-tres-andares-desaba-na-grande-sao-paulo",
+   "data": "2026-12-23T10:45+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Uma casa de três andares desabou na madrugada desta quarta-feira (23) no município de Franco da Rocha, na Grande São Paulo, devido a chuvas que atingiram a região. Uma adolescente de 17 anos foi resgatada com vida, até o momento . Ela foi socorrida pelo Serviço de Atendimento Móvel de Urgência (Samu) e encaminhada ao Pronto-Socorro Municipal. Com o apoio de cães farejadores, os bombeiros buscam mais três pessoas que estariam no imóvel no momento do desabamento: os pais da jovem e sua avó . O edifício fica no bairro Jardim Cruzeiro. Notícias relacionadas: Semana de Natal terá grande volume de c"
+  },
+  {
+   "id": "n-fcc6bb0046",
+   "titulo": "Rodoviária do Rio prevê mais de 860 mil passageiros neste fim de ano",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/rodoviaria-do-rio-preve-mais-de-860-mil-passageiros-neste-fim-de-ano",
+   "data": "2026-12-23T10:27+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Considerado o segundo terminal da América Latina em movimentação de passageiros, a Rodoviária do Rio prevê receber mais de 865 mil viajantes até o dia 4 de janeiro de 2027. Estão previstos 433.580 desembarques e 431.882 embarques, o que indica que o Rio segue como um dos destinos preferidos para as festas . Para atender à demanda, estão programados 27.390 ônibus, entre partidas e chegadas, incluindo 7.919 extras. Natal Para o Natal, o maior pico é previsto para esta quarta-feira (23), quando os cariocas viajam para as festas: 35.921 pessoas devem embarcar pela rodoviária nesse dia, e 37.513 de"
+  },
+  {
+   "id": "n-0f49cb59db",
+   "titulo": "Zanin antecipa voto, e STF tem 2 a 1 para limitar decisões individuais",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/zanin-antecipa-voto-e-stf-tem-2-1-para-limitar-decisoes-individuais",
+   "data": "2026-12-22T23:39+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "stf"
+   ],
+   "pessoas": [],
+   "resumo": "O ministro Cristiano Zanin antecipou voto nesta terça-feira (22) e acompanhou o entendimento de Gilmar Mendes a favor de limitar decisões monocráticas (decisões individuais de ministros) no Supremo Tribunal Federal (STF). Com a manifestação, o placar passou a ser de 2 a 1 pela proposta que busca impedir que um ministro suspenda ou derrube, individualmente, decisões de outro integrante da Corte em processos diferentes. Notícias relacionadas: Gilmar Mendes vota contra guerra de decisões monocráticas no STF. André Mendonça suspende julgamento de decisões monocráticas. O julgamento está suspenso a"
+  },
+  {
+   "id": "n-d8787d008f",
+   "titulo": "Anac amplia presença de fiscais em 19 aeroportos do país",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/anac-amplia-presenca-de-fiscais-em-19-aeroportos-do-pais",
+   "data": "2026-12-22T23:12+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "anac"
+   ],
+   "pessoas": [],
+   "resumo": "Com os aeroportos brasileiros mais movimentados no final de ano, a Agência Nacional de Aviação Civil (Anac) vai ampliar a presença de fiscais em 19 terminais aéreos até o dia 6 de janeiro. O objetivo da operação batizada de Fim de Ano é verificar o cumprimento das normas que garantem os direitos dos passageiros, as condições de acessibilidade e a qualidade dos serviços das empresas. Irregularidades como atrasos e cancelamentos de voos que afetem um “grande número de passageiros” serão notificadas. Notícias relacionadas: BC comunica exposição de dados de 471 mil chaves Pix. Rio espera receber 1"
+  },
+  {
+   "id": "n-dfa3efbdf1",
+   "titulo": "BC comunica exposição de dados de 471 mil chaves Pix",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix",
+   "data": "2026-12-22T22:49+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Um total de 471.843 chaves Pix de clientes da Neon Pagamentos S.A. tiveram dados expostos, informou nesta terça-feira (22) o Banco Central (BC). Esse foi o sétimo incidente com o Pix em 2026 e o 27º desde o lançamento do sistema instantâneo de pagamentos, em novembro de 2020. Segundo o BC, a exposição ocorreu de 1º de agosto a 27 de novembro e abrangeu as seguintes informações: nome do usuário; CPF; instituição de relacionamento; número da agência; número e tipo da conta; estatísticas de fraude do usuário; chave Pix. Notícias relacionadas: Celina envia à Câmara projeto para executar reestrutur"
+  },
+  {
+   "id": "n-d227aebc3f",
+   "titulo": "Rio espera receber 1,1 milhão de turistas nas próximas duas semanas",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/rio-espera-receber-11-milhao-de-turistas-nas-proximas-duas-semanas",
+   "data": "2026-12-22T21:47+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "A cidade do Rio de Janeiro deve receber 1,1 milhão de turistas nas próximas duas semanas, quando ocorrem as festividades de Natal e Ano Novo. A estimativa foi divulgada nesta terça-feira (22) pela prefeitura, que apresentou o plano operacional para o período. A previsão para o período de 23 de dezembro a 3 de janeiro representa um aumento de 7,4% de visitantes nacionais e de 8,2% de internacionais . Notícias relacionadas: Mostra com 80 obras de Picasso circula pelo país e chega ao Rio. Turistas estrangeiros gastaram recorde de R$ 55,5 bi no Brasil em 2026. Operação Verão no Rio: críticas de tr"
+  },
+  {
+   "id": "n-9692522d5c",
+   "titulo": "Policiais são denunciados por obstruir câmeras na Operação Contenção",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/policiais-sao-denunciados-por-obstruir-cameras-na-operacao-contencao",
+   "data": "2026-12-22T21:02+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Quatro policiais militares do Batalhão de Operações Policiais Especiais (Bope) do Rio de Janeiro foram denunciados por impedirem as câmeras corporais de registrarem a incursão na área de mata do Complexo da Penha, durante a Operação Contenção. Dezenas de corpos foram retirados do local por moradores no dia seguinte à ação . O Ministério Público do Estado do Rio de Janeiro (MP-RJ) pediu que a Justiça torne os militares réus por desobediência a ordens superiores, por retirarem ou obstruírem deliberadamente as câmeras durante a operação, que foi realizada no dia 28 de outubro de 2025 e resultou n"
+  },
+  {
+   "id": "n-631bfc39ab",
+   "titulo": "Celina envia à Câmara projeto para executar reestruturação do BRB",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/celina-envia-camara-projeto-para-executar-reestruturacao-do-brb",
+   "data": "2026-12-22T21:01+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "stf"
+   ],
+   "pessoas": [],
+   "resumo": "A governadora do Distrito Federal, Celina Leão, encaminhou à Câmara Legislativa do Distrito Federal (CLDF) um projeto de lei que estabelece mecanismos para executar o acordo firmado entre o Governo do DF e a União para enfrentar a crise financeira do Banco de Brasília (BRB). A proposta foi enviada em regime de urgência e deve ser votada pelos deputados distritais nesta quarta-feira (23). O acordo foi homologado pelo ministro Luiz Fux , do Supremo Tribunal Federal (STF), em 18 de dezembro. Entre as medidas previstas, está a criação de uma empresa pública não financeira, que ficará responsável p"
+  },
+  {
+   "id": "n-ce64e0053e",
+   "titulo": "Goiás registra primeira morte por Mpox; 26 casos são investigados",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/goias-registra-primeira-morte-por-mpox-26-casos-sao-investigados",
+   "data": "2026-12-22T21:00+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "A Secretaria de Saúde de Goiás confirmou, nesta terça-feira (22), a primeira morte por Mpox no estado. Com isso, somam-se seis mortes em todo o país, com três no Rio de Janeiro e duas em São Paulo. Goiás tem 41 casos confirmados e 26 casos em investigação. A Mpox é especialmente perigosa para pessoas imunossuprimidas, ou seja, com a imunidade mais baixa. Um exemplo são pacientes com HIV. O óbito registrado em Goiás foi, inclusive, com paciente portador do HIV. Notícias relacionadas: Com 3.379 casos de Mpox, Brasil reforça importância da vacinação. São Paulo distribui 2,8 mil frascos de vacina "
+  },
+  {
+   "id": "n-1d67fbffbf",
+   "titulo": "Anvisa proíbe venda de incensos, cosméticos e produto médico",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-proibe-venda-de-incensos-cosmeticos-e-produto-medico",
+   "data": "2026-12-22T20:16+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "anvisa"
+   ],
+   "pessoas": [],
+   "resumo": "A Agência Nacional de Vigilância Sanitária (Anvisa) determinou, nesta terça-feira (22), a proibição de produtos como incensos, cosméticos e dispositivo médico. Ausência de regularização e fórmulas diferentes das aprovadas são alguns dos problemas. O órgão determinou a apreensão dos seguintes produtos: Incenso HXJ Chen, Incenso Aromatizador de Ambiente HXJ Chen e Aromatizador de Ambiente Repelente de Mosquito HXJ Chen. Notícias relacionadas: Anvisa proíbe venda de produto antimofo, sem registro sanitário. Anvisa proíbe importação de insumos para canetas emagrecedoras. Anvisa suspende suplemento"
+  },
+  {
+   "id": "n-de6125dd7e",
+   "titulo": "Brasileira se torna primeira mestra surdocega da América Latina",
+   "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/brasileira-se-torna-primeira-mestra-surdocega-da-america-latina",
+   "data": "2026-12-22T19:54+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "O ano era 1992, a cidade era Itabuna, no sul da Bahia. Grávida de seis meses, Sandra Farias deu à luz duas meninas, Janinne e Jéssica. Em decorrência da prematuridade do parto, Janinne ficou surdocega. Em busca de profissionais que ajudassem no desenvolvimento da criança, a família se mudou para Salvador. Essa mudança selou o destino de toda a família. Trinta e quatro anos depois, Janinne Pires Farias se tornaria a primeira pessoa surdocega congênita total da América Latina a obter o título de mestra. A defesa de sua dissertação ocorreu em 14 de dezembro, na Universidade Federal do Oeste da Ba"
+  },
+  {
+   "id": "n-cf791aad90",
+   "titulo": "Áudio: Congresso vai analisar autorização de empréstimo de R$ 3 bilhões ao BRB",
+   "url": "https://www12.senado.leg.br/noticias/audios/2026/12/congresso-vai-analisar-autorizacao-de-emprestimo-de-r-3-bilhoes-ao-brb",
+   "data": "2026-12-22T19:07:00+00:00",
+   "fonte": "senado",
+   "nos": [
+    "caixa",
+    "congresso"
+   ],
+   "pessoas": [],
+   "resumo": "A Presidência da República editou no sábado uma medida provisória — a MP 1.408/2026 — que autoriza a Caixa Econômica Federal a emprestar R$ 3 bilhões ao Banco de Brasília (BRB). Agora cabe ao Congresso Nacional analisar a matéria. Ouça o áudio."
+  },
+  {
+   "id": "n-a738871665",
+   "titulo": "Áudio: Davi encaminha ao Planalto ofício sobre veto europeu à carne brasileira",
+   "url": "https://www12.senado.leg.br/noticias/audios/2026/12/davi-encaminha-ao-planalto-oficio-sobre-veto-europeu-a-carne-brasileira",
+   "data": "2026-12-22T19:07:00+00:00",
+   "fonte": "senado",
+   "nos": [
+    "casa-civil"
+   ],
+   "pessoas": [
+    "davi-alcolumbre",
+    "tereza-cristina"
+   ],
+   "resumo": "O presidente Davi Alcolumbre informou em Plenário, na segunda-feira (21), que encaminhou à Casa Civil da Presidência da República um ofício da senadora Tereza Cristina (PP-MS). O documento pede a ativação dos mecanismos previstos na Lei de Reciprocidade Econômica em relação à União Europeia. De acordo com a senadora, a decisão de suspender a compra de carne do Brasil ignora fundamentos técnicos favoráveis da própria Comunidade Europeia."
+  },
+  {
+   "id": "n-7d09aad946",
+   "titulo": "Áudio: Idade máxima para vacinação contra HPV no SUS pode passar de 14 para 25 anos",
+   "url": "https://www12.senado.leg.br/noticias/audios/2026/12/idade-maxima-para-vacinacao-contra-hpv-no-sus-pode-passar-de-14-para-25-anos",
+   "data": "2026-12-22T19:02:00+00:00",
+   "fonte": "senado",
+   "nos": [
+    "camara",
+    "ms"
+   ],
+   "pessoas": [
+    "damares-alves"
+   ],
+   "resumo": "O aumento de 14 para 25 anos da idade máxima para a vacinação gratuita contra o HPV pelo Sistema Único de Saúde (SUS) foi aprovada pelos senadores e seguiu para análise da Câmara dos Deputados. O Projeto de Lei (PL) 4.829/2025, da senadora Dra. Eudócia (PSDB-AL), estabelece que cabe ao Ministério da Saúde assegurar os meios necessários para essa ampliação. A senadora Damares Alves (Republicanos-DF) disse que no Brasil o vírus é encontrado em mais de 50% dos homens e das mulheres jovens, entre 16 e 25 anos."
+  },
+  {
+   "id": "n-87089262ed",
+   "titulo": "Com 3.379 casos de Mpox, Brasil reforça importância da vacinação",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-com-3379-casos-de--mpox-em-2026-brasil-reforca-importancia-vacinacao",
+   "data": "2026-12-22T17:33+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "ms"
+   ],
+   "pessoas": [],
+   "resumo": "O Brasil já contabilizou 3.379 casos de mpox em 2026. Desse total, 351 pessoas diagnosticadas com a doença infecciosa causada pelo Monkeypox virus tiveram que ser hospitalizadas. Cinco pessoas morreram: três no Rio de Janeiro e duas em São Paulo. Os dados foram divulgados pelo Ministério da Saúde nesta terça-feira (22). Segundo a pasta, 94,3% das pessoas que adoeceram são do sexo masculino e 44,8% têm entre 30 e 39 anos. Além disso, 33% das pessoas infectadas vivem com HIV e 24% estão imunocomprometidas têm o sistema imunológico enfraquecido. Notícias relacionadas: São Paulo distribui 2,8 mil "
+  },
   {
    "id": "n-0448c62a8f",
    "titulo": "Seis em cada dez roubos na capital paulista têm celulares como alvo",
@@ -52072,550 +52680,6 @@
    "nos": [],
    "pessoas": [],
    "resumo": "A agenda dos presidenciáveis nesta quarta-feira (23) incluiu debates, entrevistas e encontros com apoiadores, além de visitas a instituições e atividades de campanha. >> Veja como foi o dia dos candidatos a presidente Edmilson Costa (PCB) O candidato Edmilson Costa participou do ato do comando de greve dos bancários, em Belo Horizonte, manifestando apoio aos grevistas. Notícias relacionadas: Maior colégio eleitoral do país, SP terá mais de 114 mil urnas . Eleições 2026: confira 6 dicas para ajudar a escolher seus candidatos. Casos de violência política de gênero crescem 11 vezes em 4 anos. Ele"
-  },
-  {
-   "id": "n-f54532ef81",
-   "titulo": "BC amplia controle sobre criptomoedas e mira carteiras próprias",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/bc-amplia-controle-sobre-criptomoedas-e-mira-carteiras-proprias",
-   "data": "2026-09-23T23:35+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "O Banco Central (BC) ampliou as regras de controle sobre operações com ativos virtuais. O órgão determinou que transferências de criptomoedas de valor igual ou superior a US$ 10 mil, feitas de ou para carteiras autocustodiadas, sejam comunicadas ao Conselho de Controle de Atividades Financeiras (Coaf). As novas regras entram em vigor em 1º de outubro de 2026 e também estabelecem novas exigências para empresas que atuam no mercado de ativos virtuais. A medida faz parte do conjunto de mecanismos de prevenção à lavagem de dinheiro e ao financiamento do terrorismo. Principais mudanças Notícias rel"
-  },
-  {
-   "id": "n-00fcd1055b",
-   "titulo": "Lei institui atendimento a vítimas de violência física e sexual",
-   "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-09/lei-institui-atendimento-vitimas-de-violencia-fisica-e-sexual",
-   "data": "2026-09-23T23:17+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Foi sancionada nesta quarta-feira (23) lei que institui protocolo de atendimento a mulheres, crianças e pessoas vítimas de violência física e sexual. Entre outros pontos, o protocolo determina que o primeiro atendimento à vítima de violência seja realizado por um profissional de segurança pública e que este deve garantir o encaminhamento imediato da vítima à unidade pública de saúde , assim como realizar o registro da ocorrência. Notícias relacionadas: Casos de violência política de gênero crescem 11 vezes em 4 anos. Condenados por violência doméstica terão de passar por reabilitação. A inicia"
-  },
-  {
-   "id": "n-23ee01b534",
-   "titulo": "Dólar aproxima-se de R$ 5,17, com notícias do exterior e eleições",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/dolar-aproxima-se-de-r-517-com-noticias-do-exterior-e-eleicoes",
-   "data": "2026-09-23T22:37+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "O dólar fechou em forte alta nesta quarta-feira (23), pressionado pela valorização da moeda estadunidense no exterior, pelo cenário eleitoral no Brasil e pela alta do petróleo. A divisa subiu mais de 1%, aproximando-se de R$ 5,17. A bolsa recuou quase 1%, voltando a ficar abaixo dos 186 mil pontos. Em Nova York, os principais índices também terminaram o dia em baixa, diante da alta dos juros dos Treasuries (títulos públicos estadunidenses) e das tensões no Oriente Médio. O petróleo subiu quase 3%, voltando a encostar nos US$ 100. Principais números Dólar comercial: R$ 5,169 (+1,27%); Ibovespa:"
-  },
-  {
-   "id": "n-569bb8099a",
-   "titulo": "Projeto incentiva criação de pistas de skate, ciclismo e esportes sobre rodas",
-   "url": "https://www.camara.leg.br/noticias/1304238-projeto-incentiva-criacao-de-pistas-de-skate-ciclismo-e-esportes-sobre-rodas",
-   "data": "2026-09-23T22:09+00:00",
-   "fonte": "camara",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Acácio Pinheiro/Agência Brasília Skate é um dos esportes que poderá ser incentivado caso o projeto seja aprovado O Projeto de Lei 3199/26 define regras nacionais para ampliar o acesso da população a modalidades como ciclismo, skate, patins, patinete e uso de cadeiras de rodas esportivas. A proposta cria a Política Nacional de Incentivo à Implantação de Pump Tracks e Espaços Multifuncionais para Esportes sobre Rodas. O texto prevê que o governo federal poderá oferecer apoio técnico e institucional aos estados, ao Distrito Federal e aos municípios interessados na criação das pistas. O auxílio ab"
-  },
-  {
-   "id": "n-638375fd0c",
-   "titulo": "TCU recomenda análise de alternativas à caducidade da Enel em SP",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/tcu-recomenda-analise-de-alternativas-caducidade-da-enel-em-sp",
-   "data": "2026-09-23T21:51+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "aneel",
-    "mme",
-    "tcu"
-   ],
-   "pessoas": [],
-   "resumo": "O plenário do Tribunal de Contas da União (TCU) recomendou nesta quarta-feira (23) que o Ministério de Minas e Energia (MME) e a Agência Nacional de Energia Elétrica (Aneel) estudem alternativas à caducidade da concessão da Enel São Paulo antes de uma eventual decisão pela extinção do contrato. A recomendação determina que sejam avaliados os efeitos da medida para os consumidores e para o sistema de distribuição de energia . O processo foi relatado pelo ministro Augusto Nardes. Notícias relacionadas: Justiça reconhece falhas da Enel em apagão de dezembro de 2025 em SP. Falhas na prestação de s"
-  },
-  {
-   "id": "n-858b68eb3e",
-   "titulo": "Anvisa alerta para venda irregular de tirzepatida em pó na internet",
-   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-09/anvisa-alerta-para-venda-irregular-de-tirzepatida-em-po-na-internet",
-   "data": "2026-09-23T21:49+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "anvisa"
-   ],
-   "pessoas": [],
-   "resumo": "A Agência Nacional de Vigilância Sanitária (Anvisa) divulgou um alerta, nesta quarta-feira (23), sobre a oferta irregular nas redes sociais de tirzepatida em pó. A substância é um medicamento injetável que ativa o receptor de GLP-1, presente nas chamadas canetas emagrecedoras. No Brasil, a tirzepatida regulamentada pela Anvisa é vendida em farmácias, sendo o princípio ativo presente no Mounjaro. Também pode ser encontrada em farmácias de manipulação, desde que o paciente tenha indicação e prescrição médica. Notícias relacionadas: Em 30 anos, obesidade triplica e atinge 1/4 da população adulta."
-  },
-  {
-   "id": "n-b422747e27",
-   "titulo": "Projeto isenta veículos oficiais de saúde de infrações de trânsito em urgências",
-   "url": "https://www.camara.leg.br/noticias/1304172-projeto-isenta-veiculos-oficiais-de-saude-de-infracoes-de-transito-em-urgencias",
-   "data": "2026-09-23T21:41+00:00",
-   "fonte": "camara",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Albari Rosa/AEN Paraná Carro do sistema de transplantes do Paraná utilizado para o transporte de órgãos O Projeto de Lei 3292/26 altera o Código de Trânsito Brasileiro (CTB) para garantir que veículos oficiais de saúde em serviço de urgência, emergência ou atendimento sanitário tenham livre circulação, parada e estacionamento, sem a aplicação de infrações de trânsito. Atualmente, a legislação confere essa prioridade apenas a ambulâncias, veículos de polícia, fiscalização de trânsito e socorro de incêndio. A proposta estende o benefício a carros oficiais utilizados no transporte de equipes médi"
-  },
-  {
-   "id": "n-99d5d3186f",
-   "titulo": "Projeto proíbe exportação de animais silvestres nativos do Brasil",
-   "url": "https://www.camara.leg.br/noticias/1306099-projeto-proibe-exportacao-de-animais-silvestres-nativos-do-brasil",
-   "data": "2026-09-23T21:13+00:00",
-   "fonte": "camara",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Proposta está em análise na Câmara dos Deputados"
-  },
-  {
-   "id": "n-f3290fc220",
-   "titulo": "Lei regulamenta atividade de psicopedagogia",
-   "url": "https://www12.senado.leg.br/noticias/materias/2026/09/23/lei-regulamenta-atividade-de-psicopedagogia",
-   "data": "2026-09-23T20:55:00+00:00",
-   "fonte": "senado",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Já está em vigor a lei que regulamenta o livre exercício da atividade de psicopedagogia — que une conhecimentos da psicologia e da pedagogia para a atuação nos processos de aprendizagem. A norma em questão é a Lei 15.519, de 2026, sancionada pela Presidência da República com um veto parcial. O texto foi publicado no Diário Oficial da União desta quarta-feira (23). O veto excluiu o dispositivo que, entre outras medidas, exigia a graduação em psicopedagogia para o exercício da atividade (ou outro curso superior combinado com experiência na área). O projeto que deu origem a essa norma é o PL 1.67"
-  },
-  {
-   "id": "n-8f3029c2a1",
-   "titulo": "Áudio: Lei dá nome de ex-prefeito a nova ponte entre Brasil e Paraguai",
-   "url": "https://www12.senado.leg.br/noticias/audios/2026/09/nova-lei-da-nome-de-ex-prefeito-a-nova-ponte-entre-brasil-e-paraguai",
-   "data": "2026-09-23T20:43:00+00:00",
-   "fonte": "senado",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "A Lei 15.507/2026, sancionada na segunda-feira (21), dá o nome de Heitor Miranda dos Santos ao trecho brasileiro da ponte sobre o rio Paraguai que liga Porto Murtinho (MS) a Carmelo Peralta, no Paraguai. A estrutura, que está em fase final de construção, integra a Rota Bioceânica, corredor rodoviário que conecta Brasil, Paraguai, Argentina e Chile. O nome é uma homenagem a um ex-prefeito de Porto Murtinho, que morreu em 2022, aos 69 anos. A lei teve origem no PL 780/2023, aprovado pelo Senado no início de setembro."
-  },
-  {
-   "id": "n-5c4e69ed70",
-   "titulo": "CNJ cancela R$ 4,7 bilhões em precatórios ligados ao Master",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-09/cnj-cancela-r-47-bilhoes-em-precatorios-ligados-ao-master",
-   "data": "2026-09-23T20:26+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "agu",
-    "senad",
-    "cnj"
-   ],
-   "pessoas": [],
-   "resumo": "O corregedor nacional de Justiça, Benedito Gonçalves, determinou nesta quarta-feira (23) o cancelamento de precatórios de usinas do setor sucroalcooleiro que negociaram os créditos com o Banco Master. Os títulos são avaliados em R$ 4,7 bilhões. A medida foi motivada por uma ação da Advocacia-Geral da União (AGU) para cancelar decisões do Tribunal Regional Federal (TRF) da 1ª Região, sediado em Brasília, que determinaram o depósito do valor de 16 precatórios em uma conta judicial, sem o trânsito em julgado dos processos que reconheceram a dívida da União. Notícias relacionadas: Fux pede a Senad"
-  },
-  {
-   "id": "n-9141366ee5",
-   "titulo": "Polícia investiga indução ao suicídio na morte de Isabelle no Ceará",
-   "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-09/policia-investiga-inducao-ao-suicidio-na-morte-de-isabelle-no-ceara",
-   "data": "2026-09-23T20:13+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "A Perícia Forense do Ceará (Pefoce) informou nesta quarta-feira (23) que as análises periciais preliminares apontam que Isabelle Caracristi, de 22 anos, se jogou do prédio. As investigações continuam para esclarecer o caso. O namorado João Munhoz Neto está preso sob suspeita de violência psicológica contra a namorada e de indução ao suicídio. A universitária foi encontrada morta no último dia 13 de setembro, no pátio de um edifício residencial, onde morava com o namorado e familiares dele, localizado no bairro Aldeota, em Fortaleza. Notícias relacionadas: Polícia do Ceará prende João Munhoz, n"
-  },
-  {
-   "id": "n-aa14bba6ec",
-   "titulo": "Lei regulamenta exercício da psicopedagogia com veto a requisitos de formação",
-   "url": "https://www.camara.leg.br/noticias/1306247-lei-regulamenta-exercicio-da-psicopedagogia-com-veto-a-requisitos-de-formacao",
-   "data": "2026-09-23T20:10+00:00",
-   "fonte": "camara",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Norma assegura continuidade do exercício para atuais psicopedagogos e define atribuições e regras de sigilo profissional"
-  },
-  {
-   "id": "n-eb588cf86b",
-   "titulo": "Franca (SP) passa a ser, por lei, Capital Nacional do Basquete",
-   "url": "https://www12.senado.leg.br/noticias/materias/2026/09/23/franca-sp-passa-a-ser-por-lei-capital-nacional-do-basquete",
-   "data": "2026-09-23T18:51:00+00:00",
-   "fonte": "senado",
-   "nos": [],
-   "pessoas": [
-    "renata-abreu",
-    "astronauta-marcos-pontes"
-   ],
-   "resumo": "A partir desta quarta-feira (23), o município de Franca (SP) é oficialmente a Capital Nacional do Basquete. A lei que confere o título à cidade de 365 mil habitantes está em vigor após ser publicada no Diário Oficial da União (Lei 15.514). A nova lei tem origem em projeto de lei da deputada Renata Abreu (Podemos-SP). O relator do PL 127/2019 no Senado foi o senador Astronauta Marcos Pontes (PL-SP). Em seu relatório na Comissão de Educação (CE), Pontes apontou que Franca é reconhecida pela relação histórica com o basquete desde a década de 1940, quando a modalidade passou a fazer parte da ident"
-  },
-  {
-   "id": "n-68afd10b90",
-   "titulo": "Piranguinho (MG) recebe título de Capital Nacional do Pé de Moleque",
-   "url": "https://www12.senado.leg.br/noticias/materias/2026/09/23/piranguinho-mg-recebe-titulo-de-capital-nacional-do-pe-de-moleque",
-   "data": "2026-09-23T18:50:00+00:00",
-   "fonte": "senado",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "A cidade de Piranguinho, no sul de Minas Gerais, recebeu o título de Capital Nacional do Pé de Moleque. A homenagem foi oficializada pela Lei 15.515, sancionada sem vetos e publicada no Diário Oficial da União desta quarta-feira (23). O reconhecimento valoriza a tradição centenária de produção artesanal do doce no município. A história começou em 1911, quando uma doceira passou a fabricar e vender pé de moleque na estação ferroviária da antiga linha Sapucahy. Com o tempo, a atividade se tornou um símbolo da identidade cultural e da economia local. A norma tem origem no PL 2.362/2022, apresenta"
-  },
-  {
-   "id": "n-12d9b0243e",
-   "titulo": "Por unanimidade, STF iguala tempo de licença-maternidade e adotante",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-09/por-unanimidade-stf-iguala-tempo-de-licencas-maternidade-e-adotante",
-   "data": "2026-09-23T18:50+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "stf"
-   ],
-   "pessoas": [],
-   "resumo": "O Supremo Tribunal Federal (STF) decidiu nesta quarta-feira (23) unificar os prazos de licença-maternidade e licença-adotante para mulheres. Por unanimidade, os ministros julgaram procedente uma ação da Procuradoria-Geral da República (PGR) para igualar o tempo dos benefícios . Notícias relacionadas: Iniciativas tentam facilitar acesso e permanência de mães na ciência. Adoção: novo aplicativo amplia busca ativa de crianças e adolescentes. Pelo entendimento firmado pela Corte, mães genitoras e adotantes têm direito a 180 dias de licença remunerada, sendo 120 dias de licença e outros 60 dias de "
-  },
-  {
-   "id": "n-b704d7a30d",
-   "titulo": "Furto ou roubo de combustíveis passa a ser punido com penas maiores",
-   "url": "https://www12.senado.leg.br/noticias/materias/2026/09/23/furto-ou-roubo-de-combustiveis-passa-a-ser-punido-com-penas-maiores",
-   "data": "2026-09-23T18:35:00+00:00",
-   "fonte": "senado",
-   "nos": [],
-   "pessoas": [
-    "juninho-do-pneu"
-   ],
-   "resumo": "Foi sancionada nessa terça-feira (22), a Lei 15.517, que aumenta as penas para furto ou roubo de petróleo, gás, etanol, gasolina, diesel, biocombustíveis ou lubrificantes. A lei decorre do PL 1.482/2019, do deputado Juninho do Pneu (PSDB-RJ). O projeto foi aprovado no Senado no último dia 2 de setembro. Para o furto de combustíveis, o projeto prevê pena de 4 a 10 anos de reclusão e multa. Pela lei até então em vigor, a mesma dos furtos simples, a pena ia de 1 a 6 anos de reclusão, ou 2 a 8 anos em caso de furto qualificado (como ações em grupo), além da multa. No caso do roubo, que envolve vio"
-  },
-  {
-   "id": "n-01ae3e1aa7",
-   "titulo": "Transporte e insegurança fazem 40% das mulheres desistirem de emprego",
-   "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-09/transporte-e-inseguranca-fazem-40-das%20mulheres-desistirem-de-emprego",
-   "data": "2026-09-23T18:23+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "No Brasil, quatro em cada dez mulheres (39%) já abriram mão de uma vaga de emprego ou oportunidade profissional em virtude de dificuldades de deslocamento . Os fatores desfavoráveis são falta de segurança, custo com os quais teriam de arcar para cobrir o serviço, tempo e território, conforme aponta a pesquisa O Direito de Ir, Vir e Viver , da Indique, consultoria de diversidade e inclusão racial, em parceria com a organização feminista Think Eva e a 99. Mais da metade (54%) também deixou de comparecer a um compromisso de trabalho ou recusou um convite desse tipo pelos mesmos motivos. E um quin"
-  },
-  {
-   "id": "n-c46909f509",
-   "titulo": "Áudio: Violência contra mulher com deficiência é disseminada, dizem debatedores",
-   "url": "https://www12.senado.leg.br/noticias/audios/2026/09/violencia-contra-mulher-com-deficiencia-e-disseminada-dizem-debatedores",
-   "data": "2026-09-23T18:20:00+00:00",
-   "fonte": "senado",
-   "nos": [],
-   "pessoas": [
-    "mara-gabrilli"
-   ],
-   "resumo": "A Comissão de Direitos Humanos (CDH) promoveu audiência pública nesta quarta-feira (23) para apresentar e avaliar os resultados de pesquisa inédita sobre a violência contra a mulher com deficiência. O levantamento foi feito pelo Instituto de Pesquisa DataSenado, em parceria com o Observatório da Mulher contra a Violência (OMV). Pela pesquisa, 38% das mulheres com deficiência já sofreram algum tipo de violência. O debate foi requerido pela senadora Mara Gabrilli (PSD-SP)."
-  },
-  {
-   "id": "n-492021ca63",
-   "titulo": "Fux pede a Senado posição sobre acessos de Vorcaro e esposa de Moraes",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-09/fux-pede-senado-posicao-sobre-acesso-de-vorcaro-e-esposa-de-moraes",
-   "data": "2026-09-23T18:08+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "stf"
-   ],
-   "pessoas": [
-    "davi-alcolumbre"
-   ],
-   "resumo": "O ministro Luiz Fux, do Supremo Tribunal Federal (STF), deu prazo de dez dias para o presidente do Senado, Davi Alcolumbre, se manifestar sobre o pedido de acesso a eventuais registros de entrada e saída da advogada Viviane Barci, esposa do ministro Alexandre de Moraes, e do ex-banqueiro Daniel Vorcaro no Senado. Fux é o relator do mandado de segurança no qual o vereador de Curitiba Guilherme Kilter (Novo) pede que a Corte obrigue o Senado a fornecer eventuais registros de entrada e saída de Viviane, Vorcaro e outros citados. Notícias relacionadas: Fux vai relatar ação sobre idas da esposa de "
-  },
-  {
-   "id": "n-cced077582",
-   "titulo": "ANP aplicou R$ 200 milhões em multas por alta abusiva de combustíveis",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/anp-aplicou-r-200-milhoes-em-multas-por-alta-abusiva-de-combustiveis",
-   "data": "2026-09-23T17:35+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "anp",
-    "senacon"
-   ],
-   "pessoas": [],
-   "resumo": "A Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) aplicou mais de R$ 200 milhões em multas a distribuidoras de combustíveis por aumento abusivo de preços. Segundo a agência, alguns dos casos resultaram em elevação superior a 1.350% nas margens brutas das empresas, indicando a dimensão das variações identificadas nas investigações. Notícias relacionadas: Senacon inicia operação para apurar abusos nos preços de combustíveis. Novas medidas para combustíveis terão impacto de R$ 7 bilhões por mês. As penalidades decorrem de decisões de primeira instância administrativa em autos de"
-  },
-  {
-   "id": "n-1af10a229d",
-   "titulo": "Pesquisa do DataSenado revela violência contra 38% das mulheres com deficiência",
-   "url": "https://www12.senado.leg.br/noticias/materias/2026/09/23/pesquisa-do-datasenado-revela-violencia-contra-38-das-mulheres-com-deficiencia",
-   "data": "2026-09-23T17:32:00+00:00",
-   "fonte": "senado",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Mais de 4,4 milhões de brasileiras com deficiência já sofreram violência doméstica ou familiar praticada por um homem. O número corresponde a 38% das mulheres com deficiência no país, percentual superior aos 25% registrados entre aquelas sem deficiência. Os dados foram apresentados nesta quarta-feira (23), em audiência pública na Comissão de Direitos Humanos (CDH), que marcou o lançamento de pesquisa inédita do DataSenado e do Observatório da Mulher contra a Violência (OMV). Participantes da audiência defenderam que os resultados sejam utilizados pelos órgãos e gestores responsáveis pelas polí"
-  },
-  {
-   "id": "n-f29f1ce506",
-   "titulo": "Zambelli pede ao STF salvo-conduto para vir ao Brasil votar na mãe",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-09/zambelli-pede-ao-stf-salvo-conduto-para-vir-ao-brasil-votar-na-mae",
-   "data": "2026-09-23T17:29+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "stf",
-    "iphan"
-   ],
-   "pessoas": [],
-   "resumo": "A ex-deputada Carla Zambelli pediu ao Supremo Tribunal Federal (STF) um salvo-conduto para que possa retornar ao Brasil com o objetivo de votar em sua mãe, Rita Luzia Zambelli Salgado, candidata a deputada federal pelo PL de São Paulo. Na peça protocolada na segunda-feira (22), a defesa afirma haver mandados de prisão em aberto contra a Zambelli e que a Justiça italiana negou a extradição dela para o Brasil, tendo considerado duvidosa a imparcialidade da Primeira Turma do STF, colegiado responsável por duas condenações contra a ex-deputada. Notícias relacionadas: Iphan tomba primeiro quilombo "
-  },
-  {
-   "id": "n-cab76ce3e7",
-   "titulo": "Saiba como dar entrada em inventário extrajudicial",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/saiba-como-dar-entrada-em-inventario-extrajudicial",
-   "data": "2026-09-23T17:02+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "A morte de um ente querido é um momento de dor, adaptação e reorganização da vida familiar. Em meio ao luto, os familiares também precisam lidar com questões práticas, como documentos, patrimônio, eventuais dívidas e a própria organização da sucessão. O inventário extrajudicial, realizado por escritura pública em cartório, pode ser uma alternativa mais célere e menos burocrática quando estão presentes os requisitos legais. Se houver consenso entre os herdeiros e com a documentação organizada, o procedimento pode ser conduzido com maior agilidade e menor desgaste para as famílias . Notícias rel"
-  },
-  {
-   "id": "n-a915323fd5",
-   "titulo": "Iphan tomba primeiro quilombo do RJ e revalida registros de patrimônio",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-09/iphan-tomba-primeiro-quilombo-do-RJ-e-revalida-registros-de-patrimonio",
-   "data": "2026-09-23T16:39+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "iphan"
-   ],
-   "pessoas": [],
-   "resumo": "O Instituto do Patrimônio Histórico e Artístico Nacional (Iphan) reconheceu novos bens e revalidou patrimônios culturais brasileiros. Entre eles, o Quilombo Ferreira Diniz – o primeiro quilombo urbano tombado pelo Iphan no Rio de Janeiro. A decisão foi tomada na terça-feira (22), durante a 114ª reunião do Conselho Consultivo do instituto. Notícias relacionadas: Instalação no Sesc Pompeia denuncia marcas do tráfico de escravizados. Primavera dos Museus busca ampliar acesso à cultura em todo o país. Conceição Evaristo é homenageada do CineBH. Localizado na Glória, bairro do Rio de Janeiro, o Qui"
-  },
-  {
-   "id": "n-7e5e1df2a0",
-   "titulo": "Em 30 anos, obesidade triplica e atinge 1/4 da população adulta",
-   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-09/em-30-anos-obesidade-triplica-no-pais-e-atinge-14-da-populacao",
-   "data": "2026-09-23T16:01+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Um estudo publicado neste mês no site da revista Lancet mostra que a prevalência de obesidade no país em adultos mais do que triplicou no período de 1990 a 2023. A pesquisa é parte da série de estudos Carga Global de Doenças (GBD, do inglês Global Burden of Disease ) e mostra que, entre os adultos com 25 anos ou mais de idade, a prevalência passou de 7,8% para 27,7% no período de três décadas. O Brasil foi o país que apresentou maior crescimento entre os 17 países latino-americanos pesquisados. Notícias relacionadas: SUS vai ofertar canetas emagrecedoras para pacientes com obesidade. Uma em ca"
-  },
-  {
-   "id": "n-3c1a7ee79a",
-   "titulo": "Flagrante por drogas gera mais prisão preventiva do que outros crimes",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-09/flagrante-por-drogas-gera-mais-prisao-preventiva-do-que-outros-crimes",
-   "data": "2026-09-23T15:52+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "cnj"
-   ],
-   "pessoas": [],
-   "resumo": "As prisões em flagrante por crimes relacionados a drogas resultam em prisões provisórias mais frequentemente do que os flagrantes de outros delitos. É o que aponta uma pesquisa realizada pelo Conselho Nacional de Justiça (CNJ). Seis em cada dez pessoas (60%) flagradas com entorpecentes tiveram a prisão preventiva decretada após serem apresentadas pela autoridade policial ao juiz responsável pela audiência de custódia, segundo dados do boletim Audiências de Custódia de Crimes Relacionados a Drogas , ao qual a Agência Brasil teve acesso em primeira mão. Notícias relacionadas: Comissão Global sob"
-  },
-  {
-   "id": "n-8738ddf0f8",
-   "titulo": "Bolsa de Iniciação à Docência passa a ter regras definidas em lei",
-   "url": "https://www12.senado.leg.br/noticias/materias/2026/09/23/pibid-passa-a-ter-regras-definidas-em-lei",
-   "data": "2026-09-23T15:17:00+00:00",
-   "fonte": "senado",
-   "nos": [
-    "capes",
-    "mec"
-   ],
-   "pessoas": [],
-   "resumo": "Nova lei institui o Programa Institucional de Bolsa de Iniciação à Docência (Pibid), que oferece bolsas a estudantes de licenciatura para atividades de formação em escolas públicas. A Lei 15.518/2026 define os objetivos, os princípios, as modalidades de bolsas, a participação das instituições de ensino superior e das redes públicas de educação básica e a avaliação do programa. A nova regra estabelece que o Pibid será desenvolvido no âmbito do Ministério da Educação (MEC) e da Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (Capes), em parceria com instituições de ensino superior e "
-  },
-  {
-   "id": "n-e95f918811",
-   "titulo": "Atendimento a vítima de estupro e outras violências ganha protocolo unificado",
-   "url": "https://www12.senado.leg.br/noticias/materias/2026/09/23/atendimento-a-vitima-de-estupro-e-outras-violencias-ganha-protocolo-unificado",
-   "data": "2026-09-23T14:55:00+00:00",
-   "fonte": "senado",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Mulheres, crianças, adolescentes e pessoas em situação de vulnerabilidade vítimas de estupro ou de outras formas de violência física agora contam com um protocolo integrado para orientar o atendimento por órgãos de saúde e segurança pública. A Lei 15.516, publicada no Diário Oficial da União (DOU) desta quarta-feira (23), estabelece regras para o acolhimento, atendimento médico, preservação de provas e realização de perícias, além de medidas para evitar a revitimização (quando a vítima é exposta a novo sofrimento ou constrangimento ao buscar ajuda na saúde, polícia ou Justiça). Pela nova lei, "
-  },
-  {
-   "id": "n-fde04c7440",
-   "titulo": "Petrobras fecha acordo de cooperação na área de petróleo em Moçambique",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/petrobras-fecha-acordo-para-cooperar-na-area-de-petroleo-em-mocambique",
-   "data": "2026-09-23T14:38+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "petrobras"
-   ],
-   "pessoas": [],
-   "resumo": "A Petrobras anunciou nesta quarta-feira (23) a assinatura de um memorando de entendimento (MoU, na sigla em inglês) para cooperação estratégica na área de petróleo e gás em Moçambique, país da costa sudeste da África. O acordo foi firmado na terça-feira (22) com a Empresa Nacional de Hidrocarbonetos (ENH), braço comercial do Estado moçambicano para a pesquisa, produção, processamento, comercialização e distribuição de petróleo e gás. Notícias relacionadas: Nova lei aumenta penas para furto e roubo de combustíveis. Brasil chega a 35% dos empreendedores com CNPJ. Petrobras aprova adesão à subven"
-  },
-  {
-   "id": "n-2f71e26018",
-   "titulo": "Planos de saúde terão que cobrir DIU hormonal em casos de endometriose",
-   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-09/planos-de-saude-terao-que-cobrir-diu-hormonal-em-casos-de-endometriose",
-   "data": "2026-09-23T14:17+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "ans"
-   ],
-   "pessoas": [],
-   "resumo": "A Agência Nacional de Saúde Suplementar (ANS) aprovou a inclusão, na lista de cobertura obrigatória por operadoras de planos de saúde, do dispositivo intrauterino (DIU) hormonal para pacientes com endometriose. Em nota, a ANS informou que a decisão vale para casos onde há contraindicação ou não adesão a contraceptivos orais combinados. A regra inclui tanto o dispositivo quanto o processo de inserção e passa a valer a partir do dia 1º de outubro. Notícias relacionadas: Saúde qualifica assistência para prevenir progressão de doença renal. Plano de saúde terá que cobrir mamografia digital para to"
-  },
-  {
-   "id": "n-14ac72b4f6",
-   "titulo": "TSE cria ferramenta de IA para acesso a informações sobre eleições",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-09/tse-cria-ferramenta-de-ia-para-acesso-informacoes-sobre-eleicoes",
-   "data": "2026-09-23T14:13+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "tse"
-   ],
-   "pessoas": [],
-   "resumo": "Um assistente virtual, criado pelo Tribunal Superior Eleitoral (TSE), ajudará os eleitores brasileiros a acessarem informações e esclarecerem dúvidas sobre o pleito que elegerá, em 2026, presidente e governadores, além dos representantes da população nos legislativos federal, estadual e distrital. Tudo de forma rápida e com linguagem acessível. Tendo como base a Inteligência Artificial (IA), o ChatVote pode ser acessado por meio de um ícone localizado no canto inferior direito do portal do TSE ou pelo aplicativo e-Título. Notícias relacionadas: TSE vai enviar alertas no e-Título com orientaçõe"
-  },
-  {
-   "id": "n-33dfbe8b74",
-   "titulo": "Anac muda regras em caso de atrasos e cancelamentos de voos",
-   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-09/anac-muda-regras-em-caso-de-atrasos-e-cancelamentos-de-voos",
-   "data": "2026-09-23T14:04+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "anac",
-    "senacon"
-   ],
-   "pessoas": [],
-   "resumo": "A Agência Nacional de Aviação Civil (Anac) aprovou mudanças nas regras do transporte aéreo de passageiros que ampliam as obrigações das companhias aéreas de informar clientes sobre atrasos, cancelamentos e interrupções de voos. As alterações entram em vigor 30 dias após a publicação da resolução no Diário Oficial da União . Entre as principais novidades, as empresas deverão informar, no momento da compra da passagem, que a operação aérea pode sofrer mudanças por motivos como condições meteorológicas e exigências de segurança. Notícias relacionadas: Senacon inicia operação para apurar abusos no"
-  },
-  {
-   "id": "n-cab4f67129",
-   "titulo": "Programa de bolsas vai incentivar formação para a educação básica",
-   "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-09/programa-de-bolsas-vai-incentivar-formacao-para-educacao-basica",
-   "data": "2026-09-23T13:48+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "mec"
-   ],
-   "pessoas": [],
-   "resumo": "O Programa Institucional de Bolsa de Iniciação à Docência (Pibid) passa a integrar, nesta quarta-Feira (23), as ações de incentivo à educação básica brasileira . O objetivo é fortalecer e valorizar a formação de professores para atuar na etapa inicial do ensino. De acordo com a Lei nº 15.518/2026 , estudantes de cursos de licenciatura poderão receber bolsas de iniciação à docência para participar de atividades de formação em escolas públicas. Notícias relacionadas: MEC lança diretrizes para ensino de arte na educação básica. Ideb mostra avanço da educação básica no país. As ações serão desenvo"
-  },
-  {
-   "id": "n-0bda338229",
-   "titulo": "Senacon inicia operação para apurar abusos nos preços de combustíveis",
-   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-09/senacon-faz-operacao-para-apurar-abusos-nos-precos-de-combustiveis",
-   "data": "2026-09-23T13:48+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "anp",
-    "senacon"
-   ],
-   "pessoas": [],
-   "resumo": "A Secretaria Nacional do Consumidor (Senacon) iniciou, nesta quarta-feira (23), operação nacional para apurar possíveis aumentos abusivos nas margens de lucro de postos de combustíveis. A medida ocorre após a Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) receber cerca de 330 denúncias sobre suspeitas de altas indevidas nos preços. Com base em autos de fiscalização encaminhados pela ANP, a Senacon instaurou 70 processos administrativos sancionadores contra postos de combustíveis. Os estabelecimentos terão 20 dias para apresentar defesa. Margens de lucro abusivas Notícias rel"
-  },
-  {
-   "id": "n-8dbd0652a1",
-   "titulo": "Vídeo: Eleições 2026: veja o significado de cada dígito do número dos candidatos",
-   "url": "https://www12.senado.leg.br/noticias/videos/2026/09/eleicoes-2026-veja-o-significado-de-cada-digito-do-numero-dos-candidatos",
-   "data": "2026-09-23T13:45:00+00:00",
-   "fonte": "senado",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "O 1º turno da eleição está marcado para 4 de outubro, e os números dos candidatos já estão espalhados pelas ruas. Mas você conhece o significado por trás de cada dígito do seu voto? Os dois primeiros números representam os partidos políticos, que no Brasil chegam a 30 — número considerado alto em comparação com outros países democráticos. (Com ilustrações animadas da Justiça Eleitoral)"
-  },
-  {
-   "id": "n-6fa7e715e9",
-   "titulo": "Áudio: Faltas disciplinares em cartórios passam a prescrever em 5 anos",
-   "url": "https://www12.senado.leg.br/noticias/audios/2026/09/faltas-disciplinares-em-cartorios-passam-a-prescrever-em-5-anos",
-   "data": "2026-09-23T13:40:00+00:00",
-   "fonte": "senado",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Notários e registradores, que são os responsáveis por serviços prestados em cartórios, agora têm prazo de cinco anos para responder por faltas disciplinares em todo o Brasil. É o que determina a Lei 15.509/2026, publicada no Diário Oficial da União nesta terça-feira (22). Antes, cada estado, além do DF, determinava um prazo diferente. A nova norma é derivada de um projeto (PL 3.453/2024) aprovado no Plenário do Senado em 1º de setembro com relatoria da senadora Dra. Eudócia (PSDB-AL)."
-  },
-  {
-   "id": "n-1634ffca2e",
-   "titulo": "Vídeo: CDH debate violência contra a mulher com deficiência - 23/9/26",
-   "url": "https://www12.senado.leg.br/noticias/videos/2026/09/ao-vivo-cdh-debate-violencia-contra-a-mulher-com-deficiencia-23-9-26",
-   "data": "2026-09-23T13:29:00+00:00",
-   "fonte": "senado",
-   "nos": [],
-   "pessoas": [],
-   "resumo": ""
-  },
-  {
-   "id": "n-0f8ee6df68",
-   "titulo": "Corpos de vítimas de queda de helicóptero em SC são liberados",
-   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-09/corpos-de-vitimas-de-queda-de-helicoptero-em-sc-sao-liberados",
-   "data": "2026-09-23T13:24+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Os corpos dos cinco ocupantes do helicóptero que caiu na serra de Santa Catarina foram liberados para as famílias pelo Instituto Médico Legal (IML) de Florianópolis. As vítimas, entre elas o cantor sertanejo Rick Sollo, da dupla Rick & Renner, passaram por processo de reconhecimento por papiloscopia, exame feito por meio das impressões digitais. A queda da aeronave modelo Bell 430 ocorreu no último domingo (20), e os destroços foram encontrados ao meio-dia dessa terça-feira (22) na região de Urubici. Além de Rick, estavam a bordo também o piloto Antônio Roberto Nóbrega de Araújo, o copiloto Le"
-  },
-  {
-   "id": "n-8ae054a92c",
-   "titulo": "Expedição do SUS vai atender indígenas Yanomami em Roraima",
-   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-09/expedicao-do-sus-vai-atender-indigenas-yanomami-em-roraima",
-   "data": "2026-09-23T13:10+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "ms"
-   ],
-   "pessoas": [],
-   "resumo": "O Ministério da Saúde inicia nesta quarta-feira (23) nova expedição de atenção especializada à saúde indígena no território Yanomami, em Roraima. A ação segue até o próximo dia 30 e será concentrada no Polo Base Surucucu. Em nota, a pasta informou que tem como previsão realizar 750 procedimentos, incluindo consultas nas áreas de pediatria, clínica médica e saúde da mulher, além de exames laboratoriais e ultrassonografias. Notícias relacionadas: Óbitos por malária na terra Yanomami caíram 80% em 2025, diz governo. Segurança alimentar e povos indígenas têm R$ 64,3 milhões em crédito. Os serviços"
-  },
-  {
-   "id": "n-14efecd118",
-   "titulo": "Brasil chega a 35% dos empreendedores com CNPJ",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/brasil-chega-a-35-dos-empreendedores-com-registro-no-cnpj",
-   "data": "2026-09-23T13:02+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "ibge"
-   ],
-   "pessoas": [],
-   "resumo": "De cada 100 empreendedores no Brasil no ano passado, 35 tinham registro no Cadastro Nacional da Pessoa Jurídica (CNPJ), o que equivale a 10,7 milhões de pessoas nessa condição . Essa é a maior proporção já registrada pelo Instituto Brasileiro de Geografia e Estatística ( IBGE ). Em 2025, o país tinha 103 milhões de pessoas ocupadas, sendo 30,6 milhões consideradas empreendedoras, o que inclui empregadores e trabalhadores por conta própria. Quase 20 milhões (65% deles) não tinham CNPJ. Notícias relacionadas: Governo reduz projeção do PIB para 2% em 2026 e 2,3% em 2027. Arrecadação federal ultra"
-  },
-  {
-   "id": "n-1c45d3bd19",
-   "titulo": "Anvisa publica registro de medicação para hipoparatireoidismo crônico",
-   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-09/anvisa-publica-registro-de-medicacao-para-hipoparatireoidismo-cronico",
-   "data": "2026-09-23T12:48+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "anvisa"
-   ],
-   "pessoas": [],
-   "resumo": "A Agência Nacional de Vigilância Sanitária (Anvisa) publicou o registro do medicamento Yorvipath (palopegteriparatida), terapia de reposição do hormônio da paratireoide indicada para o tratamento de adultos com hipoparatireoidismo crônico. Em nota, a agência destacou que a condição é rara, mas tratável, causa baixos níveis de cálcio no sangue e geralmente é causada por danos às glândulas paratireoides durante cirurgias, mas também pode ser provocada por doenças genéticas e autoimunes. Notícias relacionadas: Nova diretriz muda tratamento da tireoide na gestação. Segundo a Anvisa, a palopegterip"
-  },
-  {
-   "id": "n-ef2e46d428",
-   "titulo": "Zanin nega liminar para obrigar Senado a instalar CPI sobre Master",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-09/zanin-nega-liminar-para-obrigar-senado-instalar-cpi-sobre-master",
-   "data": "2026-09-23T12:47+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "stf"
-   ],
-   "pessoas": [
-    "davi-alcolumbre"
-   ],
-   "resumo": "O ministro Cristiano Zanin, do Supremo Tribunal Federal (STF), negou pedido de liminar (decisão provisória) para determinar a instalação de uma Comissão Parlamentar de Inquérito (CPI) sobre o caso Master no Senado. O pedido foi feito pelo senador Alessandro Viana (MDB-SE), em mandado de segurança. Na decisão assinada nessa terça-feira (22), Zanin entendeu não ter ficado comprovada a omissão do presidente do Senado, Davi Alcolumbre (União-AP), ao não instalar a CPI. Notícias relacionadas: Mendonça acusa Moraes de direcionar investigação no STF. Zanin: não dá para investigar Moraes sem julgar at"
-  },
-  {
-   "id": "n-eb2199fa9a",
-   "titulo": "Presidente da República visita obras da BR-116 em Nova Iguaçu (RJ)",
-   "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/presidente-da-republica-visita-obras-da-br-116-em-nova-iguacu-rj",
-   "data": "2026-09-23T12:39:00+00:00",
-   "fonte": "planalto",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Agenda será às 9h de quinta-feira, 24, no Sesc Nova Iguaçu"
-  },
-  {
-   "id": "n-52c5c167e0",
-   "titulo": "PF faz operação contra entrada ilegal de eletrônicos no país",
-   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-09/pf-faz-operacao-contra-entrada-ilegal-de-eletronicos-no-pais",
-   "data": "2026-09-23T11:14+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "pf"
-   ],
-   "pessoas": [],
-   "resumo": "A Polícia Federal (PF) faz operação, nesta quarta-feira (23), contra a entrada ilegal de produtos eletrônicos no país. De acordo com a PF, o esquema fazia declarações falsas de suas remessas postais à Receita Federal, com o objetivo de não pagar o valor devido de importação dos itens. A operação Tegmen cumpre quatro mandados de busca e apreensão em endereços residenciais e estabelecimentos comerciais nos bairros da Barra da Tijuca e do Recreio dos Bandeirantes, na zona sudoeste do Rio de Janeiro. Notícias relacionadas: PF faz ação para combater entrada clandestina de eletrônicos no Brasil. Pol"
-  },
-  {
-   "id": "n-c47f778560",
-   "titulo": "Dermatite atópica impacta pele, sono e autoestima: saiba como tratar",
-   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-09/dermatite-atopica-impacta-pele-sono-e-autoestima-saiba-como-tratar",
-   "data": "2026-09-23T10:30+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Uma doença de pele que atinge não só a pele. Mas o sono, a saúde mental e até a autoestima dos pacientes. Em manifestações crônicas, a coceira gera feridas que deixam a pele sensível ao menor toque. De tecido a água, tudo dói. Essa é a realidade de muitos pacientes que convivem com a dermatite atópica - uma doença inflamatória e crônica cujo principal sintoma é a coceira, muitas vezes, extrema. A estudante de medicina Clara Emery, 23 anos, conta que já teve de tomar antibiótico para evitar que as feridas na pele - que ficava em carne viva - infeccionassem. Nas manifestações mais severas, as do"
-  },
-  {
-   "id": "n-6f36eb1519",
-   "titulo": "Líder índígena pede na ONU retirada de invasores de sua Terra",
-   "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-09/lider-indigena-pede-na-onu-retirada-de-invasores-de-sua-terra",
-   "data": "2026-09-23T10:27+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "As violações enfrentadas pelos povos da Terra Indígena Uru Eu Wau Wau, em Rondônia, que vêm sofrendo com a invasão de seu território por não indígenas, serão denunciadas nesta quarta-feira (23) pelo líder indígena Bitaté. O discurso, previsto para as 16h, será feito no Conselho de Direitos Humanos da Organização das Nações Unidas (ONU), durante o Diálogo Interativo com o Mecanismo de Especialistas sobre os Direitos dos Povos Indígenas. Representando a Associação Jupau, a Conectas Direitos Humanos e a Associação Kanindé, Bitaté mostrará que, apesar dessa terra indígena já ter sido homologada no"
-  },
-  {
-   "id": "n-d64a4d8569",
-   "titulo": "Mega-Sena acumula para R$ 38 milhões; confira os números sorteados",
-   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-09/mega-sena-acumula-para-r-38-milhoes-confira-os-numeros-sorteados",
-   "data": "2026-09-23T00:30+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "caixa"
-   ],
-   "pessoas": [],
-   "resumo": "Nenhum apostador acertou as seis dezenas do Concurso 3.061 da Mega-Sena, realizado nesta terça-feira (22). O prêmio acumulou e está estimado em R$ 38 milhões para o próximo sorteio. Os números sorteados foram: 24 - 25 - 28 - 37 - 47 - 55 39 apostas acertaram cinco dezenas e irão receber R$ 42.199,06 cada 2.148 apostas acertaram quatro dezenas e irão receber R$ 1.262,94 cada Apostas Para o próximo concurso, as apostas podem ser feitas até as 20h (horário de Brasília) de quinta-feira (24), em qualquer lotérica do país ou pela internet, no site ou aplicativo da Caixa. A aposta simples, com seis d"
   }
  ]
 }
