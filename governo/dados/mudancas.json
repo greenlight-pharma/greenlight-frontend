@@ -1,6 +1,6 @@
 {
  "meta": {
-  "gerado_em": "2026-12-28T20:42+00:00",
+  "gerado_em": "2026-12-29T17:50+00:00",
   "gerado_por": "scripts/governo/agentes/agente_dou.py",
   "janela_dias": 120,
   "fonte": {
@@ -10,12 +10,54 @@
   "regra": "O feed registra o que o DOU publicou, com link para cada ato. Ocupantes no grafo só mudam com revisão humana.",
   "contagem": {
    "comando": 1,
-   "alta": 23,
-   "outra": 152
+   "alta": 24,
+   "outra": 153
   },
-  "refinados_por_claude": 0
+  "refinados_por_claude": 2
  },
  "mudancas": [
+  {
+   "id": "dou-95ac46e6f64f",
+   "data": "2026-12-28",
+   "publicado_em": "2026-12-29",
+   "tipo": "nomeacao",
+   "cargo": "Secretária Nacional de Integração e Articulação de Plataformas Sociais Eletrônicas do Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome",
+   "codigo": "CCE 1.17.",
+   "entra": "Analúcia Faggion Alonso",
+   "sai": null,
+   "interino": false,
+   "a_pedido": false,
+   "desde": null,
+   "no_id": "mds",
+   "nivel": "alta",
+   "ato": "Portaria nº 1.209, de 28/12/2026",
+   "assinante": "Casa Civil da Presidência da República",
+   "fonte": "https://www.in.gov.br/web/dou/-/portarias-de-28-de-dezembro-de-2026-753010729",
+   "fonte_nome": "DOU, seção 2",
+   "origem": "dou",
+   "resumo": "Analúcia Faggion Alonso assume a Secretaria Nacional de Integração e Articulação de Plataformas Sociais Eletrônicas do Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome."
+  },
+  {
+   "id": "dou-d75a02d2d1c5",
+   "data": "2026-12-28",
+   "publicado_em": "2026-12-29",
+   "tipo": "saida",
+   "cargo": "Superintendente-Adjunto da Superintendência-Geral do Conselho Administrativo de Defesa Econômica - Cade",
+   "codigo": "CCE 1.15",
+   "entra": null,
+   "sai": "Felipe Neiva Mundim",
+   "interino": false,
+   "a_pedido": false,
+   "desde": "2026-12-01",
+   "no_id": "cade",
+   "nivel": "outra",
+   "ato": "Portaria nº 1.210, de 28/12/2026",
+   "assinante": "Casa Civil da Presidência da República",
+   "fonte": "https://www.in.gov.br/web/dou/-/portarias-de-28-de-dezembro-de-2026-753010729",
+   "fonte_nome": "DOU, seção 2",
+   "origem": "dou",
+   "resumo": "Felipe Neiva Mundim deixa o cargo de Superintendente-Adjunto da Superintendência-Geral do Cade."
+  },
   {
    "id": "dou-e457c6564ce8",
    "data": "2026-12-18",
