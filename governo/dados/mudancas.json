@@ -1,6 +1,6 @@
 {
  "meta": {
-  "gerado_em": "2026-12-29T17:50+00:00",
+  "gerado_em": "2026-12-30T23:03+00:00",
   "gerado_por": "scripts/governo/agentes/agente_dou.py",
   "janela_dias": 120,
   "fonte": {
@@ -10,10 +10,10 @@
   "regra": "O feed registra o que o DOU publicou, com link para cada ato. Ocupantes no grafo só mudam com revisão humana.",
   "contagem": {
    "comando": 1,
-   "alta": 24,
-   "outra": 153
+   "alta": 25,
+   "outra": 148
   },
-  "refinados_por_claude": 2
+  "refinados_por_claude": 0
  },
  "mudancas": [
   {
@@ -50,7 +50,7 @@
    "a_pedido": false,
    "desde": "2026-12-01",
    "no_id": "cade",
-   "nivel": "outra",
+   "nivel": "alta",
    "ato": "Portaria nº 1.210, de 28/12/2026",
    "assinante": "Casa Civil da Presidência da República",
    "fonte": "https://www.in.gov.br/web/dou/-/portarias-de-28-de-dezembro-de-2026-753010729",
@@ -3679,90 +3679,6 @@
    "fonte_nome": "DOU, seção 2",
    "origem": "dou",
    "resumo": "Milena Santos de Andrade deixa o cargo de Chefe da Assessoria Especial de Comunicação Social do Ministério dos Transportes."
-  },
-  {
-   "id": "dou-aebb472a3b5d",
-   "data": "2026-08-31",
-   "publicado_em": "2026-09-01",
-   "tipo": "saida",
-   "cargo": "Secretária Adjunta da Secretaria Adjunta V da Secretaria de Articulação e Monitoramento da Casa Civil da Presidência da República",
-   "codigo": "CCE 1.15",
-   "entra": null,
-   "sai": "Micheline Gomes Campos da Luz",
-   "interino": false,
-   "a_pedido": false,
-   "desde": "2026-08-28",
-   "no_id": "casa-civil",
-   "nivel": "outra",
-   "ato": "Portaria nº 997, de 31/08/2026",
-   "assinante": "Casa Civil da Presidência da República",
-   "fonte": "https://www.in.gov.br/web/dou/-/portarias-de-31-de-agosto-de-2026-729338637",
-   "fonte_nome": "DOU, seção 2",
-   "origem": "dou",
-   "resumo": "Micheline Gomes Campos da Luz deixa o cargo de Secretária Adjunta da Secretaria Adjunta V da Secretaria de Articulação e Monitoramento da Casa Civil da Presidência da República."
-  },
-  {
-   "id": "dou-28c42ffac9a4",
-   "data": "2026-08-31",
-   "publicado_em": "2026-09-01",
-   "tipo": "nomeacao",
-   "cargo": "Secretário Adjunto da Secretaria Adjunta V da Secretaria de Articulação e Monitoramento da Casa Civil da Presidência da República",
-   "codigo": "CCE 1.15.",
-   "entra": "Paulo Eduardo Silva de Oliveira",
-   "sai": null,
-   "interino": false,
-   "a_pedido": false,
-   "desde": null,
-   "no_id": "casa-civil",
-   "nivel": "outra",
-   "ato": "Portaria nº 998, de 31/08/2026",
-   "assinante": "Casa Civil da Presidência da República",
-   "fonte": "https://www.in.gov.br/web/dou/-/portarias-de-31-de-agosto-de-2026-729338637",
-   "fonte_nome": "DOU, seção 2",
-   "origem": "dou",
-   "resumo": "Paulo Eduardo Silva de Oliveira assume o cargo de Secretário Adjunto da Secretaria Adjunta V da Secretaria de Articulação e Monitoramento da Casa Civil da Presidência da República."
-  },
-  {
-   "id": "dou-36ec6e8026f5",
-   "data": "2026-08-31",
-   "publicado_em": "2026-09-01",
-   "tipo": "nomeacao",
-   "cargo": "Consultora Jurídica do Ministério da Cultura",
-   "codigo": "FCE 1.15",
-   "entra": "Adriele Matos de Santana Santos",
-   "sai": null,
-   "interino": false,
-   "a_pedido": false,
-   "desde": null,
-   "no_id": "minc",
-   "nivel": "outra",
-   "ato": "Portaria nº 999, de 31/08/2026",
-   "assinante": "Casa Civil da Presidência da República",
-   "fonte": "https://www.in.gov.br/web/dou/-/portarias-de-31-de-agosto-de-2026-729338637",
-   "fonte_nome": "DOU, seção 2",
-   "origem": "dou",
-   "resumo": "Adriele Matos de Santana Santos assume o cargo de Consultora Jurídica do Ministério da Cultura."
-  },
-  {
-   "id": "dou-04d2a69ee5a9",
-   "data": "2026-08-31",
-   "publicado_em": "2026-09-01",
-   "tipo": "nomeacao",
-   "cargo": "Procuradora-Chefe da Procuradoria Federal junto à Universidade Federal de Rondônia",
-   "codigo": "CD 4.",
-   "entra": "Maiza Barbosa Maltez",
-   "sai": null,
-   "interino": false,
-   "a_pedido": false,
-   "desde": null,
-   "no_id": null,
-   "nivel": "outra",
-   "ato": "Portaria nº 1.000, de 31/08/2026",
-   "assinante": "Casa Civil da Presidência da República",
-   "fonte": "https://www.in.gov.br/web/dou/-/portarias-de-31-de-agosto-de-2026-729338637",
-   "fonte_nome": "DOU, seção 2",
-   "origem": "dou",
-   "resumo": "Maiza Barbosa Maltez assume o cargo de Procuradora-Chefe da Procuradoria Federal junto à Universidade Federal de Rondônia."
   }
  ]
 }
