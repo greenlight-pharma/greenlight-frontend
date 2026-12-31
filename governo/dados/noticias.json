@@ -1,6 +1,6 @@
 {
  "meta": {
-  "gerado_em": "2026-12-30T23:04+00:00",
+  "gerado_em": "2026-12-31T17:48+00:00",
   "gerado_por": "scripts/governo/agentes/agente_noticias.py",
   "janela_dias": 90,
   "fontes": [
@@ -25,13 +25,13 @@
     "url": "https://noticias.stf.jus.br/rss"
    }
   ],
-  "total_artigos": 4446,
-  "artigos_com_no": 1664,
-  "novos_nesta_rodada": 101,
+  "total_artigos": 4400,
+  "artigos_com_no": 1646,
+  "novos_nesta_rodada": 46,
   "artigos_por_fonte": {
-   "agenciabrasil": 2493,
-   "camara": 1011,
-   "senado": 937,
+   "agenciabrasil": 2468,
+   "camara": 1001,
+   "senado": 926,
    "stf": 5
   },
   "ordem": "peso igual por fonte; contagem real de matérias",
@@ -39,24 +39,24 @@
  },
  "resumo": [
   {
-   "texto": "O presidente Lula anunciou mais 21 nomes para o ministério do quarto mandato, totalizando 41 ministérios confirmados antes da posse de 5 de janeiro.",
+   "texto": "O presidente Lula anunciou mais 21 nomes para o novo ministério, totalizando 41 pastas confirmadas para o mandato iniciado em 5 de janeiro.",
    "artigo_id": "n-64ab67127d",
    "no_id": null
   },
   {
-   "texto": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal, negou a aplicação da Lei da Dosimetria e manteve a pena de 27 anos de Jair Bolsonaro pela trama golpista.",
+   "texto": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal, negou a aplicação da Lei da Dosimetria e manteve a pena de 27 anos de Jair Bolsonaro.",
    "artigo_id": "n-08631e81af",
    "no_id": "stf"
   },
   {
-   "texto": "O governo federal cassou a aposentadoria de Silvinei Vasques, ex-diretor-geral da Polícia Rodoviária Federal, condenado pelo STF pela trama golpista.",
-   "artigo_id": "n-92d0effb34",
-   "no_id": "prf"
+   "texto": "O Conselho Monetário Nacional reduziu os juros do Minha Casa, Minha Vida para famílias da Faixa 3 com renda de R$ 5.000,01 a R$ 7.600.",
+   "artigo_id": "n-f58cf031b3",
+   "no_id": "cmn"
   },
   {
-   "texto": "O Ministério da Saúde acionou a Força Nacional do SUS no Rio de Janeiro para apoiar a rede assistencial diante do calor extremo.",
-   "artigo_id": "n-e8d3e18af1",
-   "no_id": "ms"
+   "texto": "O governo federal cassou a aposentadoria de Silvinei Vasques, ex-diretor-geral da Polícia Rodoviária Federal, condenado pelo STF.",
+   "artigo_id": "n-92d0effb34",
+   "no_id": "prf"
   }
  ],
  "ranking": {
@@ -64,182 +64,182 @@
    {
     "id": "congresso",
     "artigos": 168,
-    "peso": 156.0022179422327,
+    "peso": 156.1357564901855,
     "ultima": "2026-12-30T12:06:00+00:00"
-   },
-   {
-    "id": "stf",
-    "artigos": 250,
-    "peso": 118.60545829479386,
-    "ultima": "2026-12-30T20:31+00:00"
    },
    {
     "id": "camara",
     "artigos": 140,
-    "peso": 117.94759371062896,
+    "peso": 118.06369915042117,
     "ultima": "2026-12-29T13:46+00:00"
    },
    {
+    "id": "stf",
+    "artigos": 243,
+    "peso": 115.4613087344268,
+    "ultima": "2026-12-30T20:31+00:00"
+   },
+   {
     "id": "tse",
-    "artigos": 212,
-    "peso": 117.03763769047771,
+    "artigos": 206,
+    "peso": 114.37841390662965,
     "ultima": "2026-12-23T19:30:00+00:00"
    },
    {
     "id": "pf",
     "artigos": 110,
-    "peso": 56.013033473162295,
-    "ultima": "2026-12-29T13:46+00:00"
+    "peso": 56.004532763636675,
+    "ultima": "2026-12-30T23:44+00:00"
    },
    {
     "id": "mec",
-    "artigos": 82,
-    "peso": 44.35648937172034,
+    "artigos": 80,
+    "peso": 42.722385903002774,
     "ultima": "2026-12-30T12:22+00:00"
    },
    {
     "id": "anvisa",
     "artigos": 82,
-    "peso": 41.74225676076574,
-    "ultima": "2026-12-29T19:21+00:00"
+    "peso": 41.743211596556876,
+    "ultima": "2026-12-31T16:24+00:00"
    },
    {
     "id": "caixa",
     "artigos": 80,
-    "peso": 37.14863860003309,
-    "ultima": "2026-12-30T22:51+00:00"
+    "peso": 37.14080183147748,
+    "ultima": "2026-12-31T12:17+00:00"
    },
    {
     "id": "ms",
-    "artigos": 63,
-    "peso": 35.40546434386245,
-    "ultima": "2026-12-30T15:14+00:00"
+    "artigos": 64,
+    "peso": 35.85811712012832,
+    "ultima": "2026-12-31T14:49+00:00"
    },
    {
     "id": "ibge",
     "artigos": 62,
-    "peso": 29.12336784191036,
+    "peso": 29.1181113938762,
     "ultima": "2026-12-29T13:17+00:00"
    },
    {
-    "id": "tcu",
-    "artigos": 33,
-    "peso": 27.125876924859366,
-    "ultima": "2026-12-18T12:06:00+00:00"
+    "id": "ebc",
+    "artigos": 60,
+    "peso": 26.742301458671015,
+    "ultima": "2026-12-30T23:44+00:00"
    },
    {
-    "id": "ebc",
-    "artigos": 59,
-    "peso": 26.305054151624518,
-    "ultima": "2026-12-30T17:26+00:00"
+    "id": "tcu",
+    "artigos": 31,
+    "peso": 24.771847165614826,
+    "ultima": "2026-12-18T12:06:00+00:00"
    },
    {
     "id": "mf",
     "artigos": 39,
-    "peso": 22.483950487134067,
+    "peso": 22.48889168247452,
     "ultima": "2026-12-23T18:36+00:00"
    },
    {
     "id": "petrobras",
-    "artigos": 44,
-    "peso": 20.357712801821602,
+    "artigos": 42,
+    "peso": 19.461810964361106,
     "ultima": "2026-12-27T12:49+00:00"
    },
    {
     "id": "senado",
     "artigos": 28,
-    "peso": 18.365777887283198,
+    "peso": 18.358505352022366,
     "ultima": "2026-12-30T18:18+00:00"
    },
    {
     "id": "agu",
-    "artigos": 41,
-    "peso": 18.279783393501788,
+    "artigos": 40,
+    "peso": 17.828200972447327,
     "ultima": "2026-12-30T22:51+00:00"
    },
    {
     "id": "inep",
     "artigos": 38,
-    "peso": 17.682622549114026,
+    "peso": 17.678990867116365,
     "ultima": "2026-12-29T15:09+00:00"
    },
    {
     "id": "inss",
-    "artigos": 31,
-    "peso": 17.349568790364533,
+    "artigos": 29,
+    "peso": 16.45843768407837,
     "ultima": "2026-12-28T16:52:00+00:00"
    },
    {
     "id": "prf",
-    "artigos": 23,
-    "peso": 13.042397504788399,
+    "artigos": 21,
+    "peso": 12.15059754629749,
     "ultima": "2026-12-30T21:20+00:00"
    },
    {
     "id": "mte",
     "artigos": 23,
-    "peso": 10.994896917345084,
+    "peso": 10.99341550244862,
     "ultima": "2026-12-30T15:08+00:00"
    },
    {
     "id": "inmet",
-    "artigos": 23,
-    "peso": 10.254512635379058,
-    "ultima": "2026-12-27T15:37+00:00"
+    "artigos": 24,
+    "peso": 10.696920583468396,
+    "ultima": "2026-12-31T15:51+00:00"
+   },
+   {
+    "id": "aneel",
+    "artigos": 18,
+    "peso": 10.160286398774028,
+    "ultima": "2026-12-31T17:12+00:00"
    },
    {
     "id": "bndes",
     "artigos": 16,
-    "peso": 9.834632747402186,
+    "peso": 9.833068556040088,
     "ultima": "2026-12-30T18:18+00:00"
-   },
-   {
-    "id": "aneel",
-    "artigos": 17,
-    "peso": 9.713749099342177,
-    "ultima": "2026-12-24T00:56+00:00"
    },
    {
     "id": "anp",
     "artigos": 9,
-    "peso": 7.627730659664122,
+    "peso": 7.6333410665562,
     "ultima": "2026-12-09T17:04+00:00"
    },
    {
     "id": "casa-civil",
     "artigos": 11,
-    "peso": 7.038658846634599,
+    "peso": 7.04035122859575,
     "ultima": "2026-12-30T11:49:00+00:00"
    },
    {
     "id": "funai",
     "artigos": 12,
-    "peso": 6.830949069347215,
+    "peso": 6.832860178317016,
     "ultima": "2026-12-27T20:49+00:00"
+   },
+   {
+    "id": "cmn",
+    "artigos": 15,
+    "peso": 6.685575364667749,
+    "ultima": "2026-12-31T14:22+00:00"
    },
    {
     "id": "cnj",
     "artigos": 15,
-    "peso": 6.687725631768954,
+    "peso": 6.685575364667749,
     "ultima": "2026-12-19T20:54+00:00"
    },
    {
     "id": "mpf",
     "artigos": 15,
-    "peso": 6.687725631768954,
+    "peso": 6.685575364667749,
     "ultima": "2026-12-19T14:41+00:00"
    },
    {
     "id": "midr",
     "artigos": 8,
-    "peso": 6.528324131474211,
+    "peso": 6.534439967655101,
     "ultima": "2026-12-09T23:16+00:00"
-   },
-   {
-    "id": "cmn",
-    "artigos": 14,
-    "peso": 6.24187725631769,
-    "ultima": "2026-12-11T21:32+00:00"
    }
   ],
   "pessoas": [
@@ -254,9 +254,9 @@
     "uf": null,
     "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Foto_oficial_de_Luiz_In%C3%A1cio_Lula_da_Silva_%28estreita%29.jpg?width=160",
     "foto_fonte": "https://www.wikidata.org/wiki/Q37181",
-    "artigos": 407,
-    "peso": 229.2837378676957,
-    "ultima": "2026-12-30T22:51+00:00"
+    "artigos": 406,
+    "peso": 228.87338970315736,
+    "ultima": "2026-12-31T00:45+00:00"
    },
    {
     "id": "davi-alcolumbre",
@@ -270,7 +270,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador3830.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/3830",
     "artigos": 78,
-    "peso": 78.85192568625067,
+    "peso": 78.94097301895081,
     "ultima": "2026-12-29T17:12:00+00:00"
    },
    {
@@ -284,8 +284,8 @@
     "uf": "RJ",
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5894.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5894",
-    "artigos": 135,
-    "peso": 70.38125837499011,
+    "artigos": 132,
+    "peso": 69.04585467775276,
     "ultima": "2026-12-23T21:06+00:00"
    },
    {
@@ -299,8 +299,8 @@
     "uf": "DF",
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador6335.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/6335",
-    "artigos": 40,
-    "peso": 47.44930629669161,
+    "artigos": 38,
+    "peso": 45.14038876889848,
     "ultima": "2026-12-23T12:36:00+00:00"
    },
    {
@@ -315,7 +315,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador825.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/825",
     "artigos": 36,
-    "peso": 41.22360710309038,
+    "peso": 41.28017894711048,
     "ultima": "2026-12-29T16:29:00+00:00"
    },
    {
@@ -330,7 +330,7 @@
     "foto": "https://www.camara.leg.br/internet/deputado/bandep/160674.jpg",
     "foto_fonte": "https://www.camara.leg.br/deputados/160674",
     "artigos": 41,
-    "peso": 37.18719457477556,
+    "peso": 37.186423166186614,
     "ultima": "2026-12-29T13:19:00+00:00"
    },
    {
@@ -344,8 +344,8 @@
     "uf": null,
     "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Nunes_Marques%2C_February_2025_%28cropped%29.jpg?width=160",
     "foto_fonte": "https://www.wikidata.org/wiki/Q99831978",
-    "artigos": 58,
-    "peso": 33.17622246660614,
+    "artigos": 57,
+    "peso": 32.73818194995006,
     "ultima": "2026-12-11T13:58+00:00"
    },
    {
@@ -359,8 +359,8 @@
     "uf": null,
     "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Luiz_Edson_Fachin-12-05.2015.jpg?width=160",
     "foto_fonte": "https://www.wikidata.org/wiki/Q10320705",
-    "artigos": 65,
-    "peso": 30.460912968264147,
+    "artigos": 63,
+    "peso": 29.563816418187386,
     "ultima": "2026-12-28T15:06+00:00"
    },
    {
@@ -375,7 +375,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador345.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/345",
     "artigos": 18,
-    "peso": 21.352187833511206,
+    "peso": 21.38228941684665,
     "ultima": "2026-12-23T14:09:00+00:00"
    },
    {
@@ -390,7 +390,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador4770.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/4770",
     "artigos": 17,
-    "peso": 20.165955176093917,
+    "peso": 20.19438444924406,
     "ultima": "2026-12-22T15:25:00+00:00"
    },
    {
@@ -405,7 +405,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador6009.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/6009",
     "artigos": 17,
-    "peso": 20.165955176093917,
+    "peso": 20.19438444924406,
     "ultima": "2026-12-16T19:24:00+00:00"
    },
    {
@@ -420,7 +420,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5977.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5977",
     "artigos": 16,
-    "peso": 18.979722518676628,
+    "peso": 19.006479481641467,
     "ultima": "2026-12-30T12:45:00+00:00"
    },
    {
@@ -435,7 +435,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5985.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5985",
     "artigos": 15,
-    "peso": 17.79348986125934,
+    "peso": 17.818574514038875,
     "ultima": "2026-12-30T14:16:00+00:00"
    },
    {
@@ -450,7 +450,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador22.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/22",
     "artigos": 15,
-    "peso": 17.79348986125934,
+    "peso": 17.818574514038875,
     "ultima": "2026-12-29T15:05:00+00:00"
    },
    {
@@ -465,7 +465,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5982.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5982",
     "artigos": 13,
-    "peso": 15.421024546424759,
+    "peso": 15.44276457883369,
     "ultima": "2026-12-17T04:11:00+00:00"
    },
    {
@@ -480,7 +480,7 @@
     "foto": null,
     "foto_fonte": null,
     "artigos": 32,
-    "peso": 15.007532296406447,
+    "peso": 15.004760721249264,
     "ultima": "2026-12-17T19:07+00:00"
    },
    {
@@ -495,7 +495,7 @@
     "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/08.08.2026_-_FOTOS_OFICIAIS_-_55450293534.jpg?width=160",
     "foto_fonte": "https://www.wikidata.org/wiki/Q964493",
     "artigos": 20,
-    "peso": 14.099657482787443,
+    "peso": 14.10950008926352,
     "ultima": "2026-12-30T17:26+00:00"
    },
    {
@@ -510,7 +510,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador4994.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/4994",
     "artigos": 13,
-    "peso": 13.113045571299304,
+    "peso": 13.127160880257973,
     "ultima": "2026-12-18T02:39:00+00:00"
    },
    {
@@ -525,7 +525,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5376.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5376",
     "artigos": 11,
-    "peso": 13.04855923159018,
+    "peso": 13.066954643628508,
     "ultima": "2026-12-28T17:22:00+00:00"
    },
    {
@@ -540,7 +540,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5012.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5012",
     "artigos": 11,
-    "peso": 13.04855923159018,
+    "peso": 13.066954643628508,
     "ultima": "2026-12-16T02:05:00+00:00"
    },
    {
@@ -555,7 +555,7 @@
     "foto": "https://www.camara.leg.br/internet/deputado/bandep/74856.jpg",
     "foto_fonte": "https://www.camara.leg.br/deputados/74856",
     "artigos": 11,
-    "peso": 12.701254714680667,
+    "peso": 12.710939168822536,
     "ultima": "2026-12-15T22:08+00:00"
    },
    {
@@ -570,7 +570,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5988.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5988",
     "artigos": 10,
-    "peso": 11.862326574172892,
+    "peso": 11.879049676025916,
     "ultima": "2026-12-23T15:32:00+00:00"
    },
    {
@@ -585,7 +585,7 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5736.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5736",
     "artigos": 10,
-    "peso": 11.775500444945513,
+    "peso": 11.790045807324423,
     "ultima": "2026-12-29T15:05:00+00:00"
    },
    {
@@ -600,12 +600,197 @@
     "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5976.jpg",
     "foto_fonte": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5976",
     "artigos": 9,
-    "peso": 10.676093916755603,
+    "peso": 10.691144708423325,
     "ultima": "2026-12-22T15:32:00+00:00"
    }
   ]
  },
  "artigos": [
+  {
+   "id": "n-62e50b4faa",
+   "titulo": "ONS prepara novas medidas para controlar excedente de energia",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ons-prepara-novas-medidas-para-controlar-excedente-de-energia",
+   "data": "2026-12-31T17:12+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "aneel"
+   ],
+   "pessoas": [],
+   "resumo": "O crescimento da geração solar e eólica tem exigido novas medidas para evitar desequilíbrios no sistema elétrico brasileiro. Em 2027, o Operador Nacional do Sistema Elétrico (ONS) pretende avançar na implantação do Esquema Regional de Alívio de Geração (ERAG), mecanismo automático que permitirá reduzir a geração em situações excepcionais de excesso de energia. Notícias relacionadas: Aneel aprova tarifa por horário para unidades com alto consumo. Com bandeira tarifária verde, energia não terá custo extra em janeiro. Entenda como o leilão de baterias pode beneficiar a energia renovável. Com isso"
+  },
+  {
+   "id": "n-7d27dacb03",
+   "titulo": "Dívidas do MEI serão perdoadas automaticamente a partir desta sexta",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dividas-do-mei-serao-perdoadas-automaticamente-partir-desta-sexta",
+   "data": "2026-12-31T17:06+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Microempreendedores Individuais (MEIs) com dívidas de Previdência com a União poderão ter os débitos perdoados automaticamente a partir desta sexta-feira, 1º de janeiro. Prevista em lei complementar sancionada em outubro do ano passado , a medida dispensa qualquer pedido, pagamento de taxas ou contratação de profissionais para garantir o benefício. Nesta sexta, também entra em vigor a elevação, de R$ 81 mil para R$ 110 mil, do teto de enquadramento no MEI. Em 2028, o limite sobe para R$ 140 mil de faturamento anual. A ampliação do teto também consta da lei complementar do pacote de ajuda à cat"
+  },
+  {
+   "id": "n-2b0bdbf5d9",
+   "titulo": "Anvisa libera detergentes e desinfetantes Ypê fabricados em 2025",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-libera-detergentes-e-desinfetantes-ype-fabricados-em-2025",
+   "data": "2026-12-31T16:24+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "anvisa"
+   ],
+   "pessoas": [],
+   "resumo": "A Agência Nacional de Vigilância Sanitária (Anvisa) autorizou nesta quinta-feira (31) a comercialização, a distribuição e o uso de lava-louças (detergentes) e desinfetantes da marca Ypê produzidos a partir de janeiro de 2025. Os produtos haviam sido suspensos em maio . Em nota, a Anvisa informou que a liberação foi adotada após a apresentação, por parte do fabricante, de laudos satisfatórios para todos os lotes de detergentes e desinfetantes produzidos entre os meses janeiro e outubro de 2025. Notícias relacionadas: Anvisa libera produtos da Ypê produzidos a partir de janeiro de 2026. Anvisa m"
+  },
+  {
+   "id": "n-a84826c8aa",
+   "titulo": "Governo anuncia R$ 100 milhões para combate a queimadas no Pará",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-anuncia-r-100-milhoes-para-combate-incendios-florestais-no-para",
+   "data": "2026-12-31T16:08+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "icmbio"
+   ],
+   "pessoas": [
+    "antonio-waldez-goes-da-silva"
+   ],
+   "resumo": "O governo federal anunciou nesta quinta-feira (31) a liberação de mais R$ 100 milhões e a ampliação do efetivo de brigadistas com o objetivo de reforçar o combate aos incêndios florestais registrados no Pará. O anúncio foi feito pelo ministro da Integração e do Desenvolvimento Regional, Waldez Góes, durante entrevista coletiva na sede do Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio), em Santarém (PA). Notícias relacionadas: Protesto em Santarém cobra medidas urgentes contra queimadas e fumaça. Ministério reforça combate em áreas que levam fumaça a Santarém. Santarém tem segu"
+  },
+  {
+   "id": "n-71f35f6803",
+   "titulo": "Sul do país terá maiores volumes de chuva até 4 de janeiro",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sul-do-pais-tera-maiores-volumes-de-chuva-ate-4-de-janeiro",
+   "data": "2026-12-31T15:51+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "inmet"
+   ],
+   "pessoas": [],
+   "resumo": "O Instituto Nacional de Meteorologia (Inmet) prevê que até 4 de janeiro, na Região Sul, são esperados os maiores acumulados de precipitação de todo o país, associados à atuação de diferentes sistemas meteorológicos e à manutenção de condições de instabilidade ao longo do período. Os maiores volumes devem se concentrar no Rio Grande do Sul, com acumulados entre 100 e 200 mm, podendo alcançar 250 mm em pontos isolados do noroeste gaúcho. Notícias relacionadas: Chuvas no RS causam duas mortes e deixam 16 feridos. Inmet: alerta de grande perigo para onda de calor vai até 2 de janeiro. No litoral e"
+  },
+  {
+   "id": "n-60a9d85717",
+   "titulo": "Trump impõe tarifa de 15% sobre importações de cobre refinado",
+   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-impoe-tarifa-de-15-sobre-importacoes-de-cobre-refinado",
+   "data": "2026-12-31T15:46+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "O presidente dos Estados Unidos , Donald Trump, impôs tarifa de 15% sobre as importações de cobre refinado a partir de 1º de janeiro, na tentativa de reduzir a dependência do país do abastecimento estrangeiro e expandir a indústria doméstica de refino. A tarifa, que provocou uma disparada nos preços globais do metal, dobrará após um ano e deve agravar a escassez na China e em outros lugares fora dos EUA, onde o metal, utilizado nos setores de energia e construção, vem se acumulando em antecipação às tarifas. Notícias relacionadas: Aéreas dos EUA pedem para Trump não taxar aeronaves brasileiras"
+  },
+  {
+   "id": "n-3e51fee7e7",
+   "titulo": "Chuvas no RS causam duas mortes e deixam 16 feridos",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/chuvas-no-rio-grande-do-sul-causam-duas-mortes-e-deixam-16-feridos",
+   "data": "2026-12-31T15:06+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "As fortes chuvas que atingiram o Rio Grande do Sul nesta quarta-feira (30) deixaram dois mortos e 16 feridos. A Defesa Civil do Estado do Rio Grande do Sul informou que a queda de uma árvore na RS 331, entre Erechim e Gaurama, atingiu um veículo, causando uma morte e deixando outra pessoa ferida, que foi encaminhada ao hospital. No município de Cachoeira do Sul, a cobertura de um galpão caiu sobre quatro pessoas, resultando em uma morte e três pessoas feridas, que foram atendidas e levadas para o hospital. Notícias relacionadas: Inmet: alerta de grande perigo para onda de calor vai até 2 de ja"
+  },
+  {
+   "id": "n-e3ba4e104b",
+   "titulo": "Desoneração da gasolina é prorrogada até 31 de janeiro, com novo valor",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-da-gasolina-e-prorrogada-ate-31-de-janeiro-com-novo-valor",
+   "data": "2026-12-31T14:52+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "O governo prorrogou até 31 de janeiro a desoneração dos tributos federais sobre a gasolina. De acordo com decreto publicado no Diário Oficial da União , o desconto teve redução de R$ 0,10 por litro. O abatimento, que antes era de R$ 0,89 por litro de gasolina A (combustível comercializado pelas refinarias e utilizado na composição da gasolina vendida nos postos), passa a ser agora de R$ 0,79 por litro. Notícias relacionadas: Desoneração de gasolina e etanol é prorrogada até fim do ano. Governo prorroga até 9 de dezembro desoneração da gasolina e do etanol. “É esperado que o impacto fiscal dest"
+  },
+  {
+   "id": "n-e1a6623069",
+   "titulo": "Covid-19: crianças e idosos concentram 74% das hospitalizações",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-criancas-e-idosos-concentram-74-das-hospitalizacoes",
+   "data": "2026-12-31T14:49+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "ms"
+   ],
+   "pessoas": [],
+   "resumo": "Dados do Ministério da Saúde indicam que, ao longo das últimas oito semanas epidemiológicas, entre as crianças hospitalizadas por covid-19 no país, mais de 90% dos menores de 2 anos constavam como não vacinados contra a doença. Em nota, a pasta informou que, atualmente, a faixa etária é a que apresenta maior risco de internação pela doença no país. Já o risco de morte continua mais elevado na população com 60 anos ou mais. Notícias relacionadas: Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada. Os números mostram que, entre os registros de internações de idosos e gestante"
+  },
+  {
+   "id": "n-f58cf031b3",
+   "titulo": "CMN reduz juros para parte de famílias do Minha Casa, Minha Vida",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-reduz-juros-para-parte-de-familias-do-minha-casa-minha-vida",
+   "data": "2026-12-31T14:22+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "cmn"
+   ],
+   "pessoas": [],
+   "resumo": "O Conselho Monetário Nacional (CMN) reduziu os juros dos financiamentos do Programa Minha Casa, Minha Vida com recursos do Fundo Social para famílias da Faixa 3 com renda bruta mensal de R$ 5.000,01 a R$ 7.600. De acordo com a alteração, definida em reunião extraordinária nessa quarta-feira (30), a taxa nominal passa de 8,16% para 7,50% ao ano para não cotistas do Fundo de Garantia do Tempo de Serviço (FGTS) e de 7,66% para 7% ao ano para cotistas. Para renda de R$ 7.600,01 a R$ 9.600, as taxas não mudam. Notícias relacionadas: Conselho do FGTS eleva limite e reduz juros do Minha Casa, Minha V"
+  },
+  {
+   "id": "n-10bea8137f",
+   "titulo": "Quilombolas compartilham saberes sobre dinheiro e defesa de direitos",
+   "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/quilombolas-compartilham-saberes-sobre-dinheiro-defesa-de-direitos",
+   "data": "2026-12-31T13:30+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "É como uma contagem regressiva. Plantar em outubro, adubar, tratar a terra e depois colher em junho. Do fruto da cabaça, as peças de artesanato são vendidas na porta de casa de Denezita Leite, de 69 anos, e Lourenço Sodré, de 75, no Povoado do Moinho, território quilombola em Alto Paraíso de Goiás (GO). Nesse lugar, os planos para 2027 do casal, unido desde 1973, incluem sonhos simples: cuidar da roça e de si mesmos, visitar oito filhos, seis netos e sete bisnetos e guardar algum dinheiro para sobreviver, assim como aprenderam com seus ancestrais. Notícias relacionadas: Agricultores de povoado"
+  },
+  {
+   "id": "n-73184533d7",
+   "titulo": "Mega da Virada recebe apostas até as 22h de hoje; prêmio é R$ 1 bilhão",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-da-virada-recebe-apostas-ate-22h-de-hoje-premio-e-r-1-bilhao",
+   "data": "2026-12-31T12:17+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "caixa"
+   ],
+   "pessoas": [],
+   "resumo": "As apostas na Mega-Sena da Virada (concurso 3.100) podem ser feitas até as 22h desta quinta-feira (31), horário de Brasília, nas casas lotéricas credenciadas em todo o país, nos canais digitais oficiais da Caixa e pelo Internet Banking , exclusivo para clientes do banco público. Haverá ainda um período extra para aquisição exclusiva de cotas de bolões pelos canais digitais oficiais (Portal Loterias Caixa, aplicativo Loterias Caixa e Internet Banking Caixa). As vendas inéditas estarão disponíveis até às 9h desta sexta-feira, 1º de janeiro de 2027. Como apostar Notícias relacionadas: Mega da Vir"
+  },
+  {
+   "id": "n-99e0733908",
+   "titulo": "Férias exigem atenção à alimentação de crianças e adolescentes",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ferias-exigem-atencao-alimentacao-de-criancas-e-adolescentes",
+   "data": "2026-12-31T11:23+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "Manter uma alimentação equilibrada para crianças e adolescentes durante o período de férias escolares pode se tornar um desafio para muitos pais e cuidadores. São mais de 30 dias ouvindo, em looping , a frase “Estou com fome”. Criar uma rotina leve, manter opções saudáveis à mão e incluir os pequenos no preparo dos alimentos pode tornar o processo menos complexo. Notícias relacionadas: Férias escolares de 2027 coincidirão com Copa Feminina: de 24/6 a 25/7. Em entrevista à Agência Brasil , o pediatra Cláudio Tortori, do Hospital Universitário dos Servidores do Estado do Rio de Janeiro, explicou"
+  },
+  {
+   "id": "n-0d6f908d89",
+   "titulo": "Lula diz que buscará posto para Marina Silva a nível internacional",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-buscara-posto-para-marina-silva-nivel-internacional",
+   "data": "2026-12-31T00:45+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [
+    "luiz-inacio-lula-da-silva",
+    "andre-janones",
+    "marina-silva"
+   ],
+   "resumo": "O presidente Luiz Inácio Lula da Silva disse nesta quarta-feira (30) que irá buscar um posto para que a ex-ministra do Meio Ambiente Marina Silva represente o Brasil a nível internacional. “Acho que a Marina é uma das pessoas mais respeitadas no mundo na questão ambiental”, disse Lula durante live semanal ao lado do deputado André Janones (Rede-MG). Notícias relacionadas: Lula anuncia mais 21 nomes para compor ministério; veja lista completa. “Quero escarafunchar uma coisa importante em nível internacional para que a Marina possa representar o Brasil”. A fala de Lula ocorreu após o anúncio de "
+  },
+  {
+   "id": "n-86785f27b3",
+   "titulo": "Brasil alerta que tarifa de 10% sobre aeronaves prejudica EUA",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-alerta-que-tarifa-de-10-sobre-aeronaves-prejudica-eua",
+   "data": "2026-12-31T00:22+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [],
+   "pessoas": [],
+   "resumo": "O governo brasileiro enviou manifestação oficial ao Escritório do Representante Comercial dos Estados Unidos (USTR, na sigla em inglês) alertando que a tarifa proposta de 10% sobre aeronaves prontas do Brasil prejudica os Estados Unidos, refutando os argumentos do governo de Donald Trump para adoção de novas taxas. “Os custos das tarifas propostas recairiam principalmente sobre as companhias aéreas, refinarias, fabricantes e consumidores dos EUA. Os jatos regionais em questão não competem com nenhuma aeronave fabricada nos EUA”, diz o documento enviado nessa terça-feira (29). Notícias relacion"
+  },
+  {
+   "id": "n-4f8578e9a9",
+   "titulo": "PF prepara esquema de segurança para posse de Lula",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-prepara-esquema-de-seguranca-para-posse-de-lula",
+   "data": "2026-12-30T23:44+00:00",
+   "fonte": "agenciabrasil",
+   "nos": [
+    "pf",
+    "ebc"
+   ],
+   "pessoas": [
+    "luiz-inacio-lula-da-silva"
+   ],
+   "resumo": "A Polícia Federal (PF) prepara um esquema especial de segurança para a posse do presidente Luiz Inácio Lula da Silva no seu quarto mandato, que será realizada na próxima terça-feira, dia 5 de janeiro, em Brasília. De acordo com a corporação, agentes federais participarão das ações para garantir a segurança das autoridades nacionais e internacionais que confirmaram presença na cerimônia. O efetivo empregado não foi divulgado. Notícias relacionadas: EBC terá programação especial para cobertura da posse e de shows. Planalto afirma que segurança para a posse de Lula está garantida. Os policiais se"
+  },
   {
    "id": "n-64ab67127d",
    "titulo": "Lula anuncia mais 21 nomes para compor ministério; veja lista completa",
@@ -51015,706 +51200,6 @@
    ],
    "pessoas": [],
    "resumo": "Nenhum apostador acertou as seis dezenas do Concurso 3.065 da Mega-Sena, realizado nesta quinta-feira (1º). O prêmio acumulou e está estimado em R$ 82 milhões para o próximo sorteio. Os números sorteados são: 08 - 10 - 30 - 38 - 50 - 53 47 apostas acertaram cinco dezenas e irão receber R$ 49.503,22 cada 3.642 apostas acertaram quatro dezenas e irão receber R$ 1.053,03 cada Apostas O próximo concurso acontece sábado (3), às 21h. As apostas podem ser feitas até as 20h (horário de Brasília), em qualquer lotérica do país ou pela internet, no site ou aplicativo da Caixa. A aposta simples, com seis "
-  },
-  {
-   "id": "n-1ec7358843",
-   "titulo": "Homem é preso ao tentar invadir a sede do STF em Brasília",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-10/homem-e-preso-ao-tentar-inavadir-sede-do-stf-em-brasilia",
-   "data": "2026-10-01T23:26+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "stf"
-   ],
-   "pessoas": [],
-   "resumo": "Um homem foi preso no início da noite desta quinta-feira (1) ao tentar invadir o edifício-sede do Supremo Tribunal Federal (STF). De acordo com informações das equipes de segurança da Corte, o homem tentou pular a grade de segurança e jogou uma mochila no telhado de uma parada de ônibus. \"Como ele arremessou uma mochila sobre o ponto de ônibus, tornou-se necessário acionar a Operação Petardo, com a adoção dos procedimentos previstos para averiguação de possível artefato explosivo\", informou o STF. Neste momento, a Polícia Militar do Distrito Federal realiza uma operação com equipes do esquadrã"
-  },
-  {
-   "id": "n-cccbd84456",
-   "titulo": "TRE-RJ suspende porte de arma e autoriza inquérito contra deputado",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-10/tre-rj-suspende-porte-de-arma-e-autoriza-inquerito-contra-deputado",
-   "data": "2026-10-01T23:16+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "pf",
-    "tse"
-   ],
-   "pessoas": [],
-   "resumo": "O Tribunal Regional Eleitoral do Rio de Janeiro (TRE-RJ) suspendeu o porte de arma do deputado estadual e candidato à reeleição Alexandre Knoploch (PL) até 5 de outubro, após o primeiro turno das eleições. A decisão foi tomada após uma discussão envolvendo o parlamentar e integrantes da campanha à reeleição do deputado estadual Flávio Serafini (Psol). Alexandre Knoploch também deverá entregar à Polícia Federal, no prazo de 24 horas após ser notificado, todas as armas de fogo registradas no nome dele. Notícias relacionadas: TSE decide que Globo não poderá exibir cadeira vazia em debate. Fachin "
-  },
-  {
-   "id": "n-e4939f639c",
-   "titulo": "TSE decide que Globo não poderá exibir cadeira vazia em debate",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-10/tse-decide-que-globo-nao-podera-exibir-cadeira-vazia-em-debate",
-   "data": "2026-10-01T23:10+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "tse"
-   ],
-   "pessoas": [
-    "luiz-inacio-lula-da-silva"
-   ],
-   "resumo": "A ministra Estela Aranha, do Tribunal Superior Eleitoral (TSE), decidiu nesta quinta-feira (1°) que a TV Globo não poderá exibir o púlpito vazio do candidato à reeleição Luiz Inácio Lula da Silva (PT) durante o debate dos candidatos à Presidência da República que será realizado na noite de hoje. A decisão foi motivada por um pedido da coligação de Lula para suspender uma cláusula do contrato do debate que previa a exibição da cadeira vazia de candidatos ausentes. Ontem, a equipe do candidato informou que Lula não vai participar do debate. Notícias relacionadas: TSE manda Nikolas retirar postag"
-  },
-  {
-   "id": "n-ac6202cd05",
-   "titulo": "Fachin defende democracia e livre escolha dos eleitores",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-10/fachin-defende-democracia-e-livre-escolha-dos-eleitores",
-   "data": "2026-10-01T23:06+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "stf",
-    "prf"
-   ],
-   "pessoas": [
-    "edson-fachin"
-   ],
-   "resumo": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, defendeu nesta quinta-feira (1°) o respeito ao voto dos eleitores e a paz nas eleições do próximo domingo (4). Em nota à imprensa, Fachin reafirmou compromisso com a democracia e a liberdade de escolha dos eleitores \"em ambiente de paz\". Notícias relacionadas: Observadores internacionais chegam ao Brasil para monitorar eleições. PRF, TREs e forças de segurança atuarão em conjunto nas eleições. Violência política no período pré-eleitoral foi a maior da década. \"O voto é a expressão máxima da cidadania e a garantia de que a vontade po"
-  },
-  {
-   "id": "n-29a2814e24",
-   "titulo": "Morre o piloto e youtuber Lito Sousa, aos 59 anos",
-   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/morre-o-piloto-e-youtuber-lito-sousa-aos-59-anos",
-   "data": "2026-10-01T22:46+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Joselito Geraldo de Sousa, conhecido como Lito Sousa, morreu aos 59 anos, nesta quinta-feira (1º), por complicações da doença de Creutzfeldt-Jakob (DCJ), uma rara condição neurológica que compromete o funcionamento do cérebro. O velório e o enterro abertos ao público ocorrerão das 9h às 12h desta sexta-feira (20), no Museu Aeroespacial Paulista, no bairro de Santana, na cidade de São Paulo. Notícias relacionadas: Entenda Doença de Creutzfeldt-Jakob, diagnóstico do piloto Lito Sousa. Nos últimos anos, Lito se tornou conhecido na internet pela divulgação de informações sobre aviação. Mecânico de"
-  },
-  {
-   "id": "n-3a68e29bbd",
-   "titulo": "Defensoria Pública da União fará plantão nos dias de votação",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-10/defensoria-publica-da-uniao-fara-plantao-nos-dias-de-votacao",
-   "data": "2026-10-01T22:36+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "dpu"
-   ],
-   "pessoas": [],
-   "resumo": "A Defensoria Pública da União realizará plantões nos dias 4 e 25 de outubro para garantir os direitos durante as eleições deste ano. O atendimento ocorre nas sedes do órgão, que podem ser consultadas no site do órgão ou, em cidades em que não exista uma, com um e-mail para o Núcleo Estratégico de Interiorização Eleitoral (NEIE), através do e-mail eleitoral@dpu.def.br. Notícias relacionadas: Ligue 180 tem 1,5 mil denúncias de violência política contra mulher. Eleições 2026: saiba o que pode e o que não pode no dia da votação. Lei Seca: confira onde haverá restrição a bebidas nas eleições 2026. "
-  },
-  {
-   "id": "n-0174a17139",
-   "titulo": "Dólar fecha acima de R$ 5,22 em dia de mal-estar global",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-10/dolar-fecha-acima-de-r-522-em-dia-de-mal-estar-global",
-   "data": "2026-10-01T22:13+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "petrobras"
-   ],
-   "pessoas": [],
-   "resumo": "O dólar subiu quase 1% em comparação com o real nesta quinta-feira (1º). A moeda dos Estados Unidos ganhou força no exterior em meio à aversão ao risco provocada pelas tensões no Oriente Médio e pela alta do petróleo. Na bolsa, o Ibovespa avançou, apoiado principalmente pelas ações da Petrobras, apesar da cautela de investidores diante do cenário internacional e da proximidade do primeiro turno das eleições. Principais números Dólar à vista: R$ 5,224 (+0,97%); Ibovespa: 187.197,46 pontos (+0,46%); Petróleo tipo Brent: US$ 102,31 (+4,37%); Petróleo tipo WTI: US$ 92,87 (+2,71%). Dólar em alta No"
-  },
-  {
-   "id": "n-3d2f26cb18",
-   "titulo": "Ligue 180 tem 1,5 mil denúncias de violência política contra mulher",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-10/ligue-180-tem-15-mil-denuncias-de-violencia-politica-contra-mulher",
-   "data": "2026-10-01T22:12+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "As mulheres têm direito à participação política livre de violência e de discriminação. Porém, entre janeiro e agosto de 2026, o número de denúncias de violência política registradas contra elas na Central de Atendimento à Mulher - Ligue 180 alcançou a marca de 1.564 denúncias. Ao todo, estas denúncias correspondem a 1.581 violações identificadas como violências políticas, no ano de eleições gerais no Brasil. A diferença entre os números ocorre porque uma única denúncia, cometida pelo mesmo agressor, pode conter mais de um tipo de violência. Notícias relacionadas: Eleições: propagandas gratuita"
-  },
-  {
-   "id": "n-ea94299283",
-   "titulo": "Entra em vigor tarifa zero para instrumentos musicais importados",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-10/entra-em-vigor-tarifa-zero-para-instrumentos-musicais-importados",
-   "data": "2026-10-01T21:52+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Entrou em vigor nesta quinta-feira (1º) a redução a zero do imposto de importação para microfones, grupos de instrumentos musicais e máquinas de costura de uso doméstico. A medida elimina tarifas que chegavam a 18% para instrumentos e a 20% para máquinas de costura. A mudança está prevista na Resolução 926/2026 do Comitê Executivo de Gestão da Câmara de Comércio Exterior (Gecex/Camex), que incorporou ao ordenamento jurídico brasileiro decisões do Grupo Mercado Comum do Mercosul. Beneficiados No setor musical, a tarifa de importação, que era de 18%, passa a zero para instrumentos de corda (acús"
-  },
-  {
-   "id": "n-b6b0a51e69",
-   "titulo": "Projeto vincula crédito rural à rastreabilidade bovina na Amazônia",
-   "url": "https://www.camara.leg.br/noticias/1305285-projeto-vincula-credito-rural-a-rastreabilidade-bovina-na-amazonia",
-   "data": "2026-10-01T21:26+00:00",
-   "fonte": "camara",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Bruno Cecim/Agência Pará Criação de gado em São Félix do Xingu (PA) O projeto de lei (PL) 3233/26 condiciona o acesso prioritário a crédito rural e seguro agrícola na Amazônia Legal à rastreabilidade individual de bovinos e búfalos. O objetivo é incentivar produtores rurais a manter seus rebanhos cadastrados e monitorados nos sistemas oficiais de controle sanitário. A proposta está em análise na Câmara dos Deputados. O texto também enumera uma série de incentivos que poderão ser direcionados a esses pecuaristas, entre eles: taxas de juros reduzidas; prazos longos para pagamento; limites amplia"
-  },
-  {
-   "id": "n-09d559efbe",
-   "titulo": "Entidades sugerem políticas de proteção a crianças e adolescentes",
-   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/entidades-sugerem-politicas-de-protecao-criancas-e-adolescentes",
-   "data": "2026-10-01T20:39+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Organizações da sociedade civil entregaram aos candidatos à Presidência da República e aos governos dos estados propostas de políticas públicas e metas para proteção a crianças e adolescentes. O movimento, chamado Agenda 227, é composto por mais de 520 entidades de diferentes áreas. São dois documentos distintos, um voltado aos candidatos a presidente e outro voltado aos candidatos aos governos estaduais. Ambos apresentam sugestões para áreas como educação, saúde, primeira infância, enfrentamento das violências e profissionalização. Notícias relacionadas: Eleições: propagandas gratuitas de can"
-  },
-  {
-   "id": "n-48ae7d0002",
-   "titulo": "Órgãos públicos no Rio de Janeiro terão sala de apoio à amamentação",
-   "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-10/orgaos-publicos-no-rio-de-janeiro-terao-sala-de-apoio-amamentacao",
-   "data": "2026-10-01T20:17+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "inss"
-   ],
-   "pessoas": [],
-   "resumo": "O estado do Rio de Janeiro terá salas de apoio à amamentação em órgãos e entidades públicas estaduais. A medida está prevista em decreto publicado nesta quinta-feira (1º) no Diário Oficial. Todos os órgãos e entidades públicas diretas e indiretas que tenham em seus quadros servidoras, empregadas públicas ou trabalhadoras terceirizadas deverão implementar as salas de amamentação. Além de oferecer o espaço, as unidades também deverão divulgar formas de doação para bancos de leite humano. Notícias relacionadas: INSS pagará benefício a mulheres afastadas por violência doméstica. Conheça os direito"
-  },
-  {
-   "id": "n-5c5b07edc6",
-   "titulo": "Eleições 2026: o que o eleitor pode e não pode fazer antes, durante e logo após a votação",
-   "url": "https://www.camara.leg.br/noticias/1307940-eleicoes-2026-o-que-o-eleitor-pode-e-nao-pode-fazer-antes-durante-e-logo-apos-a-votacao",
-   "data": "2026-10-01T20:10+00:00",
-   "fonte": "camara",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Justiça Eleitoral tem uma série de regras para esse período"
-  },
-  {
-   "id": "n-a946890a0b",
-   "titulo": "Eleições: propagandas gratuitas de candidatos terminam nesta quinta",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-10/eleicoes-propagandas-gratuitas-de-candidatos-terminam-nesta-quinta",
-   "data": "2026-10-01T19:47+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "tse"
-   ],
-   "pessoas": [
-    "flavio-bolsonaro"
-   ],
-   "resumo": "A propaganda eleitoral gratuita no rádio e na televisão para o 1º turno das Eleições 2026 termina nesta quinta-feira (1º). As inserções começaram a ser veiculadas no dia 28 de agosto em horários reservados nas emissoras e também ao longo da programação. O Tribunal Superior Eleitoral disse que o encerramento da propaganda gratuita ocorre juntamente com outros prazos da campanha eleitoral, a exemplo do prazo para realização de comícios e para a utilização de aparelhagem de sonorização fixa, das 8h às 24h. Notícias relacionadas: Fachin nega pedido para afastar Dino de ações sobre Flávio Bolsonaro"
-  },
-  {
-   "id": "n-f5b4d1329e",
-   "titulo": "Carne brasileira vai pagar tarifa de 67% para entrar na China",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-10/carne-brasileira-vai-pagar-tarifa-de-67-para-entrar-na-china",
-   "data": "2026-10-01T19:45+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "A carne bovina brasileira pagará uma tarifa total de 67% para entrar no mercado chinês a partir desta quinta-feira (1º). Uma cobrança adicional de 55% se somará à tarifa regular de 12%, uma vez que o Brasil esgotou a cota anual de exportações estipulada pelo país asiático. A medida preocupa frigoríficos e pecuaristas, que já avaliam antecipar abates e embarques para aproveitar a cota de 2027. Notícias relacionadas: Cota chinesa faz exportação de carne bovina recuar 27,1% em agosto. China e EUA concordam em reduzir tarifas sobre US$60 bi em mercadorias. Brasil e EUA criam grupo específico para "
-  },
-  {
-   "id": "n-3831b5774b",
-   "titulo": "Fachin nega pedido para afastar Dino de ações sobre Flávio Bolsonaro",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-10/fachin-nega-pedido-para-afastar-dino-de-acoes-sobre-flavio-bolsonaro",
-   "data": "2026-10-01T19:34+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "stf"
-   ],
-   "pessoas": [
-    "edson-fachin",
-    "flavio-bolsonaro"
-   ],
-   "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, rejeitou pedido para afastar o ministro Flávio Dino do julgamento de processos contra o senador e candidato a presidente Flávio Bolsonaro (PL). Em decisão assinada nesta quinta-feira (1°), Fachin negou seguimento a uma arguição de suspeição protocolada pelo candidato. Notícias relacionadas: Dino declara perda de objeto em pedido de Tabet sobre Nossa Senhora . Dino manda PF investigar suposta onda de ataques a imagens católicas . Para Flávio, Dino deveria ser declarado suspeito para atuar como relator da investigação que tra"
-  },
-  {
-   "id": "n-9b3cae1e45",
-   "titulo": "Projeto criminaliza em todo o país a venda e o uso de linha com cerol",
-   "url": "https://www.camara.leg.br/noticias/1306622-projeto-criminaliza-em-todo-o-pais-a-venda-e-o-uso-de-linha-com-cerol",
-   "data": "2026-10-01T19:12+00:00",
-   "fonte": "camara",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Texto está em análise na Câmara dos Deputados"
-  },
-  {
-   "id": "n-e23c8e686b",
-   "titulo": "Nova modalidade de renegociação de dívidas de MEI começa nesta quinta",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-10/nova-modalidade-de-renegociacao-de-dividas-de-mei-comeca-nesta-quinta",
-   "data": "2026-10-01T19:08+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "O governo federal ampliou as opções para microempreendedores individuais (MEIs) renegociarem dívidas e prorrogou até 29 de janeiro de 2027 o prazo de adesão ao Desenrola MEI. A partir desta quinta-feira (1º), começa também uma nova modalidade para débitos de até cinco salários mínimos, atualmente equivalentes a R$ 8.105. Outra negociação será aberta para dívidas de MEIs com autarquias e fundações públicas federais. Notícias relacionadas: Governo cria 3ª fase do Desenrola com compra de dívidas pela União. Desenrola Adimplentes começa a operar nesta terça-feira. As medidas foram anunciadas em co"
-  },
-  {
-   "id": "n-cda1b81ab8",
-   "titulo": "INSS pagará benefício a mulheres afastadas por violência doméstica",
-   "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-10/inss-pagara-beneficio-mulheres-afastadas-por-violencia-domestica",
-   "data": "2026-10-01T19:03+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "inss",
-    "agu"
-   ],
-   "pessoas": [
-    "luiz-inacio-lula-da-silva"
-   ],
-   "resumo": "Mulheres vítimas de violência doméstica que conseguirem, na Justiça, medida protetiva de afastamento do trabalho vão receber benefício pago via Instituto Nacional do Seguro Social (INSS). O parecer que garante o afastamento remunerado, elaborado pela Advocacia-Geral da União (AGU), foi assinado nesta quinta-feira (1º) pelo presidente Luiz Inácio Lula da Silva. Notícias relacionadas: Conheça os direitos das pessoas com deficiência no dia das eleições. Violência política no período pré-eleitoral foi a maior da década. WhatsApp lança regras para controle parental no Brasil; saiba como. Em nota, a"
-  },
-  {
-   "id": "n-6d80799078",
-   "titulo": "Conselho de Comunicação debate audiovisual e comunicação pública na segunda-feira; participe",
-   "url": "https://www.camara.leg.br/noticias/1307857-conselho-de-comunicacao-debate-audiovisual-e-comunicacao-publica-na-segunda-feira-participe",
-   "data": "2026-10-01T19:03+00:00",
-   "fonte": "camara",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Carolina Curi/Agência Senado Conselho vai analisar o relatório do conselheiro Marcus Martins O Conselho de Comunicação Social (CCS) se reúne na segunda-feira (5), às 14 horas, para analisar temas relacionados à comunicação, ao setor audiovisual e ao conteúdo jornalístico. A reunião será realizada no plenário 7 da ala senador Alexandre Costa, no Senado. Veja a pauta e envie suas perguntas A pauta prevê a análise de um relatório sobre o Projeto de Lei (PL) 4675/25, que trata de mercados digitais e concorrência, e a apresentação de trabalhos desenvolvidos por integrantes do conselho. Entre os ass"
-  },
-  {
-   "id": "n-34549fe338",
-   "titulo": "Projeto vincula reajuste de planos de saúde aos indicadores de reclamações dos usuários",
-   "url": "https://www.camara.leg.br/noticias/1305652-projeto-vincula-reajuste-de-planos-de-saude-aos-indicadores-de-reclamacoes-dos-usuarios",
-   "data": "2026-10-01T18:46+00:00",
-   "fonte": "camara",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "O texto está em análise na Câmara dos Deputados"
-  },
-  {
-   "id": "n-2c294e61cb",
-   "titulo": "BB fará pagamentos via Pix a mesários nas eleições",
-   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/bb-fara-pagamentos-pix-mesarios-nas-eleicoes",
-   "data": "2026-10-01T18:04+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Os mesários e demais colaboradores da Justiça Eleitoral que atuarão nas Eleições Gerais de 2026 receberão o auxílio-alimentação por meio de Pix processado pelo Banco do Brasil. A instituição firmou acordos de cooperação técnica com os tribunais regionais eleitorais (TREs) de todo o país para operacionalizar os pagamentos do primeiro turno e, se houver, do segundo turno. O Banco do Brasil será responsável pelo processamento dos créditos a partir das informações encaminhadas pelos tribunais eleitorais. A operação utilizará sistemas eletrônicos do banco para dar agilidade aos pagamentos e permiti"
-  },
-  {
-   "id": "n-02fb7a9894",
-   "titulo": "Vídeo: Eleições 2026: confira documentos e regras para votar neste domingo",
-   "url": "https://www12.senado.leg.br/noticias/videos/2026/10/eleicoes-2026-confira-documentos-e-regras-para-votar-neste-domingo-4",
-   "data": "2026-10-01T17:27:00+00:00",
-   "fonte": "senado",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Para votar neste domingo (4), o eleitor poderá apresentar o título de eleitor em papel, um documento oficial com foto ou o e-Título, desde que o aplicativo esteja com a foto do eleitor e a biometria cadastrada. Na cabine de votação, não é permitido levar celular ou qualquer equipamento que possa captar imagens ou sons. Para consultar os números dos seis candidatos, o eleitor poderá levar uma “colinha” em papel, o que ajuda a evitar esquecimentos na hora do voto."
-  },
-  {
-   "id": "n-6bf3e8b2ef",
-   "titulo": "Áudio: Novo lei sobre o seguro rural amplia a proteção de produtores contra perdas",
-   "url": "https://www12.senado.leg.br/noticias/audios/2026/10/novo-lei-sobre-o-seguro-rural-amplia-a-protecao-de-produtores-contra-perdas",
-   "data": "2026-10-01T16:49:00+00:00",
-   "fonte": "senado",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Já está em vigor a Lei 15.526, de 2026, que impede o bloqueio dos recursos do seguro rural e fortalece a cobertura contra desastres climáticos, entre outras medidas. Ouça o áudio."
-  },
-  {
-   "id": "n-035febb59c",
-   "titulo": "Dino declara perda de objeto em pedido de Tabet sobre Nossa Senhora",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-10/dino-declara-perda-de-objeto-em-pedido-de-tabet-sobre-nossa-senhora",
-   "data": "2026-10-01T16:42+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "tse",
-    "stf"
-   ],
-   "pessoas": [],
-   "resumo": "O ministro Flávio Dino, do Supremo Tribunal Federal (STF), decidiu nesta quinta-feira (1º) encerrar o processo em que o humorista Antonio Tabet pedia a garantia de sua liberdade de expressão por meio da manutenção, em seu perfil nas redes sociais, de uma publicação sobre a santa católica Nossa Senhora Aparecida. Dino entendeu ter havido a perda do objeto do pedido, após o plenário do Tribunal Superior Eleitoral (TSE) ter decidido, na quarta (30), liberar a publicação . Notícias relacionadas: TSE forma maioria para manter retirada de posts sobre Nossa Senhora. Mendonça vota para manter decisão "
-  },
-  {
-   "id": "n-231528db14",
-   "titulo": "Áudio: 3 de outubro é o Dia das Abelhas; projeto no Senado trata da criação do inseto",
-   "url": "https://www12.senado.leg.br/noticias/audios/2026/10/3-de-outubro-e-o-dia-das-abelhas-projeto-no-senado-trata-da-criacao-do-inseto",
-   "data": "2026-10-01T16:28:00+00:00",
-   "fonte": "senado",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "O Dia Nacional das Abelhas será comemorado neste sábado (3). No Senado, está em análise um projeto de lei que trata da criação sustentável de abelhas nativas sem ferrão. O projeto (PL 4.057/2025) está em análise na Comissão de Assuntos Econômicos (CAE)."
-  },
-  {
-   "id": "n-d8c34dd49e",
-   "titulo": "Áudio: Agora é lei: futebol feminino terá medidas de profissionalização e equiparação",
-   "url": "https://www12.senado.leg.br/noticias/audios/2026/10/agora-e-lei-futebol-feminino-tera-medidas-de-profissionalizacao-e-equiparacao",
-   "data": "2026-10-01T16:23:00+00:00",
-   "fonte": "senado",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Garantia de maternidade, uso dos mesmos centros de treinamento do time masculino e o fim dos contratos precários: a Lei 15.522, de 2026, recém sancionada, traça as diretrizes do futebol feminino."
-  },
-  {
-   "id": "n-33fa3616c4",
-   "titulo": "Petrobras reajusta preço médio do querosene de aviação em 11,76%",
-   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-10/petrobras-reajusta-preco-medio-do-querosene-de-aviacao-em-1176",
-   "data": "2026-10-01T16:15+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "petrobras"
-   ],
-   "pessoas": [],
-   "resumo": "A Petrobras reajustou o preço do querosene de aviação (QAV) em 11,76%, em média, nas refinarias da companhia. O novo valor entra em vigor nesta quinta-feira (1º). O QAV é utilizado por aviões e helicópteros. O preço médio do combustível passou de R$ 5,585 por litro em setembro para R$ 6,242 por litro em outubro. A relação de preços em cada refinaria está disponível no site da Petrobras . Notícias relacionadas: Petrobras reajusta preço médio do querosene de aviação em 13,9%. Previsto em contrato, o preço do combustível vendido às distribuidoras é reajustado sempre no dia 1º de cada mês. Efeitos"
-  },
-  {
-   "id": "n-259ba5ba6f",
-   "titulo": "Projeto exige advertência antes de multa ambiental em casos de subsistência",
-   "url": "https://www.camara.leg.br/noticias/1304991-projeto-exige-advertencia-antes-de-multa-ambiental-em-casos-de-subsistencia",
-   "data": "2026-10-01T15:50+00:00",
-   "fonte": "camara",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Autor não pode ser reincidente e nem ter causado dano ambiental relevante"
-  },
-  {
-   "id": "n-c470fbcc35",
-   "titulo": "Presença militar dos EUA na AL é tema do programa Brasil no Mundo",
-   "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-10/presenca-militar-dos-eua-na-al-e-tema-do-programa-brasil-no-mundo",
-   "data": "2026-10-01T15:37+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "A edição inédita do programa Brasil no Mundo analisa, nesta quinta-feira (1º), às 22h30, na TV Brasil , a ampliação da presença militar dos Estados Unidos na América Latina. A produção ainda aborda as ações do Escudo das Américas e as tensões na Venezuela, em meio a protestos e disputas pelo controle de recursos naturais. Cristina Serra, Jamil Chade e Yan Boechat recebem a professora do Instituto de Relações Internacionais e Defesa da Universidade Federal do Rio de Janeiro (UFRJ) Ana Penido. A convidada discute outros temas relevantes que marcam o cenário internacional. Notícias relacionadas: "
-  },
-  {
-   "id": "n-1865a8dd4d",
-   "titulo": "Fies 2026/2: instituições de ensino podem ofertar vagas remanescentes",
-   "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-10/fies-20262-instituicoes-de-ensino-podem-ofertar-vagas-remanescentes",
-   "data": "2026-10-01T15:28+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "mec"
-   ],
-   "pessoas": [],
-   "resumo": "As instituições de educação superior interessadas em ofertar vagas remanescentes do Fundo de Financiamento Estudantil (Fies) no segundo semestre já podem formalizar a adesão ao processo seletivo. O período vai desta quinta-feira (1º) até a próxima quarta (7). O novo edital que estabelece o cronograma e as regras para o processo do Fies 2026/2 foi publicado na quarta-feira (30) pelo Ministério da Educação (MEC). Notícias relacionadas: Plataforma Enem Libras ganha atualização com provas de 2017 a 2025. Edital abre inscrição para unir saberes tradicionais e ensino superior. Professor de ciências "
-  },
-  {
-   "id": "n-b9d086fd85",
-   "titulo": "Defesa cita novos fatos e pede revisão da condenação de Bolsonaro",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-10/defesa-cita-novos-fatos-e-pede-revisao-de-condenacao-de-bolsonaro",
-   "data": "2026-10-01T15:22+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "stf"
-   ],
-   "pessoas": [
-    "nunes-marques"
-   ],
-   "resumo": "A defesa do ex-presidente Jair Bolsonaro citou novos fatos e ingressou com pedido de revisão criminal, na tentativa de anular a sentença de 27 anos e três meses de prisão à qual ele foi condenado, por liderar uma tentativa de golpe de Estado. No pedido, os advogados requerem a suspensão imediata do cumprimento da pena, enquanto a revisão criminal não é julgada pelo Supremo. A solicitação foi encaminhada ao ministro Kassio Nunes Marques, relator de uma primeira revisão criminal sobre o caso. Notícias relacionadas: STF condena Bolsonaro a 27 anos e três meses de prisão . Lei Seca: confira onde h"
-  },
-  {
-   "id": "n-8d91bf531d",
-   "titulo": "Moraes multa em R$ 5 mil advogado que tentou burlar sistema do STF",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-10/moraes-multa-em-r-5-mil-advogado-que-tentou-burlar-sistema-do-stf",
-   "data": "2026-10-01T15:22+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "stf"
-   ],
-   "pessoas": [],
-   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), decidiu multar um advogado em R$ 5 mil por inserção de comandos ocultos em uma petição, com o objetivo de burlar os sistemas de inteligência artificial da Corte. O advogado Marcelo Henrique Martins, registrado na seccional mineira da Ordem dos Advogados do Brasil (OAB), atua na defesa de um dos réus pelos ataques antidemocráticos de 8 de janeiro de 2023, quando as sedes dos Três Poderes foram invadidas e depredadas. Notícias relacionadas: Moraes vota para igualar tempo de licenças-maternidade e adotante. EUA destinam US$ 1 milh"
-  },
-  {
-   "id": "n-bf29b596cc",
-   "titulo": "Santos regulariza ocupação do Centro de Treinamento Rei Pelé",
-   "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-10/santos-regulariza-ocupacao-do-centro-de-treinamento-rei-pele",
-   "data": "2026-10-01T15:07+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "O governo federal e o Santos Futebol Clube firmaram, nesta quinta-feira (1º), um acordo para a regularização do Centro de Treinamento Rei Pelé, em Santos, São Paulo. O termo estabelece a concessão de uso onerosa do imóvel por 20 anos, prorrogável por igual período. O Santos Futebol Clube pagará, mensalmente, a quantia de R$ 145.167,42, valor a ser corrigido pelo Índice Nacional de Preços ao Consumidor Amplo (IPCA). Notícias relacionadas: Bets passam a ser proibidas no país e apostador receberá saldo. Saiba as diretrizes para desenvolvimento do futebol feminino no Brasil. Lei cria diretrizes pe"
-  },
-  {
-   "id": "n-91625b303b",
-   "titulo": "São Paulo tem três novos casos de sarampo; total chega a 40 este ano",
-   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-10/sao-paulo-tem-tres-novos-casos-de-sarampo-total-chega-40-este-ano",
-   "data": "2026-10-01T14:51+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "A Secretaria de Estado da Saúde de São Paulo (SES-SP) confirmou quatro novas ocorrências de sarampo nesta quinta-feira (1º), totalizando assim 40 casos ao longo de 2026. O Centro de Vigilância Epidemiológica do Estado de São Paulo (CVE-SP) aponta que os três pacientes diagnosticados moram na capital paulista: são dois homens, de 18 e 21 anos, e uma bebê de 1 ano. Notícias relacionadas: Santo André, no ABC Paulista, começa a vacinar bebês contra o sarampo. São Paulo tem quatro novos casos de sarampo; total chega a 36 este ano. Amazonas confirma três casos de sarampo; outros dois são investigado"
-  },
-  {
-   "id": "n-9351c78cb9",
-   "titulo": "CCS debate audiovisual e comunicação pública na segunda-feira",
-   "url": "https://www12.senado.leg.br/noticias/materias/2026/10/01/ccs-debate-audiovisual-e-comunicacao-publica-na-segunda-feira-5",
-   "data": "2026-10-01T14:47:00+00:00",
-   "fonte": "senado",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "O Conselho de Comunicação Social (CCS) se reúne na segunda-feira (5), às 14h, para analisar temas relacionados à comunicação, ao setor audiovisual e ao conteúdo jornalístico. A reunião será realizada no plenário 7 da Ala Senador Alexandre Costa, no Anexo II do Senado. A pauta prevê a análise de um relatório sobre o Projeto de Lei (PL) 4.675/2025, que trata de mercados digitais e concorrência, e a apresentação de trabalhos desenvolvidos por integrantes do conselho. Entre os assuntos previstos estão a regulamentação no setor audiovisual, a comunicação pública em período eleitoral e a remuneração"
-  },
-  {
-   "id": "n-69080a11db",
-   "titulo": "PRF, TREs e forças de segurança atuarão em conjunto nas eleições",
-   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/prf-tres-e-forcas-de-seguranca-atuarao-em-conjunto-nas-eleicoes",
-   "data": "2026-10-01T14:30+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "prf"
-   ],
-   "pessoas": [],
-   "resumo": "A Polícia Rodoviária Federal (PRF) vai trabalhar de forma conjunta com os tribunais regionais eleitorais (TREs), forças de segurança e instituições públicas para garantir o livre deslocamento dos eleitores até os pontos de votação , manter a segurança e evitar imprevistos a quem vai votar no próximo domingo (4) no primeiro turno das eleições. Segundo a PRF, foi montada uma comissão de eleição para planejar as atuações locais de acordo com as características de cada região. Todas as ocorrências criminais serão monitoradas pelo Centro Integrado de Comando e Controle Nacional (CICCN), na sede da "
-  },
-  {
-   "id": "n-d55295c40c",
-   "titulo": "Áudio: Descartada em encontro de EUA e China, regulação da IA é analisada no Brasil",
-   "url": "https://www12.senado.leg.br/noticias/audios/2026/10/descartada-em-encontro-de-eua-e-china-regulacao-da-ia-e-analisada-no-brasil",
-   "data": "2026-10-01T14:23:00+00:00",
-   "fonte": "senado",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Descartada no encontro entre os presidentes dos Estados Unidos, Donald Trump, e da China, Xi Jinping, no fim de setembro, a regulação da inteligência artificial (IA) é debatida pelo Congresso brasileiro com o projeto de Marco Legal da IA (PL 2.338/2023), já aprovado pelo Senado e que está em discussão na Câmara, com 37 propostas anexadas. Há ainda projetos como o que prevê IA para monitorar agressores de mulheres (PL 750/2026) e o que cria a Lei de Governança de IA no Setor Público (PL 846/2026)."
-  },
-  {
-   "id": "n-ab47f7dcf6",
-   "titulo": "Projeto inclui polícias penais no Sistema Único de Segurança Pública",
-   "url": "https://www.camara.leg.br/noticias/1306708-projeto-inclui-policias-penais-no-sistema-unico-de-seguranca-publica",
-   "data": "2026-10-01T14:20+00:00",
-   "fonte": "camara",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Texto está em análise na Câmara dos Deputados"
-  },
-  {
-   "id": "n-435dcf73a7",
-   "titulo": "Israel promete chegar à “origem” de ataque em voo da Flydubai",
-   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-10/israel-promete-chegar-origem-de-ataque-em-voo-da-flydubai",
-   "data": "2026-10-01T13:57+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Os motivos e o histórico do copiloto que esfaqueou o comandante de um avião de passageiros a caminho de Israel, nessa quarta-feira (30), ainda não são conhecidas. Autoridades israelenses descreveram o incidente como uma aparente tentativa de fazer o avião cair com mais de 170 pessoas a bordo. O desastre foi evitado no voo FZ1073 da Flydubai, de Dubai para Tel Aviv, depois que o comandante ferido conseguiu destrancar a porta da cabine, permitindo que os passageiros dominassem o agressor e que uma tripulação de reserva que estava a bordo pousasse o avião na Arábia Saudita. Notícias relacionadas:"
-  },
-  {
-   "id": "n-66da544f53",
-   "titulo": "Lei Seca: confira onde haverá restrição a bebidas nas eleições 2026",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-10/eleicoes-e-lei-seca-confira-estados-que-terao-restricao-bebidas",
-   "data": "2026-10-01T13:55+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Pelo menos 12 estados terão restrição de venda de bebida alcoólica no primeiro turno das eleições gerais, que ocorrem neste domingo (4). Alguns também já estenderam a proibição a um possível segundo turno. Em sete deles, a decisão vale para todo o território do estado, enquanto em outros cinco, a proibição vale apenas para algumas zonas eleitorais, por decisão dos juízos locais. Confira: Notícias relacionadas: Eleições 2026: saiba o que pode e o que não pode no dia da votação. Eleições 2026: saiba em quantos candidatos votar e a ordem de votação . COM LEI SECA EM TODO TERRITÓRIO: Pará Amazonas"
-  },
-  {
-   "id": "n-9e8580a3ae",
-   "titulo": "EUA destinam US$ 1 milhão para campanha contra STF, diz revista",
-   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-10/eua-destinam-us-1-milhao-para-campanha-contra-stf-diz-revista",
-   "data": "2026-10-01T13:41+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "stf"
-   ],
-   "pessoas": [],
-   "resumo": "A revista inglesa The Guardian publicou reportagem, nessa quarta-feira (30), com a informação de que o governo dos Estados Unidos (EUA) destinou US$ 1 milhão (cerca de R$ 5,1 milhões) para promover campanha contra o Supremo Tribunal Federal (STF). “Um aporte de US$ 1 milhão, intitulado Combate ao Lawfare e à Censura no Brasil , financiaria grupos da sociedade civil que se opõem ao que o projeto chama de excesso de atuação judicial e censura por parte da Suprema Corte do Brasil”, diz a revista. Notícias relacionadas: STF muda decisão de Moraes e reduz pena de condenada por 8 de janeiro . PGR pe"
-  },
-  {
-   "id": "n-d0c51b5f91",
-   "titulo": "Anvisa aprova regularização de cosméticos artesanais",
-   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-10/anvisa-aprova-regularizacao-de-cosmeticos-artesanais",
-   "data": "2026-10-01T13:17+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "anvisa"
-   ],
-   "pessoas": [],
-   "resumo": "A Agência Nacional de Vigilância Sanitária (Anvisa) aprovou a regularização de produtos de higiene pessoal, cosméticos e perfumes produzidos de maneira artesanal no país. Os itens não precisam de regularização junto à Anvisa, mas devem seguir regras e limites específicos. A atuação regulatória sobre o tema se fez necessária após a sanção da Lei 15.154, em julho de 2025, que estabelece isenção de registro e observância de regras simplificadas para cosméticos, produtos de higiene pessoal, perfumes e outros produtos de finalidade congênere, quando produzidos de maneira artesanal. Notícias relacio"
-  },
-  {
-   "id": "n-657ff0235c",
-   "titulo": "Áudio: Tradição do Barco de Fogo de Sergipe busca reconhecimento no Senado",
-   "url": "https://www12.senado.leg.br/noticias/audios/2026/10/tradicao-do-barco-de-fogo-de-sergipe-busca-reconhecimento-no-senado",
-   "data": "2026-10-01T13:08:00+00:00",
-   "fonte": "senado",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Criada há quase um século por Chico Surdo, a tradição do Barco de Fogo em Sergipe reúne gerações de fogueteiros que buscam o reconhecimento oficial e o fortalecimento da economia e do turismo local. O projeto de lei que reconhece o festejo junino como manifestação cultural nacional (PL 2772/2024) avançou na Comissão de Educação e Cultura (CE) e aguarda nova análise do colegiado. Saiba mais sobre a tradição da cidade de Estância (SE), conhecida como a Capital Brasileira do Barco de Fogo."
-  },
-  {
-   "id": "n-b0027b82c5",
-   "titulo": "Eleições 2026: especialistas apontam desafios em infraestrutura, cultura e economia",
-   "url": "https://www.camara.leg.br/noticias/1307691-eleicoes-2026-especialistas-apontam-desafios-em-infraestrutura-cultura-e-economia",
-   "data": "2026-10-01T13:07+00:00",
-   "fonte": "camara",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Série de entrevistas da Rádio Câmara discute prioridades para o país nos próximos anos"
-  },
-  {
-   "id": "n-408c04bd80",
-   "titulo": "CDH faz na segunda último debate de ciclo sobre violência contra criança",
-   "url": "https://www12.senado.leg.br/noticias/materias/2026/10/01/cdh-faz-na-segunda-ultimo-debate-de-ciclo-sobre-violencia-contra-crianca",
-   "data": "2026-10-01T12:52:00+00:00",
-   "fonte": "senado",
-   "nos": [
-    "mec"
-   ],
-   "pessoas": [
-    "damares-alves"
-   ],
-   "resumo": "A Comissão de Direitos Humanos (CDH) realiza nesta segunda-feira (5), às 14h, audiência pública para avaliar a implementação do Plano Nacional de Enfrentamento da Violência contra Crianças e Adolescentes em 2026. O debate será o quarto e último do ciclo previsto no plano de trabalho. A presidente da CDH, senadora Damares Alves (Republicanos-DF), é a responsável por coordenar a avaliação do plano e pelo pedido da audiência pública (REQ 52/2026 - CDH). Estão confirmadas as participações de: representante do Ministério da Educação, Erasto Fortes Mendonça; representante do Ministério Saúde, Prisci"
-  },
-  {
-   "id": "n-c17b627c49",
-   "titulo": "Propaganda eleitoral no rádio e na TV termina nesta quinta-feira",
-   "url": "https://www.camara.leg.br/noticias/1307700-propaganda-eleitoral-no-radio-e-na-tv-termina-nesta-quinta-feira",
-   "data": "2026-10-01T12:39+00:00",
-   "fonte": "camara",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Também se encerra hoje o prazo para a circulação paga de material eleitoral na internet; carreatas e uso de alto-falantes seguem até sábado"
-  },
-  {
-   "id": "n-3c9bc6a046",
-   "titulo": "Áudio: Suplente de Rodrigo Pacheco, Renzo Braz toma posse no Senado",
-   "url": "https://www12.senado.leg.br/noticias/audios/2026/10/suplente-de-rodrigo-pacheco-renzo-braz-toma-posse-no-senado",
-   "data": "2026-10-01T12:20:00+00:00",
-   "fonte": "senado",
-   "nos": [
-    "tcu"
-   ],
-   "pessoas": [
-    "damares-alves",
-    "renzo-braz"
-   ],
-   "resumo": "O ex-deputado federal e empresário Renzo Braz (PP-MG) tomou posse no Senado Federal em vaga aberta após a renúncia de Rodrigo Pacheco, empossado como ministro do Tribunal de Contas da União. Durante a cerimônia, conduzida pela senadora Damares Alves (Republicanos-DF), o novo parlamentar afirmou que pretende atuar em defesa dos municípios de Minas Gerais, do setor produtivo e pelo fim da polarização política no país. Também defendeu o avanço de reformas estruturais e de pautas voltadas ao desenvolvimento econômico."
-  },
-  {
-   "id": "n-14e5cf4e6e",
-   "titulo": "Vídeo: Portal e-Cidadania: 19 ideias legislativas alcançaram 20 mil apoios este ano",
-   "url": "https://www12.senado.leg.br/noticias/videos/2026/10/portal-e-cidadania-19-ideias-legislativas-alcancaram-20-mil-apoios-este-ano",
-   "data": "2026-10-01T12:04:00+00:00",
-   "fonte": "senado",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Dezenove ideias legislativas apresentadas por cidadãos entre janeiro e setembro deste ano receberam pelo menos 20 mil apoios e foram encaminhadas à Comissão de Direitos Humanos e Legislação Participativa (CDH). Do total, cinco foram transformadas em proposições legislativas, 13 aguardam deliberação na comissão e uma foi rejeitada. Pelo Portal e-Cidadania, qualquer cidadão pode apresentar uma ideia para criar uma nova lei ou alterar uma legislação em vigor. As propostas que alcançam 20 mil apoios em até quatro meses são encaminhadas à CDH para análise."
-  },
-  {
-   "id": "n-55b1eff0d6",
-   "titulo": "Vídeo: Renzo Braz assume mandato de senador por Minas Gerais",
-   "url": "https://www12.senado.leg.br/noticias/videos/2026/10/renzo-braz-assume-mandato-de-senador-por-minas-gerais",
-   "data": "2026-10-01T11:49:00+00:00",
-   "fonte": "senado",
-   "nos": [
-    "tcu"
-   ],
-   "pessoas": [
-    "renzo-braz"
-   ],
-   "resumo": "O ex-deputado federal Renzo Braz (PP) tomou posse na quarta-feira (30) como senador por Minas Gerais. Ele foi eleito primeiro suplente na chapa de Rodrigo Pacheco em 2018 e assume a vaga após Pacheco deixar o Senado para tomar posse como ministro do Tribunal de Contas da União (TCU). Renzo Braz será senador por quatro meses."
-  },
-  {
-   "id": "n-e1daff1148",
-   "titulo": "Confira a agenda dos presidenciáveis nesta quinta-feira (1º)",
-   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-09/confira-agenda-dos-presidenciaveis-nesta-quinta-feira-1o",
-   "data": "2026-10-01T11:47+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "tse"
-   ],
-   "pessoas": [],
-   "resumo": "A agenda dos presidenciáveis nesta quinta-feira inclui debate em televisão e entrevista em podcast. Também estão previstos encontros com apoiadores, panfletagem e visita a instituição de ensino superior em São Paulo. Romeu Zema (Novo) Participa de debate na Rede Globo, à noite. Notícias relacionadas: Frente de prefeitos apresenta carta com propostas aos presidenciáveis. Presidente do TSE diz que 90% das urnas estão prontas para as eleições. Wilson Grassi Reunião com representante da Missão de Observação Eleitoral (MOE) da Organização dos Estados Americanos (OEA), à tarde. Augusto Cury (Avante)"
-  },
-  {
-   "id": "n-9dba3e42bf",
-   "titulo": "Projeto obriga distribuidoras a ampliar capacidade de energia elétrica em propriedades rurais",
-   "url": "https://www.camara.leg.br/noticias/1304634-projeto-obriga-distribuidoras-a-ampliar-capacidade-de-energia-eletrica-em-propriedades-rurais",
-   "data": "2026-10-01T11:44+00:00",
-   "fonte": "camara",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Proposta prevê conversão de ligações monofásicas em trifásicas para atender atividades produtivas que demandam mais energia"
-  },
-  {
-   "id": "n-bcf063d9af",
-   "titulo": "Eleições 2026: saiba o que pode e o que não pode no dia da votação",
-   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-09/eleicoes-2026-saiba-o-que-pode-e-o-que-nao-pode-no-dia-da-votacao",
-   "data": "2026-10-01T11:28+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Com a proximidade do primeiro turno das eleições, marcado para o dia 4 de outubro, cerca de 158,7 milhões de eleitores brasileiros vão às urnas para escolher deputados federais, estaduais (ou distritais), senadores, governadores e o presidente da República. Para garantir um processo eleitoral tranquilo e dentro das regras, confira abaixo as principais orientações sobre o que é permitido e o que é proibido na hora de votar. Posso levar uma \"colinha\" em papel para a cabine de votação? Sim. O eleitor pode levar um papel com os nomes e números de seus candidatos de preferência para consultar no mo"
-  },
-  {
-   "id": "n-a6d01ce9ff",
-   "titulo": "Conheça os direitos das pessoas com deficiência no dia das eleições",
-   "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-09/conheca-os-direitos-das-pessoas-com-deficiencia-no-dia-das-eleicoes",
-   "data": "2026-10-01T11:16+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Dos 158 milhões de brasileiros e brasileiras aptos a votar nas eleições de 2026, quase 2 milhões são pessoas com deficiência. O podcast VideBula , da Radioagência Nacional , explica quais são os principais direitos desses eleitores no dia das eleições. Braile e áudio Notícias relacionadas: Justiça Eleitoral garante transporte e urnas adaptadas para PCD. Conheça os recursos de acessibilidade que ampliam autonomia na votação. Quando a urna eletrônica foi lançada em 1996, ela já tinha teclas em braille. Desde então, nos últimos 30 anos, novos recursos são incorporados a cada eleição. Segundo o ch"
-  },
-  {
-   "id": "n-a04966ce91",
-   "titulo": "Hoje é Dia: datas, fatos e feriados de outubro de 2026",
-   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-09/hoje-e-dia-datas-fatos-e-feriados-de-outubro-de-2026",
-   "data": "2026-10-01T11:02+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "O mês de outubro de 2026, que terá o primeiro e o segundo turnos das eleições gerais, também é marcado por campanhas, feriados, pela memória de figuras da cultura e por fatos marcantes da história do Brasil e do mundo. A campanha mais marcante do ano Tradicionalmente, outubro começa pelo Outubro Rosa , movimento internacional de conscientização para o controle do câncer de mama. A campanha, que pode ser considerada uma das mais bem-sucedidas dentre as que citam \"meses e cores\", busca ampliar o acesso à informação, estimular a prevenção e reforçar a importância do diagnóstico precoce. Presente "
-  },
-  {
-   "id": "n-962200afdf",
-   "titulo": "Liberação de R$ 1,88 bi beneficia ministérios das Cidades e da Saúde",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-10/liberacao-de-r-188-bi-beneficia-ministerios-das-cidades-e-da-saude",
-   "data": "2026-10-01T10:49+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "mpo"
-   ],
-   "pessoas": [],
-   "resumo": "Os ministérios das Cidades e da Saúde foram as pastas beneficiadas pela liberação de R$ 1,88 bilhão do Orçamento de 2026, anunciou na noite dessa quarta-feira (30) o Ministério do Planejamento e Orçamento. A pasta das Cidades teve R$ 1,46 bilhão liberados. Para a Saúde, o descongelamento ficou em R$ 41,9 milhões. Notícias relacionadas: Orçamento de 2027 reserva R$ 44,8 bilhões para emendas impositivas. Orçamento de 2027 prevê R$ 133,8 bilhões em investimentos. Os novos limites de gastos constam do decreto publicado em edição extraordinária do Diário Oficial da União , com os novos valores deta"
-  },
-  {
-   "id": "n-d3d16ae163",
-   "titulo": "Voto em candidato irregular pode ser anulado, mesmo com nome na urna",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-09/voto-em-candidato-irregular-pode-ser-anulado-mesmo-com-nome-na-urna",
-   "data": "2026-10-01T10:48+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Eleitores devem verificar a situação dos candidatos antes de votar nas eleições de outubro. Segundo a Justiça Eleitoral, votos dados a candidaturas que tiveram o registro indeferido, cancelado ou cassado podem ser anulados, mesmo que o nome ainda apareça na urna eletrônica. Instrumento de cidadania e de participação democrática, o voto é uma ferramenta que possibilita ao eleitor escolher aqueles que ocuparão cargos que afetam diretamente a vida e a rotina da população. Nulo involuntário Notícias relacionadas: Saiba como baixar o e-Título para votar. Eleições 2026: saiba em quantos candidatos v"
-  },
-  {
-   "id": "n-5f4eb28157",
-   "titulo": "Violência política no período pré-eleitoral foi a maior da década",
-   "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-10/violencia-politica-no-periodo-pre-eleitoral-foi-maior-da-decada",
-   "data": "2026-10-01T10:38+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "Um total de 354 casos de violência política (um a cada 44 horas), entre 28 de outubro de 2024 e 15 de agosto de 2026, representou o mais grave período pré-eleitoral da década, aponta estudo divulgado nessa quarta-feira (30) pelas organizações de direitos humanos Terra de Direitos e Justiça Global. Para a coordenadora de incidência política da ONG Terra de Direitos, Gisele Barbieri, o cenário configura grave ameaça não apenas à vida de mandatários, mas à sustentabilidade do regime democrático e das instituições. Notícias relacionadas: Casos de violência política de gênero crescem 11 vezes em 4 "
-  },
-  {
-   "id": "n-169d7d3884",
-   "titulo": "Mega-Sena sorteia prêmio acumulado de R$ 75 milhões nesta quinta-feira",
-   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-09/mega-sena-sorteia-premio-acumulado-de-r-75-milhoes-nesta-quinta-feira",
-   "data": "2026-10-01T10:28+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "caixa"
-   ],
-   "pessoas": [],
-   "resumo": "A Mega-Sena sorteia nesta quinta-feira (1º) prêmio estimado em R$ 75 milhões . As seis dezenas do concurso 3.065 serão sorteadas a partir das 21h (horário de Brasília) no Espaço da Sorte, em São Paulo. As apostas podem ser feitas até às 20h (horário de Brasília) de hoje em casas lotéricas credenciadas pela Caixa em todo o país ou pela internet, no site ou aplicativo da Caixa. A aposta simples, com seis dezenas, custa R$ 6. Notícias relacionadas: Mega-Sena acumula para R$ 75 milhões; confira os números sorteados. No último concurso, foram sorteados os números 04 - 10 - 20 - 25 - 27 - 48 e nenhu"
-  },
-  {
-   "id": "n-2d29f6df63",
-   "titulo": "Pix por aproximação deixa de ter teto de R$ 500 a partir desta quinta",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/pix-por-aproximacao-deixa-de-ter-teto-de-r-500-partir-desta-quinta",
-   "data": "2026-10-01T10:02+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "bcb"
-   ],
-   "pessoas": [],
-   "resumo": "O Pix por aproximação passa a ter novas regras a partir desta quinta-feira (1º). O Banco Central (BC) retirou o teto específico de R$ 500 por transação para essa modalidade de pagamento. Com a mudança, o cliente poderá pedir ao banco o aumento ou a redução dos limites aplicados às operações, que continuarão sujeitos às regras de segurança de cada conta. A alteração foi estabelecida pela Instrução Normativa BCB nº 746 , publicada pelo Banco Central em junho. A medida também alcança transações realizadas por Código QR, chaves de acesso e operações iniciadas pela jornada sem redirecionamento (JSR"
-  },
-  {
-   "id": "n-99fee7e849",
-   "titulo": "TSE forma maioria para manter retirada de posts sobre Nossa Senhora",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-09/tse-forma-maioria-para-manter-retirada-de-posts-sobre-nossa-senhora",
-   "data": "2026-10-01T00:35+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [
-    "tse"
-   ],
-   "pessoas": [
-    "luiz-inacio-lula-da-silva",
-    "erika-hilton",
-    "flavio-bolsonaro"
-   ],
-   "resumo": "O Tribunal Superior Eleitoral (TSE) formou nesta quarta-feira (30) maioria de votos para manter a retirada das postagens nas redes sociais sobre Nossa Senhora Aparecida no âmbito das eleições. Com isso, fica mantida a decisão do ministro André Mendonça , que acatou um pedido do candidato a presidente Flávio Bolsonaro (PL). Notícias relacionadas: Dino manda PF investigar suposta onda de ataques a imagens católicas . Mendonça libera postagem de Erika Hilton sobre Nossa Senhora Aparecida. TSE manda Nikolas retirar postagem com desinformação sobre Lula . Além de Mendonça, relator do caso, o presid"
-  },
-  {
-   "id": "n-33c46b5b58",
-   "titulo": "Caminhos da Reportagem, da TV Brasil, leva Prêmio Vladimir Herzog",
-   "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-09/caminhos-da-reportagem-da-tv-brasil-vence-premio-vladimir-herzog",
-   "data": "2026-10-01T00:23+00:00",
-   "fonte": "agenciabrasil",
-   "nos": [],
-   "pessoas": [],
-   "resumo": "O episódio Trabalho escravo doméstico: silêncio e servidão , do programa Caminhos da Reportagem, da TV Brasil, venceu a categoria vídeo da 48ª edição do Prêmio Jornalístico Vladimir Herzog de Anistia e Direitos Humanos. O anúncio foi feito nesta quarta-feira (30). A produção jornalística, que foi ao ar em 20 de abril de 2026, leva ao telespectador histórias de mulheres que foram submetidas a condições análogas à escravidão e discute formas de aprimorar o pós-resgate. Notícias relacionadas: Reportagem da Agência Brasil fica em 3º lugar no Prêmio Radar Saúde. Fotógrafo Tomaz Silva, da Agência Br"
   }
  ]
 }
